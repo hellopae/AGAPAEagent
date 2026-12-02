@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:08:53.025Z",
+  "updatedAt": "2026-12-02T16:13:34.925Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Update MyTrips Pattaya page",
+      "status": "working",
+      "task": "Dale: add year 2570 to budget",
       "report": {
         "when": "06:27",
         "title": "Dale review+merge FB3-T3",
