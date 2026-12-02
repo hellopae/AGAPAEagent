@@ -26,6 +26,12 @@ commit message ที่มีคำว่า "note for Claude" = มีโน�
 → แหล่งสรุปที่อ่านได้คือ `AGAPAE Agent/Output/Codex/AVEGEE-WORK-QUEUE.md` (Codex ต่อท้ายทุกชุดงาน: commit, เทสต์, งานค้าง) — `git diff` ไฟล์นี้ใน repo AGAPAE
 ไฟล์ภาพที่คุณเป้แนบจาก `~/Desktop` (26 พ.ย. อ่านได้แล้ว — ลอง `ls` ก่อน · ชุดใหญ่ใช้ skill `owner-feedback-intake`) ถ้าอ่านไม่ได้ → ขอให้ลากใส่ `AGAPAE Agent/Output/Claudy/<slug>/input/` ด้วย Finder
 
+**Codex app ทำงานใน worktree ซ้อน** (ตั้งแต่ 30 พ.ย.): `AVEGEE/output/coordination/<วันที่>-<ชื่อ>/` (เช่น `2026-12-02-team-ui`) แต่ละอันมี branch `codex/<ชื่อ>`
+และมักมีงาน**ยังไม่ commit** (`??` ทั้งชุด) · หาด้วย loop `git -C <dir> status --porcelain | wc -l` ทุกโฟลเดอร์ใน output/coordination
+→ ห้ามสั่ง `openai-worker.py` แก้งานนั้น (worker เริ่มจาก HEAD จะไม่เห็นงานที่ยังไม่ commit) ให้เขียนใบงานแล้วให้คุณเป้วางลิงก์ใน Codex app แทน
+→ ถ้าคุณเป้สั่ง push: ให้ Dale ยกงาน (diff + ไฟล์ `??`) มาที่ clone ของเรา แล้วเทสต์และ push ที่นั่น ห้าม commit ใน worktree ของ Codex
+→ เทสต์เต็มบน main อาจตกอยู่แล้ว (3 ธ.ค. ตก 36 ข้อ) ใช้เกณฑ์ "ไม่มีข้อตกใหม่" เทียบกับ main
+
 ## 2. ดึงเข้า clone ของเรา — เฉพาะตอน tree สะอาด
 `git status --porcelain` ว่าง → `git pull --ff-only` · ไม่ว่าง → หยุด ถามคุณเป้
 
