@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:44:35.800Z",
+  "updatedAt": "2026-12-02T16:44:48.156Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,8 +122,8 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "done",
-      "task": "Rae FB3-R2 game copy",
+      "status": "working",
+      "task": "Write Canva article 57",
       "report": {
         "when": "08:10",
         "title": "Rae names AVEGEE crew west/cyberhell",
