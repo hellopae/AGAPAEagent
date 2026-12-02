@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:25:18.531Z",
+  "updatedAt": "2026-12-02T16:35:58.305Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,8 +69,8 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "done",
-      "task": "Reese fact-check FB3-R2",
+      "status": "working",
+      "task": "Research Canva print export facts",
       "report": {
         "when": "22:02",
         "title": "Reese fact-check frontier weapons",
