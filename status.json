@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:47:45.705Z",
+  "updatedAt": "2026-12-02T16:50:35.007Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,7 +69,7 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Fact-check Canva article 57",
       "report": {
         "when": "22:02",
