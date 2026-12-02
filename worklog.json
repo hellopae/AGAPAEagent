@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-02T16:50:35.007Z",
+  "updatedAt": "2026-12-02T16:58:24.295Z",
   "entries": [
+    {
+      "id": "wl-261202-dale-dtpj",
+      "datetime": "2026-12-02T16:58:24Z",
+      "displayDate": "2 ธ.ค. 2569",
+      "displayTime": "23:58",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Publish article 57 to tanapat.co.th",
+      "summary": "Tests are still running in the background. I'm waiting for the completion notification before merging."
+    },
     {
       "id": "wl-261202-reese-3rls",
       "datetime": "2026-12-02T16:50:35Z",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:51:19.526Z",
+  "updatedAt": "2026-12-02T16:58:24.295Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,7 +278,7 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Publish article 57 to tanapat.co.th",
       "report": {
         "when": "06:27",
