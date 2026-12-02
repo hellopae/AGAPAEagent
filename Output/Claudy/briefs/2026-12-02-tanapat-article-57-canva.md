@@ -54,6 +54,12 @@ claim inventory ทุกข้อ ✅/⚠️/❌/💬 + แหล่ง · ผ�
 - ตรวจ: desktop + มือถือ 390 px ไม่มี console error, ลิงก์ถูก, schema JSON parse ได้, ภาพขึ้น
 - commit + **push main** (คุณเป้สั่งอัปเดตเว็บ = อนุญาตเผยแพร่) · ตรวจหน้าจริง https://tanapat.co.th/article-57.html หลัง Pages deploy · ล้าง branch/worktree codex หลัง merge
 
+## ภาพที่ได้จริง (Claudy ตรวจแล้ว 2 ธ.ค. — Codex run `20261202T163558Z-5d71de83`, branch `codex/20261202T163558Z-5d71de83`)
+- bg52 hero: แท็บเล็ตแอปออกแบบ (ป้าย RGB) → งานพิมพ์มีเส้นตัดมุม (ป้าย CMYK) + แถบสี + ลูปส่อง ✅
+- bg53: นามบัตรกรอบ 3 ชั้น ป้าย BLEED (เส้นประแดงนอกสุด) / TRIM (เส้นดำ) / SAFE ZONE (เส้นประเขียว) ✅ · **นามบัตร 2 ใบด้านล่างหน้าตาเหมือนกัน ไม่ได้แสดงขอบขาว** → alt text/คำบรรยายห้ามอ้างว่าใบหนึ่งมีขอบขาว
+- bg54: ไฟล์ PNG → งานพิมพ์เบลอ ขอบขาว ❌ · ไฟล์ PDF (มี crop marks) → คมชัด เต็มขอบ ✅
+- Dale: merge branch แล้วลบ `art-review/` ก่อน push
+
 ## เกณฑ์รับงาน
 1. ครบโครง 10 หัวข้อ ไม่มีราคา/ต้นทุน TANAPAT ไม่โจมตี Canva
 2. ชื่อเมนู/ข้อเท็จจริง Canva ตรงแหล่งทางการ · Reese PASS (หรือแก้ครบตาม FIX LIST 1 รอบ)
