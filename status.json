@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:35:26.056Z",
+  "updatedAt": "2026-12-02T21:50:05.554Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby E1/E2 border and water effects",
       "report": {
         "when": "10:54",
