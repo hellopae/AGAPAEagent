@@ -300,7 +300,7 @@ _สร้าง 21 ส.ค. 2569 — ดู `Output/Addy/2026-08-21-addy-charte
 - [ ] **ตั้งค่า** คุณเป้วาง `Output/Dot/tasks/00-dot-setup.md` ใน ChatGPT (GitHub เฉพาะ agapae-dot-inbox)
 - [ ] **D0** ทดสอบกล่องรับงาน — Issue #2
 - [ ] **D1** ตรวจเกม AVEGEE บนเว็บจริงทุกวัน 08:00 — Issue #1
-- [ ] ขึ้น dashboard แบบ Codex (status.json, SEED_AGENTS, Firestore) — Dale หลังงาน AVEGEE ที่ค้าง · avatar `avatars/Dot.png` + `office/sprites/dot.png` merge แล้ว (C17)
+- [x] ขึ้น dashboard แล้ว 4 ธ.ค. (การ์ด 15/16 · รูปจาก Codex app ที่คุณเป้ปรับสี)
 - ไอเดียรออนุมัติ: D2 e-GP งานพิมพ์ · D3 อีเมลใบเสนอราคา · D4 เฝ้าตลาด Steam/template (ดู `scripts/DOT-AGENT.md`)
 
 ## เงื่อนไขการเพิ่ม/แก้ backlog
