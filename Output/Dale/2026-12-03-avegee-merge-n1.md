@@ -6,7 +6,7 @@
 - [x] 1 รีวิว diff N1 (ผ่าน — ดูด้านล่าง)
 - [x] 2 รีวิวภาพ Codex (ผ่าน)
 - [x] 3 merge ทีละ branch (local branch `dale/n1-merge`, ยังไม่ push)
-- [ ] 4 เทสต์เต็ม
+- [x] 4 เทสต์เต็ม: tests 2775 · pass 2761 · fail 14 (ชุดเดียวกับฐาน ไม่มีข้อใหม่)
 - [ ] 5 เล่นเกม headless
 - [ ] 6 push + Pages
 - [ ] 7-8 ล้าง branch
