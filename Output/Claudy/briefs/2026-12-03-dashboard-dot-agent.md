@@ -8,7 +8,7 @@ Dot ไม่ถูกเรียกผ่าน Task tool → **ไม่ต�
 1. `status.json` `agents[]`: `{"id":"dot","name":"Dot","role":"Cloud Watcher","pipeline":"standalone","img":"avatars/Dot.png?v=20261203","persona":"ช่างสังเกต ตื่นตลอดเวลา รายงานตามที่เห็นจริง ไม่เดา","caps":["ChatGPT Dots","อ่านอย่างเดียว","รายงานทางอีเมล"],"what":["ตรวจเกมและเว็บที่ขึ้นจริงตามเวลา","ทำงานบนคลาวด์ตอนเครื่องปิด","ส่งรายงาน [DOT-] ให้ Claudy ตรวจรับ"],"status":"idle","task":"","provider":"OpenAI","execution":"cloud-agent","connection":"manual","report":null}` · id `dot` ไม่ชนกับ doc อื่นใน collection `agents`
 2. `index.html`: `SEED_AGENTS` ต่อจาก astra · ตำแหน่ง/ขนาดการ์ด (บรรทัดแบบ `codex:{w:…}`) · ส่วนที่เช็ค `['codex','astra']` ให้รวม `dot` เฉพาะที่ความหมายตรง (ข้อความโควตา OpenAI ใช้ร่วมไม่ได้ — Dot ใช้สิทธิ์ ChatGPT Plus เขียนข้อความแยก) · office sprite + คำพูด (แบบ `codex:{desk:[…]}`) — ถ้าไม่มี sprite ใช้ fallback ที่ไม่พัง
 3. Firestore: seed doc `agents/dot` ด้วย `scripts/seed-firestore.mjs` (ต้องมี `sortOrder`) — ห้ามแก้มือใน console
-4. Avatar `avatars/Dot.png` 768×1376 ตามกฎเหล็ก SOP-09 ข้อ 4 → **ส่งเป็นใบงาน Codex ImageGen** (Dale เขียนสเปก, ห้ามมีตัวอักษร, สีเสื้อประจำตัว = ฟ้าคราม, มือถือแท็บเล็ตดูจอเกม) · ระหว่างรอใช้ fallback · office sprite ทำในใบงานเดียวกัน
+4. Avatar `avatars/Dot.png` + `office/sprites/dot.png` **มีแล้ว** (Codex C17 merge 3 ธ.ค.) — แค่เสียบ path ใน status.json/SEED_AGENTS/office sprite map
 5. bump cache/version ที่ dashboard ใช้ · deploy ตาม skill `deploy-pages`
 
 ## เกณฑ์รับงาน
