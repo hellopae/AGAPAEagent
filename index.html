@@ -1723,6 +1723,11 @@ const SEED_AGENTS = [
    caps:["ออกแบบระบบ","วิเคราะห์โจทย์ซับซ้อน","ตรวจข้อเสนอและ UX"],
    what:["ช่วยทีมวิเคราะห์สถาปัตยกรรมและเปรียบเทียบทางเลือก","ทำหน้าที่ฝ่ายวิเคราะห์ผ่านโมเดล Astra ในตัวทำงาน Codex บนเครื่อง","ส่งข้อเสนอให้ PAE หรือผู้คุมงานตรวจรับก่อนลงมือเปลี่ยนระบบ"],
    status:"idle",task:null,report:null},
+  {id:"dot",name:"Dot",role:"Cloud Watcher",pipeline:"standalone",img:"avatars/Dot.png?v=20261204",
+   persona:"ช่างสังเกต ตื่นตลอดเวลา รายงานตามที่เห็นจริง ไม่เดา",
+   caps:["ChatGPT Dots","อ่านอย่างเดียว","รายงานใน GitHub Issue"],
+   what:["ตรวจเกมและเว็บที่ขึ้นจริงตามเวลา","ทำงานบนคลาวด์ตอนเครื่องปิด","รับงานจาก Issue แล้วรายงานให้ Claudy ตรวจรับ"],
+   status:"idle",task:"",report:null},
   {id:"news",name:"News",role:"Daily News Director",pipeline:"news",img:"avatars/News.png",
    persona:"รวบรวมข่าวสารทุกวัน เป็นกลาง รายงานตรง ครบ 6 หัวข้อ แล้วส่งให้ทีมตรวจสอบและเขียน",
    caps:["การเมืองไทย","ข่าวโลก","ธุรกิจ & งานพิมพ์","เทคโนโลยี & ราคาทอง"],
@@ -2502,6 +2507,7 @@ const ART = {
   libby:{w:135.0,t:-35.17,f:33},  nick:{w:135.0,t:-39.22,f:35},
   dale:{w:117.4,t:-17.41,f:27},   toby:{w:117.4,t:-19.76,f:28},
   codex:{w:100.0,t:-8.00,f:18},   astra:{w:100.0,t:-1.00,f:16},
+  dot:{w:100.0,t:-1.00,f:16},
   news:{w:117.4,t:-19.76,f:28},
 };
 const ART_DEFAULT = {w:117,t:-19,f:28};
@@ -2546,6 +2552,18 @@ function openaiWorkerCommand(id){
   if(!['codex','astra'].includes(id)) return '';
   return `python3 scripts/openai-worker.py --agent ${id} --task /path/to/task.md --project /path/to/repository --run`;
 }
+/* Dot ทำงานบนคลาวด์ของ ChatGPT ไม่ใช่ worker บนเครื่อง — ไม่มีคำสั่งให้คัดลอก คนมอบงานคือคุณเป้/Claudy */
+function dotHandoffHTML(id){
+  if(id!=='dot') return '';
+  return `<div class="sec what"><h4>ส่งงาน</h4>
+    <p>Dot ใช้สิทธิ์ ChatGPT Plus และทำงานบนคลาวด์ของตัวเอง ไม่เห็นไฟล์ในเครื่อง และไม่ใช้โควตา OpenAI ของ Codex/Astra</p>
+    <ul><li>งานใหม่ทุกงานต้องได้รับอนุมัติจากคุณเป้ก่อน</li>
+    <li>Claudy ส่งงานเป็น Issue ในกล่องรับงาน GitHub ส่วนตัว (agapae-dot-inbox) · Dot เช็คทุกชั่วโมง</li>
+    <li>Dot อ่านอย่างเดียว ไม่เขียนโค้ด ไม่ commit/push</li>
+    <li>รายงานเป็นความเห็นใน GitHub Issue (บรรทัดแรก ผล: …) แล้ว Claudy ตรวจรับซ้ำ · ภาพที่แนบไม่ได้ส่งทางอีเมล [DOT-…]</li></ul>
+    <p>เว็บนี้แสดงทีมและสถานะเท่านั้น การเปิดการ์ดไม่เริ่มงาน</p>
+  </div>`;
+}
 function openaiHandoffHTML(id){
   if(!openaiWorkerCommand(id)) return '';
   return `<div class="sec what"><h4>ส่งงาน</h4>
@@ -2588,6 +2606,7 @@ function openDrawer(a, scrollToReport){
       ${['codex','astra'].includes(a.id) && a.workerState==='ready_for_review' ? '<div class="sec"><h4>การตรวจรับ</h4><p>มีรายงานรอตรวจรับ — ยังไม่ผ่านการอนุมัติ</p></div>' : ''}
       ${['codex','astra'].includes(a.id) && a.workerState==='failed' ? '<div class="sec"><h4>ผลการทำงาน</h4><p>รอบล่าสุดไม่สำเร็จ — ตรวจบันทึกบนเครื่องก่อนเริ่มใหม่</p></div>' : ''}
       ${openaiHandoffHTML(a.id)}
+      ${dotHandoffHTML(a.id)}
       <div class="sec" id="reportSec"><h4>รายงานล่าสุด</h4>${reportHTML(a.report)}</div>
     </div>`;
   drawer.classList.add('open'); scrim.classList.add('open'); drawer.setAttribute('aria-hidden','false');
@@ -2959,6 +2978,7 @@ const OFC_ART = { floor:'office/floor2.2.png', sprites:{
   news:'office/sprites/news.png',
   codex:'office/sprites/codex.png',
   astra:'office/sprites/astra.png',
+  dot:'office/sprites/dot.png?v=20261204',
 }};
 
 /* ท่าเดิน — สไปรท์ชีต 3 เฟรม (กว้าง 3 เท่าของเฟรมเดียว) ของใครของมัน
@@ -3078,6 +3098,7 @@ const OFC_ACT = {desk:'⌨️', coffee:'☕', chat:'💬', report:'📋', check:
 const OFC_THINK = {
   codex:{desk:['ขอดูผลทดสอบก่อน','ไล่ทีละขั้นให้ชัด'],walk:['ไปดูจุดที่เกี่ยวข้องกัน','ทำทีละส่วนแล้วตรวจผล'],chat:['มีหลักฐานจากการทดสอบไหม','ขอบเขตงานนี้คืออะไร'],check:['ส่งให้ตรวจรับก่อนสรุปว่าเสร็จ']},
   astra:{desk:['สมมติฐานนี้มีหลักฐานอะไร','มองผลกระทบทั้งระบบก่อน'],walk:['ลองดูอีกมุมหนึ่ง','ส่วนนี้สัมพันธ์กับอะไรบ้าง'],chat:['ทางเลือกนี้แลกกับอะไร','อธิบายให้เข้าใจง่ายกว่านี้ได้ไหม'],check:['มีกรณีไหนที่เรายังไม่ได้คิดถึง']},
+  dot:{desk:['ยังเฝ้าอยู่ ยังไม่มีอะไรผิดปกติ','รายงานตามที่เห็นจริง ไม่เดา'],walk:['ไปดูอีกหน้าหนึ่งให้ชัวร์','เปิดดูตามเวลาที่นัดไว้'],chat:['เห็นอะไรแปลก ๆ ไหม ถ่ายภาพไว้ให้แล้ว','ตอนนี้เว็บขึ้นปกติ'],check:['ขอแนบภาพให้ Claudy ตรวจรับก่อนสรุป']},
   claudy:{desk:['ใครว่างบ้าง เดี๋ยวต้องกระจายงานรอบบ่าย','ขอโต๊ะกลางออฟฟิศไว้แบบนี้แหละ เห็นทุกคนพร้อมกัน','คิวงานยาวไป ต้องตัดอันที่ยังไม่จำเป็นออก'],
          chat:['งานถึงไหนแล้ว ติดตรงไหนบอกได้','อันนี้ส่ง Chris ตรวจก่อนนะ'],
          meet:['สรุปให้จบในสิบห้านาที','ใครรับอันนี้ต่อ']},
