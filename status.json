@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:58:04.452Z",
+  "updatedAt": "2026-12-03T04:13:00.530Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,7 +278,7 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale merge E4 + Codex art",
       "report": {
         "when": "06:27",
