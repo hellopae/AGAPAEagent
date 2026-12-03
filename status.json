@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:34:56.807Z",
+  "updatedAt": "2026-12-03T03:57:27.790Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby resume E4 indoor fx",
       "report": {
         "when": "10:54",
