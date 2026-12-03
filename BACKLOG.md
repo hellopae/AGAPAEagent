@@ -297,7 +297,9 @@ _สร้าง 21 ส.ค. 2569 — ดู `Output/Addy/2026-08-21-addy-charte
 
 ## 🔵 Dot (ChatGPT Dots · เฝ้างานบนคลาวด์) — เปิดใช้ 3 ธ.ค. 2569
 
-- [ ] **D1** ตรวจเกม AVEGEE บนเว็บจริงทุกวัน 08:00 — ใบงาน `Output/Dot/tasks/D1-avegee-live-check.md` · รอคุณเป้วางใน ChatGPT
+- [ ] **ตั้งค่า** คุณเป้วาง `Output/Dot/tasks/00-dot-setup.md` ใน ChatGPT (GitHub เฉพาะ agapae-dot-inbox)
+- [ ] **D0** ทดสอบกล่องรับงาน — Issue #2
+- [ ] **D1** ตรวจเกม AVEGEE บนเว็บจริงทุกวัน 08:00 — Issue #1
 - [ ] ขึ้น dashboard แบบ Codex (status.json, SEED_AGENTS, Firestore, avatar) — Dale หลังงาน AVEGEE ที่ค้าง
 - ไอเดียรออนุมัติ: D2 e-GP งานพิมพ์ · D3 อีเมลใบเสนอราคา · D4 เฝ้าตลาด Steam/template (ดู `scripts/DOT-AGENT.md`)
 
