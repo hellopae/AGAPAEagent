@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:37:36.855Z",
+  "updatedAt": "2026-12-03T00:38:28.093Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby E3 tree wind, shadows, E1b",
+      "status": "working",
+      "task": "Toby E4 indoor effects",
       "report": {
         "when": "10:54",
         "title": "Toby FB3-T5 stage moves",
