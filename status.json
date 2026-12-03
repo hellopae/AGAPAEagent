@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:03:12.082Z",
+  "updatedAt": "2026-12-03T17:22:18.606Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,7 +306,7 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "working",
-      "task": "Toby E7 owner follow-ups",
+      "task": "Toby Dot dashboard card",
       "report": {
         "when": "10:54",
         "title": "Toby FB3-T5 stage moves",
