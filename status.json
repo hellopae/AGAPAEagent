@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:33:27.735Z",
+  "updatedAt": "2026-12-03T17:34:20.019Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale merge N1 + Codex art",
+      "status": "working",
+      "task": "Dale merge E7 + C14b + C16b",
       "report": {
         "when": "06:27",
         "title": "Dale review+merge FB3-T3",
@@ -389,7 +389,7 @@
       "name": "Dot",
       "role": "Cloud Watcher",
       "pipeline": "standalone",
-      "img": "avatars/Dot.png?v=20261204",
+      "img": "avatars/Dot.png?v=20261204b",
       "persona": "ช่างสังเกต ตื่นตลอดเวลา รายงานตามที่เห็นจริง ไม่เดา",
       "caps": [
         "ChatGPT Dots",
