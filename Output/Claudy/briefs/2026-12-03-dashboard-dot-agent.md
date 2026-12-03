@@ -1,6 +1,7 @@
 # ใบงาน Dale: เพิ่ม Dot บน dashboard แบบเดียวกับ Codex (SOP-09 ข้อ 3–5, 7)
 
 **ผู้ทำ:** Dale · **คิว:** หลังงาน AVEGEE ที่ค้าง (Claude ทีละงาน) · repo: AGAPAE Agent (dashboard `index.html`)
+**คุณเป้อนุมัติ 4 ธ.ค.:** "ถ้ารูป dot ได้แล้ว เอาขึ้นเว็บ https://hellopae.github.io/AGAPAEagent/ ได้เลย" → deploy ได้ทันทีหลังรูป C17b ผ่าน (ไม่ต้องถามซ้ำ)
 **บริบท:** คุณเป้ 3 ธ.ค. 2569 ให้ Dot (ChatGPT Dots) เป็น agent อีกคน "เหมือน codex" · บทบาท/ขอบเขต `scripts/DOT-AGENT.md` · Claudy แก้ CLAUDE.md, claudy.md, BACKLOG.md แล้ว
 Dot ไม่ถูกเรียกผ่าน Task tool → **ไม่ต้องมี** `.claude/agents/dot*.md` และไม่ใส่ hook MAP (แบบเดียวกับ Codex ที่ hook ข้าม `id === "codex"`) — ถ้าเพิ่ม `dot` เข้าเงื่อนไขข้ามใน `hook-status.mjs` ให้ตรวจว่าไม่กระทบคนอื่น
 
