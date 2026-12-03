@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:39:20.419Z",
+  "updatedAt": "2026-12-03T18:39:38.852Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby Dot dashboard card",
+      "status": "working",
+      "task": "Toby E8 WATSON move + Nira regional walks",
       "report": {
         "when": "10:54",
         "title": "Toby FB3-T5 stage moves",
