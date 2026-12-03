@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:43:53.529Z",
+  "updatedAt": "2026-12-03T14:06:25.104Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby N1 border walking",
       "report": {
         "when": "10:54",
