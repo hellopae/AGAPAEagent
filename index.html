@@ -1723,10 +1723,10 @@ const SEED_AGENTS = [
    caps:["ออกแบบระบบ","วิเคราะห์โจทย์ซับซ้อน","ตรวจข้อเสนอและ UX"],
    what:["ช่วยทีมวิเคราะห์สถาปัตยกรรมและเปรียบเทียบทางเลือก","ทำหน้าที่ฝ่ายวิเคราะห์ผ่านโมเดล Astra ในตัวทำงาน Codex บนเครื่อง","ส่งข้อเสนอให้ PAE หรือผู้คุมงานตรวจรับก่อนลงมือเปลี่ยนระบบ"],
    status:"idle",task:null,report:null},
-  {id:"dot",name:"Dot",role:"Cloud Watcher",pipeline:"standalone",img:"avatars/Dot.png?v=20261203",
+  {id:"dot",name:"Dot",role:"Cloud Watcher",pipeline:"standalone",img:"avatars/Dot.png?v=20261204",
    persona:"ช่างสังเกต ตื่นตลอดเวลา รายงานตามที่เห็นจริง ไม่เดา",
-   caps:["ChatGPT Dots","อ่านอย่างเดียว","รายงานทางอีเมล"],
-   what:["ตรวจเกมและเว็บที่ขึ้นจริงตามเวลา","ทำงานบนคลาวด์ตอนเครื่องปิด","ส่งรายงาน [DOT-] ให้ Claudy ตรวจรับ"],
+   caps:["ChatGPT Dots","อ่านอย่างเดียว","รายงานใน GitHub Issue"],
+   what:["ตรวจเกมและเว็บที่ขึ้นจริงตามเวลา","ทำงานบนคลาวด์ตอนเครื่องปิด","รับงานจาก Issue แล้วรายงานให้ Claudy ตรวจรับ"],
    status:"idle",task:"",report:null},
   {id:"news",name:"News",role:"Daily News Director",pipeline:"news",img:"avatars/News.png",
    persona:"รวบรวมข่าวสารทุกวัน เป็นกลาง รายงานตรง ครบ 6 หัวข้อ แล้วส่งให้ทีมตรวจสอบและเขียน",
@@ -2558,9 +2558,9 @@ function dotHandoffHTML(id){
   return `<div class="sec what"><h4>ส่งงาน</h4>
     <p>Dot ใช้สิทธิ์ ChatGPT Plus และทำงานบนคลาวด์ของตัวเอง ไม่เห็นไฟล์ในเครื่อง และไม่ใช้โควตา OpenAI ของ Codex/Astra</p>
     <ul><li>งานใหม่ทุกงานต้องได้รับอนุมัติจากคุณเป้ก่อน</li>
-    <li>Claudy ส่งใบงานผ่านกล่องรับงานแยก — ไม่มีคำสั่งให้รันบนเครื่อง</li>
+    <li>Claudy ส่งงานเป็น Issue ในกล่องรับงาน GitHub ส่วนตัว (agapae-dot-inbox) · Dot เช็คทุกชั่วโมง</li>
     <li>Dot อ่านอย่างเดียว ไม่เขียนโค้ด ไม่ commit/push</li>
-    <li>ผลรายงานถึงคุณเป้ทางอีเมล หัวเรื่อง [DOT-…] แล้ว Claudy ตรวจรับซ้ำ</li></ul>
+    <li>รายงานเป็นความเห็นใน GitHub Issue (บรรทัดแรก ผล: …) แล้ว Claudy ตรวจรับซ้ำ · ภาพที่แนบไม่ได้ส่งทางอีเมล [DOT-…]</li></ul>
     <p>เว็บนี้แสดงทีมและสถานะเท่านั้น การเปิดการ์ดไม่เริ่มงาน</p>
   </div>`;
 }
@@ -2978,7 +2978,7 @@ const OFC_ART = { floor:'office/floor2.2.png', sprites:{
   news:'office/sprites/news.png',
   codex:'office/sprites/codex.png',
   astra:'office/sprites/astra.png',
-  dot:'office/sprites/dot.png?v=20261203',
+  dot:'office/sprites/dot.png?v=20261204',
 }};
 
 /* ท่าเดิน — สไปรท์ชีต 3 เฟรม (กว้าง 3 เท่าของเฟรมเดียว) ของใครของมัน

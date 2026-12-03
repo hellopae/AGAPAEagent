@@ -389,17 +389,17 @@
       "name": "Dot",
       "role": "Cloud Watcher",
       "pipeline": "standalone",
-      "img": "avatars/Dot.png?v=20261203",
+      "img": "avatars/Dot.png?v=20261204",
       "persona": "ช่างสังเกต ตื่นตลอดเวลา รายงานตามที่เห็นจริง ไม่เดา",
       "caps": [
         "ChatGPT Dots",
         "อ่านอย่างเดียว",
-        "รายงานทางอีเมล"
+        "รายงานใน GitHub Issue"
       ],
       "what": [
         "ตรวจเกมและเว็บที่ขึ้นจริงตามเวลา",
         "ทำงานบนคลาวด์ตอนเครื่องปิด",
-        "ส่งรายงาน [DOT-] ให้ Claudy ตรวจรับ"
+        "รับงานจาก Issue แล้วรายงานให้ Claudy ตรวจรับ"
       ],
       "status": "idle",
       "task": "",
