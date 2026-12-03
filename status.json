@@ -383,6 +383,30 @@
       "execution": "local-cli",
       "connection": "manual",
       "report": null
+    },
+    {
+      "id": "dot",
+      "name": "Dot",
+      "role": "Cloud Watcher",
+      "pipeline": "standalone",
+      "img": "avatars/Dot.png?v=20261203",
+      "persona": "ช่างสังเกต ตื่นตลอดเวลา รายงานตามที่เห็นจริง ไม่เดา",
+      "caps": [
+        "ChatGPT Dots",
+        "อ่านอย่างเดียว",
+        "รายงานทางอีเมล"
+      ],
+      "what": [
+        "ตรวจเกมและเว็บที่ขึ้นจริงตามเวลา",
+        "ทำงานบนคลาวด์ตอนเครื่องปิด",
+        "ส่งรายงาน [DOT-] ให้ Claudy ตรวจรับ"
+      ],
+      "status": "idle",
+      "task": "",
+      "provider": "OpenAI",
+      "execution": "cloud-agent",
+      "connection": "manual",
+      "report": null
     }
   ]
 }
