@@ -1,6 +1,6 @@
 # ใบงาน Toby: E8 ย้าย WATSON-03 ในห้องสอบสวน + เสียบท่าเดินนิรา 8 เฟรม 3 ภาค
 
-**ผู้ทำ:** Toby · **วันที่:** 4 ธ.ค. 2569 · repo `/Users/agapae/agapae-work/AVEGEE` — ฐาน = main หลัง Dale merge E7 (SHA ใน `Output/Dale/2026-12-04-avegee-merge-e7.md`)
+**ผู้ทำ:** Toby · **วันที่:** 4 ธ.ค. 2569 · repo `/Users/agapae/agapae-work/AVEGEE` — ฐาน = main `43ea72ec` (Dale merge E7+C14b+C16b แล้ว · ฐานเทสต์ 2791/2777/14 ชื่อตรง `Output/Review/2026-12-03-n1/full-test-failures-14-final.txt`)
 worktree: `git worktree add ../.toby-worktrees/e8 -b toby/e8 origin/main` · ห้ามแตะ clone ของ Codex app และ `.codex-worktrees/` · push `toby/e8` หลังจบแต่ละข้อ · ไม่ merge/push main
 
 ## คำสั่งคุณเป้ (4 ธ.ค.)
