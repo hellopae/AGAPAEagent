@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:43:05.415Z",
+  "updatedAt": "2026-12-03T07:43:53.529Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby E6 border trees 1-2/2-3",
+      "status": "working",
+      "task": "Toby N1 border walking",
       "report": {
         "when": "10:54",
         "title": "Toby FB3-T5 stage moves",
