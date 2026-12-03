@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:22:44.799Z",
+  "updatedAt": "2026-12-03T20:02:11.706Z",
   "agents": [
     {
       "id": "claudy",
@@ -308,9 +308,9 @@
       "status": "done",
       "task": "Toby E8 WATSON move + Nira regional walks",
       "report": {
-        "when": "10:54",
-        "title": "Toby FB3-T5 stage moves",
-        "body": "That notification is another of my own wait-loops finishing, not a new request, so there is nothing more to do. T9 is done, and the report was already handed back."
+        "when": "03:02",
+        "title": "Toby E8 WATSON move + Nira regional walks",
+        "body": "รอบแก้ทำเสร็จแล้ว แต่รายงานรอบแก้ส่งถึงผู้เรียกไม่ได้ เพราะรายงานชุดแรกถูกส่งไปแล้ว และช่องทางส่งรับได้ครั้งเดียว สรุปด้านล่างนี้จึงเป็นข้อความเดียวที่ผู้เรียกจะเห็นจากรอบนี้\n\n**Branch และเทสต์**\n- branch `toby/e8` HEAD ใหม่ = `5415df2f63d417c2b4bcd456c4df40a4a41fdc3e` (push แล้ว ไม่ได้ merge main)\n- เทสต์เต็มที่ HEAD: **tests 2811 / pass 2797 / fail 14** ชื่อข้อที่ตก 14 ข้อตรงกับฐานทุกข้อ ไม่มีข้อตกใหม่\n- ระหว่างทางมีข้อตกเพิ่ม 1 ข้อ (`A7 production standing fallback…`) เพราะผมวางค่าคงที่นอกฟังก์ชัน `drawStandee` ที่เทสต์นั้นอ่านซอร์สมาทำงานเดี่ยว ๆ ย้ายเข้าในฟังก์ชันแล้วผ่าน\n- console error / 404 ใหม่: ไม่มี\n\n**1 WATSON-03 ห้องสอบสวน**\n- ขนาดกลับเป็น 1.0× ของเดิมทุกจอ วางขวาเมนู บนเส้นพื้นยามา หันหาจำเลย ปลายขอบขวาของตัวหุ่นอยู่ที่เส้นของคุณเป้\n- หุ่นอยู่ชั้นหลังเมนู (`z-index:6` ต่ำกว่า …"
       }
     },
     {
