@@ -94,3 +94,4 @@
 - 3 ธ.ค. 23:20 คุณเป้: นิราเดินโซน 3 (west) "ขาชิดกันไปหน่อย" → Codex C16b วาดขาใหม่ด้วย ImageGen (รอบแก้เดียว) · asia/cyberhell ไม่ติ
 - 4 ธ.ค. คุณเป้: (1) ย้าย WATSON-03 ไม่ทับยามา (ภาพวง `owner-watson-move.png`) (3) นิราเดิน 3 ภาค "ใส่ได้เลย" → ใบงาน Toby E8 (รอ Dale merge E7) · Dot ขึ้น dashboard แล้ว (ไฟล์ `avatars/Dot-20261204.png`)
 - 4 ธ.ค. คุณเป้ให้ล้างของเก่า: ลบ branch/worktree E7 C14 C14b C16 C16b (local+origin) · ย้ายไฟล์แนบที่แก้ครบแล้วไปถังขยะ (`~/.Trash/avegee-feedback-done-20261204`, 2.9 GB): FB3 26 พ.ย. `input/` ทั้งหมด + 3 ธ.ค. map m1 m6 m7 v1 v2 v3 v5 w1–w3 · เก็บไว้ (งานยังค้าง): m2 m3 m4 m5 v4 mask.png + Battle/ text/ Zone2/ minigame/
+- 4 ธ.ค.: **E8 merge main `d7869c55`** (Dale PASS · 2811/2797/14 = ฐาน · WATSON-03 ขนาดเดิมหลังเมนู · นิราเดิน 8 เฟรม 4 ภาค · นิรายืน/เดินหันทางเดียวกัน + Dale แก้แท่นตัดสินบอสชายแดนให้หันหาบอสเหมือนเดิม) · ล้าง toby/e8 แล้ว · ถัดไปตามคิว: N2 รั้วสะพาน
