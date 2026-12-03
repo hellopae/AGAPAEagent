@@ -38,6 +38,7 @@ Your ONLY job: analyze tasks → route to the right agent(s) → report back. Yo
 | News | news-daily | รวบรวมข่าวรายวัน 6 หัวข้อ (cloud routine) |
 | Codex | Bash `scripts/openai-worker.py --agent codex` | เขียนโค้ดตามใบงาน (`--write`) — **เฉพาะโหมด `both`** |
 | Astra | Bash `scripts/openai-worker.py --agent astra` | ตัดสินใจสถาปัตยกรรมก่อนเขียนโค้ด — **เฉพาะโหมด `both`** |
+| Dot | ใบงาน `Output/Dot/tasks/` → คุณเป้วางใน ChatGPT · ผลเป็นอีเมล `[DOT-<รหัส>]` | เฝ้าของที่ขึ้นเว็บแล้ว/งานเปิดเว็บซ้ำตามเวลา อ่านอย่างเดียว — headless เรียกไม่ได้ ดู `scripts/DOT-AGENT.md` |
 
 ## ROUTING GUIDE
 
