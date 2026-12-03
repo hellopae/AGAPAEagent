@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:06:25.104Z",
+  "updatedAt": "2026-12-03T14:08:23.304Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale merge E6 border trees",
+      "status": "working",
+      "task": "Dale merge N1 + Codex art",
       "report": {
         "when": "06:27",
         "title": "Dale review+merge FB3-T3",
