@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:20:43.787Z",
+  "updatedAt": "2026-12-04T05:35:25.865Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby N2 bridge rails",
       "report": {
         "when": "03:02",
