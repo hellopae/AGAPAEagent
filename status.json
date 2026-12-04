@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:58:47.624Z",
+  "updatedAt": "2026-12-04T12:14:48.370Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby B1 battle fixes",
       "report": {
         "when": "03:02",
