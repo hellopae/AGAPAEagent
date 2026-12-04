@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-04T12:36:23.460Z",
+  "updatedAt": "2026-12-04T12:58:59.202Z",
   "entries": [
+    {
+      "id": "wl-261204-dale-pmv6",
+      "datetime": "2026-12-04T12:58:59Z",
+      "displayDate": "4 ธ.ค. 2569",
+      "displayTime": "19:58",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale merge B1",
+      "summary": "นี่คือการแจ้งเตือนของงานรอผลเทสต์ที่ไม่ได้ใช้แล้ว ผมใช้ลูป `until` ที่รอบรรทัด `# fail` แต่ผลเทสต์จริงขึ้นต้นด้วย `ℹ fail` ลูปจึงไม่เคยเจอบรรทัดนั้นและหมดเวลาด้วยรหัส 144 ไม่กระทบผลงาน เพราะผมอ่านผลเทสต์จากไฟล์ `full.txt` ตรงๆ และรายงานส่งไปแล้ว\n\nใบงาน merge N3b สรุปว่า **PASS** รายละเอียดอยู่ในรายง"
+    },
     {
       "id": "wl-261204-dale-wkrq",
       "datetime": "2026-12-04T12:36:23Z",
