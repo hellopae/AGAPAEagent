@@ -1,6 +1,6 @@
 # ใบงาน Toby: P2 แก้เกมโหลดหนัก (ข–จ จากผล P1 · เว้นข้อ ก)
 
-**ผู้ทำ:** Toby · **วันที่:** 4 ธ.ค. 2569 · repo: `/Users/agapae/agapae-work/AVEGEE` · ฐาน = main หลัง Dale merge B1 (ดู SHA ใน `Output/Dale/2026-12-04-avegee-merge-b1.md`)
+**ผู้ทำ:** Toby · **วันที่:** 4 ธ.ค. 2569 · repo: `/Users/agapae/agapae-work/AVEGEE` · ฐาน = main `0b20bb5b` (B1 merge แล้ว · ฐานเทสต์ 2840/2826/14)
 สร้าง worktree: `git worktree add ../.toby-worktrees/p2-load -b toby/p2-load origin/main`
 ห้ามแตะ clone ของ Codex app (`/Users/agapae/Documents/Work PAE/Claude/AVEGEE`) และ `.codex-worktrees/` (อ่านได้)
 อ่านก่อน: ผลวัด P1 `Output/Dale/2026-12-04-avegee-p1-load-perf.md` + สคริปต์/ผลดิบ `Output/Review/2026-12-04-p1/` (ใช้สคริปต์ของ Dale วัดก่อน–หลังด้วยวิธีเดียวกัน)
@@ -27,6 +27,6 @@
 3. fps ยืนนิ่ง/เดินในเมืองโซน 1 ก่อน–หลัง (ผลต่าง <4 fps = ถือว่าไม่เปลี่ยน ตามเกณฑ์ P1)
 4. gate ก่อน START: จำนวนไฟล์/MB ก่อน–หลัง · ไฟล์ซ้ำเหลือ 0 (หรือบอกที่เหลือ)
 5. ภาพเมือง/ด่าน/ห้องเหมือนเดิม (ภาพเทียบ 3 จุด) · ฉากเปิดเรื่อง เพลงต่อสู้ ยังเล่นได้ · ไม่มี console error/404 ใหม่
-6. เทสต์เต็ม `node --test --test-concurrency=6 tests/*.test.mjs` ไม่มีข้อตกใหม่ (ฐานตามผล Dale merge B1 · รายชื่อ 14 ข้อ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-03-n1/full-test-failures-14-final.txt` · `G6 zones 2-4` ตกได้ตอนโหลดหนัก รันเดี่ยวยืนยัน)
+6. เทสต์เต็ม `node --test --test-concurrency=6 tests/*.test.mjs` ไม่มีข้อตกใหม่ (ฐาน 2840/2826/14 · รายชื่อ 14 ข้อ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-03-n1/full-test-failures-14-final.txt` · `G6 zones 2-4` ตกได้ตอนโหลดหนัก รันเดี่ยวยืนยัน)
 
 หลักฐาน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-04-p2/` · รายงาน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-04-avegee-p2.md` (ภาษาไทย)
