@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:20:41.034Z",
+  "updatedAt": "2026-12-04T12:21:19.893Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,7 +278,7 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale P1 load perf diagnosis",
       "report": {
         "when": "06:27",
