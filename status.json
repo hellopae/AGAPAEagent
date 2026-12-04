@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:53:22.514Z",
+  "updatedAt": "2026-12-04T07:44:57.722Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby N3 zone 2 town",
       "report": {
         "when": "03:02",

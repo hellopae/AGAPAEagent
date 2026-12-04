@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-04T05:51:58.062Z",
+  "updatedAt": "2026-12-04T07:44:57.722Z",
   "entries": [
+    {
+      "id": "wl-261204-toby-hsor",
+      "datetime": "2026-12-04T07:44:57Z",
+      "displayDate": "4 ธ.ค. 2569",
+      "displayTime": "14:44",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby N3 zone 2 town",
+      "summary": "รอบแก้ทำเสร็จแล้ว แต่รายงานรอบแก้ส่งถึงผู้เรียกไม่ได้ เพราะรายงานชุดแรกถูกส่งไปแล้ว และช่องทางส่งรับได้ครั้งเดียว สรุปด้านล่างนี้จึงเป็นข้อความเดียวที่ผู้เรียกจะเห็นจากรอบนี้\n\n**Branch และเทสต์**\n- branch `toby/e8` HEAD ใหม่ = `5415df2f63d417c2b4bcd456c4df40a4a41fdc3e` (push แล้ว ไม่ได้ merge main)\n"
+    },
     {
       "id": "wl-261204-dale-ghgw",
       "datetime": "2026-12-04T05:51:58Z",
