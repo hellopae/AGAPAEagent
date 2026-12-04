@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:10:26.126Z",
+  "updatedAt": "2026-12-04T08:11:07.725Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby N3 zone 2 town",
+      "status": "working",
+      "task": "Toby N3b zone 2 follow-up",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",
