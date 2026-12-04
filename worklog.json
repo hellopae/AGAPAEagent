@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-04T12:21:19.893Z",
+  "updatedAt": "2026-12-04T12:36:23.460Z",
   "entries": [
+    {
+      "id": "wl-261204-dale-wkrq",
+      "datetime": "2026-12-04T12:36:23Z",
+      "displayDate": "4 ธ.ค. 2569",
+      "displayTime": "19:36",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale merge B1",
+      "summary": "ตัวที่แจ้งว่า fail เป็นแค่ลูปรอผลเทสต์ที่ผมตั้งไว้ และมันไม่กระทบงานนี้ ลูปนั้นหาบรรทัด `# fail` แต่ผลเทสต์ของ Node รุ่นนี้ขึ้นต้นด้วย `ℹ fail` จึงไม่เคยเจอและถูกตัดตอนหมดเวลา\n\nผมอ่านผลเทสต์จริงจากไฟล์โดยตรงแล้ว ได้ tests 2811 / pass 2797 / fail 14 และรายงานไปใน handback ก่อนหน้านี้แล้ว จึงไม่ต้องทำ"
+    },
     {
       "id": "wl-261204-dale-d7kl",
       "datetime": "2026-12-04T12:21:19Z",
