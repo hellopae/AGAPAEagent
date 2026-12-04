@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-04T12:58:59.202Z",
+  "updatedAt": "2026-12-04T14:49:17.717Z",
   "entries": [
+    {
+      "id": "wl-261204-toby-nhqu",
+      "datetime": "2026-12-04T14:49:17Z",
+      "displayDate": "4 ธ.ค. 2569",
+      "displayTime": "21:49",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby P2 load fixes",
+      "summary": "รอบแก้ทำเสร็จแล้ว แต่รายงานรอบแก้ส่งถึงผู้เรียกไม่ได้ เพราะรายงานชุดแรกถูกส่งไปแล้ว และช่องทางส่งรับได้ครั้งเดียว สรุปด้านล่างนี้จึงเป็นข้อความเดียวที่ผู้เรียกจะเห็นจากรอบนี้\n\n**Branch และเทสต์**\n- branch `toby/e8` HEAD ใหม่ = `5415df2f63d417c2b4bcd456c4df40a4a41fdc3e` (push แล้ว ไม่ได้ merge main)\n"
+    },
     {
       "id": "wl-261204-dale-pmv6",
       "datetime": "2026-12-04T12:58:59Z",
