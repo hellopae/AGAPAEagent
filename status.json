@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:49:05.529Z",
+  "updatedAt": "2026-12-04T10:58:47.624Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale merge N3b",
+      "status": "working",
+      "task": "Dale P1 load perf diagnosis",
       "report": {
         "when": "06:27",
         "title": "Dale review+merge FB3-T3",
