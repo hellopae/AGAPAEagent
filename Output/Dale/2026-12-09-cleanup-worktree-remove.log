@@ -1,0 +1,182 @@
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261016T070305Z-e36ca370
+Deleted branch codex/20261016T070305Z-e36ca370 (was 19d1afe7).
+BRANCH-DELETED codex/20261016T070305Z-e36ca370
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261023T121019Z-cb557d1a
+warning: not deleting branch 'codex/20261023T121019Z-cb557d1a' that is not yet merged to
+         'refs/remotes/origin/codex/20261023T121019Z-cb557d1a', even though it is merged to HEAD.
+error: The branch 'codex/20261023T121019Z-cb557d1a' is not fully merged.
+If you are sure you want to delete it, run 'git branch -D codex/20261023T121019Z-cb557d1a'.
+BRANCH-KEPT codex/20261023T121019Z-cb557d1a
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261023T121024Z-3dc7736f
+warning: not deleting branch 'codex/20261023T121024Z-3dc7736f' that is not yet merged to
+         'refs/remotes/origin/codex/20261023T121024Z-3dc7736f', even though it is merged to HEAD.
+error: The branch 'codex/20261023T121024Z-3dc7736f' is not fully merged.
+If you are sure you want to delete it, run 'git branch -D codex/20261023T121024Z-3dc7736f'.
+BRANCH-KEPT codex/20261023T121024Z-3dc7736f
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261023T121107Z-194b7613
+warning: not deleting branch 'codex/20261023T121107Z-194b7613' that is not yet merged to
+         'refs/remotes/origin/codex/20261023T121107Z-194b7613', even though it is merged to HEAD.
+error: The branch 'codex/20261023T121107Z-194b7613' is not fully merged.
+If you are sure you want to delete it, run 'git branch -D codex/20261023T121107Z-194b7613'.
+BRANCH-KEPT codex/20261023T121107Z-194b7613
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261110T121432Z-0bf01475
+Deleted branch codex/20261110T121432Z-0bf01475 (was 812152d2).
+BRANCH-DELETED codex/20261110T121432Z-0bf01475
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261118T160738Z-45d5e9ef
+Deleted branch codex/20261118T160738Z-45d5e9ef (was ecc75fd3).
+BRANCH-DELETED codex/20261118T160738Z-45d5e9ef
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261120T053529Z-55223383
+warning: deleting branch 'codex/20261120T053529Z-55223383' that has been merged to
+         'refs/remotes/origin/codex/20261120T053529Z-55223383', but not yet merged to HEAD.
+Deleted branch codex/20261120T053529Z-55223383 (was 3d9fc00b).
+BRANCH-DELETED codex/20261120T053529Z-55223383
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261125T175747Z-ffecd0d9
+Deleted branch codex/20261125T175747Z-ffecd0d9 (was 3c8476bc).
+BRANCH-DELETED codex/20261125T175747Z-ffecd0d9
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261125T175806Z-fe33c172
+Deleted branch codex/20261125T175806Z-fe33c172 (was 3c8476bc).
+BRANCH-DELETED codex/20261125T175806Z-fe33c172
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261127T035540Z-21323db6
+Deleted branch codex/20261127T035540Z-21323db6 (was dd8ca124).
+BRANCH-DELETED codex/20261127T035540Z-21323db6
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261127T035600Z-b0f596fb
+Deleted branch codex/20261127T035600Z-b0f596fb (was c53d7da2).
+BRANCH-DELETED codex/20261127T035600Z-b0f596fb
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261127T041652Z-170c581f
+warning: deleting branch 'codex/20261127T041652Z-170c581f' that has been merged to
+         'refs/remotes/origin/codex/20261127T041652Z-170c581f', but not yet merged to HEAD.
+Deleted branch codex/20261127T041652Z-170c581f (was b5c41915).
+BRANCH-DELETED codex/20261127T041652Z-170c581f
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261127T041712Z-cd36dff8
+warning: deleting branch 'codex/20261127T041712Z-cd36dff8' that has been merged to
+         'refs/remotes/origin/codex/20261127T041712Z-cd36dff8', but not yet merged to HEAD.
+Deleted branch codex/20261127T041712Z-cd36dff8 (was 41b61dbf).
+BRANCH-DELETED codex/20261127T041712Z-cd36dff8
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261127T043633Z-d6fbb09d
+warning: deleting branch 'codex/20261127T043633Z-d6fbb09d' that has been merged to
+         'refs/remotes/origin/codex/20261127T043633Z-d6fbb09d', but not yet merged to HEAD.
+Deleted branch codex/20261127T043633Z-d6fbb09d (was deed9f21).
+BRANCH-DELETED codex/20261127T043633Z-d6fbb09d
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/20261127T043652Z-249731f8
+warning: deleting branch 'codex/20261127T043652Z-249731f8' that has been merged to
+         'refs/remotes/origin/codex/20261127T043652Z-249731f8', but not yet merged to HEAD.
+Deleted branch codex/20261127T043652Z-249731f8 (was d3b361bf).
+BRANCH-DELETED codex/20261127T043652Z-249731f8
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/avegee-map-queue-base-20261111
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/b3-result-screen-20261024
+Deleted branch codex/b3-result-screen-20261024 (was a7b1423a).
+BRANCH-DELETED codex/b3-result-screen-20261024
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/cyberhell-art-20261024
+Deleted branch codex/cyberhell-art-20261024 (was c089a4d7).
+BRANCH-DELETED codex/cyberhell-art-20261024
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/guard-cutscene-20261025
+Deleted branch codex/2026-10-25-guard-cutscene (was 24beecd2).
+BRANCH-DELETED codex/2026-10-25-guard-cutscene
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/nira-dock-courier-20261024
+Deleted branch codex/2026-10-24-nira-dock-courier (was d63e8176).
+BRANCH-DELETED codex/2026-10-24-nira-dock-courier
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/tea-rest-20261025
+Deleted branch codex/2026-10-26-zone2-terrain-repaint (was a341210f).
+BRANCH-DELETED codex/2026-10-26-zone2-terrain-repaint
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/team-hud-interrogation-20261025
+Deleted branch codex/2026-10-25-team-hud-interrogation (was ef6dda6a).
+BRANCH-DELETED codex/2026-10-25-team-hud-interrogation
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/west-sprites-20261024
+Deleted branch codex/west-sprites-20261024 (was 276a4cee).
+BRANCH-DELETED codex/west-sprites-20261024
+REMOVED /Users/agapae/agapae-work/.codex-worktrees/workers-travel-20261024
+Deleted branch codex/2026-10-24-workers-travel (was b27fdd04).
+BRANCH-DELETED codex/2026-10-24-workers-travel
+REMOVED /Users/agapae/agapae-work/.dale-worktrees/clean
+Deleted branch dale/fb3-clean2 (was e3ca71e8).
+BRANCH-DELETED dale/fb3-clean2
+REMOVED /Users/agapae/agapae-work/.dale-worktrees/deploy-size
+Deleted branch dale/webp (was 1ee18746).
+BRANCH-DELETED dale/webp
+REMOVED /Users/agapae/agapae-work/.dale-worktrees/hf-deva
+Deleted branch dale/hotfix-deva-heaven (was 72e3da04).
+BRANCH-DELETED dale/hotfix-deva-heaven
+REMOVED /Users/agapae/agapae-work/.dale-worktrees/mm
+Deleted branch dale/m-merge (was a23eb85b).
+BRANCH-DELETED dale/m-merge
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/.codex-worktrees/20261111T061744Z-511f18be
+Deleted branch codex/20261111T061744Z-511f18be (was 3075bdf5).
+BRANCH-DELETED codex/20261111T061744Z-511f18be
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/.codex-worktrees/20261111T061744Z-5af8d7b2
+Deleted branch codex/20261111T061744Z-5af8d7b2 (was 3075bdf5).
+BRANCH-DELETED codex/20261111T061744Z-5af8d7b2
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/.codex-worktrees/20261111T061838Z-695294b5
+Deleted branch codex/20261111T061838Z-695294b5 (was 3075bdf5).
+BRANCH-DELETED codex/20261111T061838Z-695294b5
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/.codex-worktrees/20261111T061838Z-6aabba3e
+Deleted branch codex/20261111T061838Z-6aabba3e (was 3075bdf5).
+BRANCH-DELETED codex/20261111T061838Z-6aabba3e
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/.codex-worktrees/20261111T061934Z-15ce4352
+Deleted branch codex/20261111T061934Z-15ce4352 (was 3075bdf5).
+BRANCH-DELETED codex/20261111T061934Z-15ce4352
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/.codex-worktrees/20261111T061934Z-3860ac5a
+Deleted branch codex/20261111T061934Z-3860ac5a (was 3075bdf5).
+BRANCH-DELETED codex/20261111T061934Z-3860ac5a
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/m1
+Deleted branch toby/m1-camera (was 1c10cfc8).
+BRANCH-DELETED toby/m1-camera
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/m2
+Deleted branch toby/m2-fx (was 75c27719).
+BRANCH-DELETED toby/m2-fx
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/m2base
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/n2
+Deleted branch toby/n2-sprite-idle (was b8512a9b).
+BRANCH-DELETED toby/n2-sprite-idle
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/n3-base
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/n3b
+Deleted branch toby/n3b-merit (was 2cbe3e13).
+BRANCH-DELETED toby/n3b-merit
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/o1
+Deleted branch toby/o1-frontier (was 4f5e8e64).
+BRANCH-DELETED toby/o1-frontier
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/o2
+Deleted branch toby/o2-battle-audit (was a4aff7d4).
+BRANCH-DELETED toby/o2-battle-audit
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p1
+Deleted branch toby/p1-early-game (was b514690f).
+BRANCH-DELETED toby/p1-early-game
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p2
+Deleted branch toby/p2-interrogation (was c2a7ce14).
+BRANCH-DELETED toby/p2-interrogation
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p3
+Deleted branch toby/p3-verdict-cutscene (was b147caab).
+BRANCH-DELETED toby/p3-verdict-cutscene
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p5
+Deleted branch toby/p5-map-exits (was 46fec0ff).
+BRANCH-DELETED toby/p5-map-exits
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p5b
+Deleted branch toby/p5b-art-insert (was 9b8b665f).
+BRANCH-DELETED toby/p5b-art-insert
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p5c
+Deleted branch toby/p5c-worker-scale (was 3e54b437).
+BRANCH-DELETED toby/p5c-worker-scale
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p6
+Deleted branch toby/p6-cauldron-fireball (was c2350791).
+BRANCH-DELETED toby/p6-cauldron-fireball
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/p7
+Deleted branch toby/p7-apply (was 9c6ca766).
+BRANCH-DELETED toby/p7-apply
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/q2
+Deleted branch toby/q2-hist (was bcb63ee9).
+BRANCH-DELETED toby/q2-hist
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/q3
+Deleted branch toby/q3-ui (was 50a05c8f).
+BRANCH-DELETED toby/q3-ui
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/q4
+Deleted branch toby/q4-map (was 472f1fad).
+BRANCH-DELETED toby/q4-map
+REMOVED /Users/agapae/agapae-work/.toby-worktrees/q5
+Deleted branch toby/q5-fx (was 1bc7110a).
+BRANCH-DELETED toby/q5-fx
+REMOVED /Users/agapae/agapae-work/AVEGEE/.codex-worktrees/2026-11-03-boat-deck-fit
+Deleted branch codex/2026-11-03-boat-deck-fit (was 0af570f0).
+BRANCH-DELETED codex/2026-11-03-boat-deck-fit
+REMOVED /Users/agapae/agapae-work/AVEGEE/.codex-worktrees/2026-11-03-cloud-organic-detail
+Deleted branch codex/2026-11-03-cloud-organic-detail (was 00cdd92a).
+BRANCH-DELETED codex/2026-11-03-cloud-organic-detail
+DONE
