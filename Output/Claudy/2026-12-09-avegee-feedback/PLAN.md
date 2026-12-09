@@ -1,0 +1,25 @@
+# แผนคิว · feedback 9 ธ.ค. 2569 (โหมด both · Codex Pro · Codex ขนาน ≤2 · Claude ทีละงาน)
+
+| รหัส | เรื่อง | ใบงาน / ผู้ทำ | สถานะ |
+|---|---|---|---|
+| OPS1 | โหมด both + push งานค้าง AVEGEE/AGAPAE | Claudy | AGAPAE push แล้ว (75b0845) · AVEGEE รอเทสต์ แล้ว push |
+| OPS2 | คุณเป้ปิด routine ประหยัด token | — (Dashboard รอบนี้พักข่าว/มังงะ/อีเมล/To Do แล้ว) | รับทราบ |
+| FN1 | ยามาเดินทับรั้ว/สะพาน/เสา ชายแดน 1–4 + เส้นทาง 1–2 2–3 3–4 · แยกชั้นบน | `briefs/2026-12-09-avegee-fn1-border-fences-astra.md` → Astra วิเคราะห์ → ใบงาน Codex ตามผล | Astra กำลังรัน |
+| GT1 | ลานประตูโซน 3 ทางไปโซน 2 เดินไม่ได้ | รวมใน FN1 (Astra → Codex) | Astra กำลังรัน |
+| GT2 | ลานประตูโซน 2 ต้องไปโซน 1 และ 3 ได้ | รวมใน FN1 (Astra → Codex) | Astra กำลังรัน |
+| BT1 | หนุมานหันขวาในศึก | `briefs/2026-12-09-avegee-battle-ko-hover-codex.md` Codex | คิว |
+| BT2 | แวน เฮลซิง ท่าล้มใหญ่เกิน | ใบงานเดียวกับ BT1 | คิว |
+| BT3 | วาดท่าล้มนอนของศัตรู | ใบงานเดียวกับ BT1 (Codex วาด) | คิว |
+| UI1 | hover ปุ่มไอคอน → เรืองทอง ไม่มีพื้นน้ำตาล | ใบงานเดียวกับ BT1 | คิว |
+| PF1 | ชายแดน 3–4 กระตุก | `briefs/2026-12-09-avegee-perf-border34-codex.md` Codex | คิว |
+| PF2 | Electron / ศึกโซน 4 ยังกระตุก → แก้ได้เลย | ใบงานเดียวกับ PF1 | คิว |
+| FX1 | เอฟเฟกต์ชายแดน 3–4 แบ่งครึ่ง → ผสมทั้งภาพ | ใบงานเดียวกับ PF1 | คิว |
+| ZM1 | ซูม 2 ระยะ ใกล้ยามากว่านี้ | ใบงานเดียวกับ PF1 | คิว |
+| LC1 | หลัง push ส่งลิงก์ดูแบบ local | Claudy (skill avegee-preview) หลัง push | คิว |
+| NM1 | ชื่อบิดาทัณฑสูรให้เลือก | `briefs/2026-12-09-avegee-nm1-father-name-rae.md` Rae | คิว |
+| MG1 | มินิเกม 4 อาคาร (ลานตรากตรำ ประตูสวรรค์ โลกัณฑ์นรก หอส่องกรรม) ทำครบแล้ว | ปิด · งานมินิเกมล่าสุดของ Codex ยกขึ้น main ในรอบ OPS1 | ปิด |
+| ST1 | Steam รอยืนยันตัวตน | รอคุณเป้แจ้ง | รอ |
+| CL1 | ล้างไฟล์ comment/ภาพตัวอย่างงานเก่า ทั้ง Claude และ Codex | `briefs/2026-12-09-cleanup-old-feedback-evidence.md` Dale | คิว |
+| O1 | T11 บาลานซ์ศึกอื่นนอกจากวาลดริก (จาก handoff 6 ธ.ค.) | ค้างเดิม — ทำหลังคิวนี้ | ค้าง |
+
+ลำดับ: เทสต์+push AVEGEE → Codex ×2 (BT/UI · PF/FX/ZM) → Astra จบ → Codex FN1/GT · Claude: Rae NM1 → Dale CL1 → Dale รีวิว+merge ทีละ branch
