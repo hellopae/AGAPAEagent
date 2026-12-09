@@ -32,6 +32,14 @@ commit message ที่มีคำว่า "note for Claude" = มีโน�
 → ถ้าคุณเป้สั่ง push: ให้ Dale ยกงาน (diff + ไฟล์ `??`) มาที่ clone ของเรา แล้วเทสต์และ push ที่นั่น ห้าม commit ใน worktree ของ Codex
 → เทสต์เต็มบน main อาจตกอยู่แล้ว (3 ธ.ค. ตก 36 ข้อ) ใช้เกณฑ์ "ไม่มีข้อตกใหม่" เทียบกับ main
 
+**ตั้งแต่ 9 ธ.ค.** โน้ตถึง Claude อยู่ที่ `AVEGEE/output/coordination/<date>-claude-reset/*.md` (อ่านได้) และ worktree จริงของ Codex
+อยู่ที่ `~/.codex/worktrees/<ชื่อ>/AVEGEE` — โฟลเดอร์ `output/coordination/2026-12-*` **ไม่ใช่ worktree แล้ว** (`git -C` ตกไปใช้ repo หลัก ได้ค่า dirty หลอกเท่ากันทุกโฟลเดอร์)
+worktree นี้มัก **มี commit ที่ยังไม่ push + งานไม่ commit** — ถ้าคุณเป้สั่ง push ยกมาแบบนี้ (9 ธ.ค. ใช้ได้):
+1. `git fetch <worktree-path> <branch>` ใน clone เรา → `merge-base --is-ancestor HEAD FETCH_HEAD` → `merge --ff-only FETCH_HEAD`
+2. คัดลอกไฟล์ `M` ทั้งหมด + ไฟล์ `??` **เฉพาะที่โค้ดอ้างชื่อไฟล์จริง** (`grep -rnoE` ชื่อภาพใน src/css) — Codex ทิ้งภาพรุ่นทดลองไว้หลายรุ่น
+3. module ใหม่ต้องเพิ่ม entry ใน import map ของ `index.html` และ bump `?v=` ของ module/CSS ที่แก้ (ไม่งั้นเทสต์ hand-over 7 ตก + เว็บเสิร์ฟของเก่า)
+4. commit ใน clone เรา → เทสต์เต็ม → push · ห้าม commit ใน worktree ของ Codex
+
 ## 2. ดึงเข้า clone ของเรา — เฉพาะตอน tree สะอาด
 `git status --porcelain` ว่าง → `git pull --ff-only` · ไม่ว่าง → หยุด ถามคุณเป้
 
