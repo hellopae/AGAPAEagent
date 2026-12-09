@@ -8,7 +8,7 @@
 | `set-status.mjs` | ตั้งสถานะ agent ด้วยมือ | คน |
 | `seed-firestore.mjs` | อัปโหลด status.json ขึ้น Firestore (ครั้งเดียวตอน setup) | คน |
 | `push-daily.mjs` | สรุปข่าวรายวัน → Firestore `agents/daily` | routine |
-| `push-limit.mjs` | % limit จริงจาก `oauth/usage` (fallback: ccusage) → `agents/claude_limit` | hook |
+| `push-limit.mjs` | เก็บชื่อไฟล์ไว้ให้ hook เดิมเรียกได้ ตัวสคริปต์จบทันที | hook |
 | `push-science-video.mjs` | validate + ส่ง batch/สถานะ Science Video → Firestore `agents/science_video` | Claude/ChatGPT routine |
 | `fetch-science-video.mjs` | อ่าน batch Science Video ปัจจุบัน เพื่อตรวจ fallback/idempotency | routine |
 | `youtube-auth.mjs` | ทำ OAuth กับช่องเจ้าของโดยตรงและเก็บ token นอก Git | คนรันครั้งแรก |
@@ -36,6 +36,8 @@ doc Firestore `agents/meetings` ไม่มีอะไรอ่านแล้
 ## ยกเลิกแล้ว: แอป AGAPAE Widget (macOS)
 
 **7 ก.ย. 2569 — Kittanate สั่งลบ** เพราะไม่ได้เปิดอีกตั้งแต่ถอด Office ออก และกินพื้นที่ 4.4 GB
+
+**9 ธ.ค. 2569** — ปิดการส่ง Claude Limit ไป Dashboard แล้ว ดู usage ผ่าน Terminal
 
 แอปเคยเป็นแหล่งเดียวของ **ตัวเลข limit จริง** (`fiveHourPct` / `sevenDayPct` ใน `agents/claude_limit`)
 และ `renderLimit()` บนเว็บเลือกใช้ตัวนี้ก่อน `pct` ของ ccusage เสมอ — ถ้าลบแอปเฉย ๆ
