@@ -26,3 +26,6 @@ main `b4db1413` (หลังยกงานมินิเกม 9 ธ.ค.) �
 
 ## เกณฑ์รับงาน
 ตารางทุกข้อ (บั๊ก/เทสต์ล้าสมัย · แก้อะไร) · เทสต์เต็ม `node --test --test-concurrency=6 tests/*.test.mjs` **fail 0** (ถ้ามีข้อที่แก้ไม่ได้ ให้เหตุผล)
+
+## อัปเดต 10 ธ.ค. 02:40 (Dale หลัง merge BT1-3/UI1 `e27cd778`)
+main ตก **17 ข้อ**: ข้อ 1 (krata-qte) และข้อ 3 (hand-over 7) ผ่านแล้ว · เพิ่ม 7 ข้อที่ตกอยู่แล้วบน `b4db1413`: C1 imported release aliases · FB2-10/15 keeper cards · interrogation-picker handbook · N4 scene.js town flow · prison-break "three foes" · Q2 guide HTML · theme-v4 simple sentence — ใช้รายชื่อจากการรันเต็มของคุณเองเป็นหลัก
