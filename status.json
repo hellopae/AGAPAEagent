@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:33:13.813Z",
+  "updatedAt": "2026-12-09T23:33:21.593Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale measures and merges PF2",
+      "status": "working",
+      "task": "Dale checks 3 leftover worktrees",
       "report": {
         "when": "19:36",
         "title": "Dale merge B1",
