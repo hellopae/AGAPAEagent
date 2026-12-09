@@ -164,3 +164,8 @@
 - `.toby-worktrees/.codex-worktrees/*` และ `.codex-worktrees/.codex-worktrees/*` เป็นซ้อนกัน (ชื่อ run ปนบนเส้นทาง) ลบด้วย `git worktree remove` ตาม path เต็มได้
 - ไม่แตะ `/Users/agapae/Documents/Work PAE/Claude/AVEGEE` และ `~/.codex/worktrees/*` · `.dale-worktrees` `.dale-wt` `.preview` ไม่มี worktree
 - ความเสี่ยงที่ยอมรับ: worktree `onboard-preview` (staged conflict ร่างเก่า 2 พ.ย.) และ `n1` `n4` (WIP ตอนชนลิมิต 17 ต.ค.) ตัดสินว่า "ถูกรับช่วงแบบเขียนใหม่" จากชื่อ merge ใน main — ถ้าคุณเป้อยากเก็บ ให้ถอดออกจากรายการ
+
+## ผลลบจริง (Claudy รัน 10 ธ.ค. หลังคุณเป้ยืนยัน "ที่เหลือลบได้เลย")
+- ลบ 88 อันตาม delete-list + 16 อันเพิ่ม (`2026-12-10-cleanup-worktrees-extra16.tsv`: ผังโซน 1 v6 z1-fx/z1-layout, ร่างโซน 1 v2 ×5, z3-hd-full ×7, worker-cook evidence, toby/fb3) = **104 อัน** ไม่มี FAIL
+- เหลือ 6 อันรอคุณเป้: e0a65816 · 154c9763 · cf57ad18 · 675203be · c61833a9 · d2c6d254 (+ PF2 dcdc585a ที่ยังรอ merge)
+- พื้นที่ว่าง /System/Volumes/Data: 452 → 561 GiB (คืน ~109 GiB) · กู้ branch ได้จาก tip ในไฟล์ tsv (`git branch <ชื่อ> <tip>`) จนกว่าจะ gc
