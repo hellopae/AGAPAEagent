@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:06:45.993Z",
+  "updatedAt": "2026-12-09T17:44:12.861Z",
   "agents": [
     {
       "id": "claudy",
@@ -279,7 +279,7 @@
         "ดูแล repo, build, API integrations"
       ],
       "status": "working",
-      "task": "Dale merge P2 + DPR compare",
+      "task": "Dale cleans old feedback/evidence",
       "report": {
         "when": "19:36",
         "title": "Dale merge B1",

@@ -2,7 +2,7 @@
 
 | รหัส | เรื่อง | ใบงาน / ผู้ทำ | สถานะ |
 |---|---|---|---|
-| OPS1 | โหมด both + push งานค้าง AVEGEE/AGAPAE | Claudy | AGAPAE push แล้ว (75b0845) · AVEGEE รอเทสต์ แล้ว push |
+| OPS1 | โหมด both + push งานค้าง AVEGEE/AGAPAE | Claudy | เสร็จ · AGAPAE 75b0845 · AVEGEE b4db1413 (เทสต์ตก 13 = 5 เดิม + 8 จาก commit Codex 9 ธ.ค. → T1) |
 | OPS2 | คุณเป้ปิด routine ประหยัด token | — (Dashboard รอบนี้พักข่าว/มังงะ/อีเมล/To Do แล้ว) | รับทราบ |
 | FN1 | ยามาเดินทับรั้ว/สะพาน/เสา ชายแดน 1–4 + เส้นทาง 1–2 2–3 3–4 · แยกชั้นบน | `briefs/2026-12-09-avegee-fn1-border-fences-astra.md` → Astra วิเคราะห์ → ใบงาน Codex ตามผล | Astra เสร็จ → `briefs/2026-12-10-avegee-fn1-gt-border-fences-codex.md` คิว Codex |
 | GT1 | ลานประตูโซน 3 ทางไปโซน 2 เดินไม่ได้ | รวมใน FN1 (Astra → Codex) | Astra เสร็จ → `briefs/2026-12-10-avegee-fn1-gt-border-fences-codex.md` คิว Codex |
@@ -15,11 +15,12 @@
 | PF2 | Electron / ศึกโซน 4 ยังกระตุก → แก้ได้เลย | ใบงานเดียวกับ PF1 | คิว |
 | FX1 | เอฟเฟกต์ชายแดน 3–4 แบ่งครึ่ง → ผสมทั้งภาพ | ใบงานเดียวกับ PF1 | คิว |
 | ZM1 | ซูม 2 ระยะ ใกล้ยามากว่านี้ | ใบงานเดียวกับ PF1 | คิว |
-| LC1 | หลัง push ส่งลิงก์ดูแบบ local | Claudy (skill avegee-preview) หลัง push | คิว |
+| LC1 | หลัง push ส่งลิงก์ดูแบบ local | Claudy (skill avegee-preview) | เสร็จ http://127.0.0.1:8942/ จาก clone main |
 | NM1 | ชื่อบิดาทัณฑสูรให้เลือก | Rae ร่าง 5 ชื่อ → คุณเป้เลือก **ทัณฑบดี (Thanthabodi)** 10 ธ.ค. → `briefs/2026-12-10-avegee-nm1-thanthabodi-codex.md` Codex ใส่เข้าเกม | คิว Codex |
 | MG1 | มินิเกม 4 อาคาร (ลานตรากตรำ ประตูสวรรค์ โลกัณฑ์นรก หอส่องกรรม) ทำครบแล้ว | ปิด · งานมินิเกมล่าสุดของ Codex ยกขึ้น main ในรอบ OPS1 | ปิด |
 | ST1 | Steam รอยืนยันตัวตน | รอคุณเป้แจ้ง | รอ |
-| CL1 | ล้างไฟล์ comment/ภาพตัวอย่างงานเก่า ทั้ง Claude และ Codex | `briefs/2026-12-09-cleanup-old-feedback-evidence.md` Dale | คิว |
+| CL1 | ล้างไฟล์ comment/ภาพตัวอย่างงานเก่า ทั้ง Claude และ Codex | `briefs/2026-12-09-cleanup-old-feedback-evidence.md` Dale | กำลังทำ |
+| T1 | เทสต์แดง 13 ข้อบน main | `briefs/2026-12-10-avegee-t1-red-tests-codex.md` Codex (คิวหลัง NM1) | คิว |
 | O1 | T11 บาลานซ์ศึกอื่นนอกจากวาลดริก (จาก handoff 6 ธ.ค.) | ค้างเดิม — ทำหลังคิวนี้ | ค้าง |
 
 ลำดับ: เทสต์+push AVEGEE → Codex ×2 (BT/UI · PF/FX/ZM) → Astra จบ → Codex FN1/GT · Claude: Rae NM1 → Dale CL1 → Dale รีวิว+merge ทีละ branch
