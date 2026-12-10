@@ -1,0 +1,97 @@
+diff --git a/src/final-event.js b/src/final-event.js
+index 24493e9f..c48d582a 100644
+--- a/src/final-event.js
++++ b/src/final-event.js
+@@ -26,6 +26,15 @@ export function nextFinalEncounter(s) {
+   const ruler = RULER_ORDER.find(k => !s.rulersCleared.includes(k));
+   return ruler ? `ruler:${ruler}` : 'boss';
+ }
++// Match the usable battle team, not stale selections of resting/exhausted reapers.
++export function needsFinalTeamHint(g, id) {
++  if (g.zone !== 'cyberhell' || g.battle || g.over || g.pendingReward || g.pendingRecovery ||
++      !(id === 'boss' || id?.startsWith('ruler:')) || nextFinalEncounter(g.finalEventState()) !== id) return false;
++  const team = g.finalPartyCrew().filter(c => !g.finalTeamWhy(c));
++  const selected = new Set(team.map(c => c.id));
++  return team.length < g.teamLimits.finalTeamMax &&
++    g.finalTeamCandidates().some(c => !selected.has(c.id) && !g.finalTeamWhy(c));
++}
+ export function winFinalEncounter(s, id, reward) {
+   if (s.activeEncounter !== id || s.rewardLedger[id]) return false;
+   if (id.startsWith('minion:')) s.minionsCleared = Number(id.split(':')[1]);
+diff --git a/src/i18n.js b/src/i18n.js
+index 5415f161..058e996f 100644
+--- a/src/i18n.js
++++ b/src/i18n.js
+@@ -168,6 +168,11 @@ const TH = {
+   'battle.prep.sub': 'กดได้ทุกช่อง ก่อนหลังไม่บังคับ',
+   'final.map.prepare': 'พัก ซื้อของ หรือจัดทีมผ่านนิราก่อนเริ่มศึกได้',
+   'final.map.walk': 'เดินไปหาผู้ท้าทายบนแผนที่เมื่อพร้อม',
++  'final.teamHint.title': 'ทีมยังไม่ครบ',
++  'final.teamHint.line': 'ยมทูตจากทุกโซนมาช่วยแล้ว ไปหานิราจัดทีมให้ครบ 6 คนก่อนเข้าสู้ดีไหม',
++  'final.teamHint.visit': 'ไปหานิรา',
++  'final.teamHint.fight': 'สู้เลย',
++  'final.teamHint.reinforcements': 'ไปหานิราเพื่อจัดทีมได้สูงสุด 6 คน',
+   'battle.prep.rest4': 'พักหลังฝ่าปีศาจ 4 ระลอก · เตรียมปลดปล่อยหัวหน้าทั้ง 4 โซน',
+   'battle.prep.rest8': 'หัวหน้าทั้ง 4 เป็นอิสระแล้ว · พักก่อนสู้บอสใหญ่',
+   'battle.prep.proof': 'แฟ้มหลักฐานพร้อม — ลดพลังบอส',
+@@ -499,6 +504,11 @@ const EN = {
+   'battle.prep.sub': 'Tap any slot, in any order',
+   'final.map.prepare': 'Rest, shop or arrange your team with Nira before fighting.',
+   'final.map.walk': 'Walk to the challenger on the map when ready.',
++  'final.teamHint.title': 'Team not full',
++  'final.teamHint.line': 'Reapers from every zone have arrived. Visit Nira to fill your team of 6 before the fight?',
++  'final.teamHint.visit': 'Visit Nira',
++  'final.teamHint.fight': 'Fight now',
++  'final.teamHint.reinforcements': 'Visit Nira to field up to 6 reapers',
+   'battle.prep.rest4': 'Rest after four demon waves · prepare to free all four rulers',
+   'battle.prep.rest8': 'All four rulers are free · rest before the final boss',
+   'battle.prep.proof': 'Evidence file ready — boss weakened by',
+diff --git a/src/ui.js b/src/ui.js
+index 670eb354..04ee9738 100644
+--- a/src/ui.js
++++ b/src/ui.js
+@@ -2,7 +2,7 @@ import { specialCooldown } from './actor-recovery.js';
+ import { trainingProgress } from './training.js';
+ import { TRAINING_GAMES } from './minigames/training/index.js';
+ import { runTraining } from './minigames/training/host.js';
+-import { nextFinalEncounter, finalEventActors } from './final-event.js';
++import { nextFinalEncounter, finalEventActors, needsFinalTeamHint } from './final-event.js';
+ import { punishmentScene } from './punishment-scene.js';
+ import { merchantStock, medicineResult, medicineHp } from './progression.js';
+ import { TEA_BED_COST, DEFEAT_SCENE_MS, teaBackground, teaRoom, yamaDownImage } from './tea-recovery.js';
+@@ -1334,8 +1334,21 @@ function openFinalEncounter(id) {
+   const a = finalEventActors(g).find(a => a.id === id);
+   if (!a?.enabled || nextFinalEncounter(g.finalEventState()) !== id) return;
+   if (Math.hypot(g.player.x-a.x,g.player.y-a.y) > INTERACTION_REACH) { g.walkTo(a.x,a.y); return; }
++  const fight = () => { if (g.startFinalEncounter(id)) openBattle(afterBreachBattle); };
++  if (needsFinalTeamHint(g, id)) {
++    modal(`<h2>${esc(t('final.teamHint.title'))}</h2><p>${esc(t('final.teamHint.line'))}</p><div class="row"><button class="gold" data-final-nira>${esc(t('final.teamHint.visit'))}</button><button data-final-go>${esc(t('final.teamHint.fight'))}</button></div>`, d => {
++      d.querySelector('[data-final-nira]').onclick = () => {
++        dlg.close();
++        const nira = g.crewOf('nira');
++        if (nira) g.walkTo(nira.x, nira.y);
++        openNiraOffice();
++      };
++      d.querySelector('[data-final-go]').onclick = fight;
++    });
++    return;
++  }
+   modal(`<h2>${esc(a.name)}</h2><p>${esc(t('final.map.prepare'))}</p><div class="row"><button data-close>${esc(t('common.close'))}</button><button class="gold" data-final-go>${esc(t('event.prep.fight'))}</button></div>`, d => {
+-    d.querySelector('[data-final-go]').onclick = () => { if (g.startFinalEncounter(id)) openBattle(afterBreachBattle); };
++    d.querySelector('[data-final-go]').onclick = fight;
+   });
+ }
+ function openZoneEventAlert(ev) {
+@@ -4359,7 +4372,11 @@ function showPendingStory() {
+     pauseForDlg(); openDlg('intro-comic-dialog');
+     renderStoryComic(dlg, STORY[pending.key], () => dlg.close());
+     closed(() => {
+-      g.completeStory();
++      if (pending.key === 'cyber-reinforcements') {
++        storyPlaying = true;
++        modal(`<h2>${esc(STORY[pending.key].title)}</h2><p>${esc(t('final.teamHint.reinforcements'))}</p><button class="gold" data-close>${esc(t('common.close'))}</button>`);
++        closed(() => g.completeStory());
++      } else g.completeStory();
+     });
+     return;
+   }
