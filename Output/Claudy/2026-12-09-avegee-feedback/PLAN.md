@@ -24,3 +24,5 @@
 | O1 | T11 บาลานซ์ศึกอื่นนอกจากวาลดริก (จาก handoff 6 ธ.ค.) | ค้างเดิม — ทำหลังคิวนี้ | ค้าง |
 
 ลำดับ: เทสต์+push AVEGEE → Codex ×2 (BT/UI · PF/FX/ZM) → Astra จบ → Codex FN1/GT · Claude: Rae NM1 → Dale CL1 → Dale รีวิว+merge ทีละ branch
+
+- ST1 เพิ่ม (10 ธ.ค.): แอป Electron ทุก build ใช้ bundle id กลาง `com.github.Electron` / ชื่อ "Electron" → AppCleaner เด้งทุกครั้งที่ทิ้งแอปเก่า และ prefs ปนกับแอป Electron อื่น · ตอนเตรียม Steam ให้ Dale ตั้ง `appId` เป็น `com.agapae.avegee` + productName "AVEGEE" ใน `scripts/package-electron-mac.py` (เซฟอยู่ `~/Library/Application Support/AVEGEE` ไม่กระทบ แต่ต้องเช็คว่า path เซฟไม่เปลี่ยน)
