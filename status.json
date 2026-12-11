@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:52:16.846Z",
+  "updatedAt": "2026-12-11T19:13:23.698Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale reviews and merges TW2b",
+      "status": "working",
+      "task": "Dale reviews and merges SR1",
       "report": {
         "when": "19:42",
         "title": "Dale reviews and merges TW1",
