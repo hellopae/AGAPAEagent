@@ -71,13 +71,13 @@ title: **ลงโทษเรียบร้อย** / en: **Sentence Served**
 
 ไทย
 ```
-บรรยาย: ที่ลานตรากตรำ ธารลาวาไหลล้อมสามด้าน โทรจัน-9 หย่อนฝาท้องลงเป็นทางลาดบนพื้นหิน ทาน ยมทูตผู้คุมทัณฑ์ ช่วยกลิ้งหินขึ้นไปเรียงในที่ที่ปีศาจเคยยืนเป็นแถว ล้อไม้ลั่นเอี๊ยดทุกครั้งที่เขาลากของหนักออกจากลาน ไปวางที่ประตูหลังชายแดนล่างแล้ววนกลับมาเอาก้อนใหม่ แสงวงจรสีม่วงแดงในท้องวูบดับไปครั้งหนึ่ง แล้วไม่กลับมากะพริบอีกจนครบวาระ
+บรรยาย: ที่ลานตรากตรำ ธารลาวาไหลล้อมสามด้าน โทรจัน-9 หย่อนฝาท้องลงเป็นทางลาดบนพื้นหิน ซิสอ็อป ยมทูตผู้คุมทัณฑ์ ช่วยกลิ้งหินขึ้นไปเรียงในที่ที่ปีศาจเคยยืนเป็นแถว ล้อไม้ลั่นเอี๊ยดทุกครั้งที่เขาลากของหนักออกจากลาน ไปวางที่ประตูหลังชายแดนล่างแล้ววนกลับมาเอาก้อนใหม่ แสงวงจรสีม่วงแดงในท้องวูบดับไปครั้งหนึ่ง แล้วไม่กลับมากะพริบอีกจนครบวาระ
 โทรจัน-9: "หนัก ... แต่ข้ารู้ว่าข้ากำลังแบกอะไร ครั้งก่อนข้าแบกของที่ข้าไม่ได้เลือก"
 นิรา: "ท่านคะ กรอบประตูหลังชายแดนล่างตั้งขึ้นครบแล้วค่ะ ดิฉันจดไว้ในแฟ้มแล้ว"
 ```
 English
 ```
-Narration: At the exercise yard, with rivers of lava running on three sides, Trojan-9 lowers his hatch to the stone floor as a ramp. Taan, the reaper who keeps the sentence, helps roll stone after stone up into the place where the demons once stood in rows. His wooden wheels groan each time he drags the load out of the yard to the back door of the lower frontier, sets it down, and circles back for the next. The magenta circuit light in his belly goes out once, and does not flicker again until the sentence is done.
+Narration: At the exercise yard, with rivers of lava running on three sides, Trojan-9 lowers his hatch to the stone floor as a ramp. Sysop, the reaper who keeps the sentence, helps roll stone after stone up into the place where the demons once stood in rows. His wooden wheels groan each time he drags the load out of the yard to the back door of the lower frontier, sets it down, and circles back for the next. The magenta circuit light in his belly goes out once, and does not flicker again until the sentence is done.
 Trojan-9: "Heavy ... but I know what I am carrying. Last time I carried what I had not chosen."
 Nira: "Sir, the frame of the lower frontier's back door now stands complete. I have noted it in the file."
 ```
@@ -117,7 +117,7 @@ Trojan-9 ไปไหนต่อ: ยืนเป็นบานประตู
 - HOME-67: ชายสูงวัย เคราเทา แว่นกลม หมวกสีน้ำเงินแบบผู้ตรวจการ เสื้อโค้ตขาวขอบฟ้าเขียว ถือแผ่นกระจกโฮโลแกรม
 - WATSON-03: หุ่นตัวเล็กหัวกลม ผิวเงินขาวตัดม่วง ตาเลนส์สีฟ้าใหญ่ ถือแผ่นบันทึกเรืองเขียวมิ้นต์ (ตามภาพ ซึ่งเตี้ยกว่าที่บทเก่าเขียนว่า "สูงเพรียว" ให้ยึดภาพ)
 - โทรจัน-9: ม้าไม้สีน้ำตาล **ไม่มีเขา** แผงคอเป็นสายเคเบิล เหล็กรัดตัวเป็นปล้อง ลายวงจรเรืองสีม่วงแดงตามตัว **ตาสีอำพัน** ล้อไม้ซี่ใหญ่ ฝาท้องเป็นทางลาดไม้ (ตามภาพ `img/CyberHell/boss-frontier-cyberhell.webp`)
-- ทาน (ยมทูตผู้คุมทัณฑ์ที่เกมล็อกไว้): หน้าตาตามภาพทานโซน CyberHell ใน `img/CyberHell/` (crew-taan-cyberhell)
+- ซิสอ็อป (ยมทูตผู้คุมทัณฑ์ที่เกมล็อกไว้ = ทัณฑ์ในชื่อโซน 4): หน้าตาตามภาพทัณฑ์โซน CyberHell ใน `img/CyberHell/` (crew-taan-cyberhell)
 - โซ่บนทางลาดคือโซ่ของตัวม้าเอง ห้ามวาดเป็นโซ่ล่ามเขา
 - ปีศาจไม่ปรากฏในสามภาพนี้ (แถวปีศาจในฝาท้องเป็นภาพของศึก)
 
@@ -134,7 +134,7 @@ Trojan-9 ไปไหนต่อ: ยืนเป็นบานประตู
 ### ภาพ 2 — ลงโทษเรียบร้อย
 - ลานตรากตรำ: ลานหินเปิดด้านหน้า ล้อมสามด้านด้วยธารลาวา ลาวาส้มแดงเป็นแสงอุ่นเดียวในฉาก ที่เหลือเป็นม่วงเข้มของโซน 4
 - โทรจัน-9 มองด้านข้าง ล้อจมพื้นหินเล็กน้อย ทางลาดฝาท้องหย่อนลงพื้น ในท้องมีหินเทาก้อนใหญ่เรียงเป็นแถวแทนที่ที่ปีศาจเคยยืน แสงวงจรในท้องดับสนิท ตัวไม้เป็นรอยฝุ่นและเหงื่อไอร้อน หัวก้มตั้งใจ ไม่ใช่ท่าอับอาย
-- ใกล้ทางลาด ทาน (ยมทูตผู้คุมทัณฑ์) กำลังกลิ้งหินก้อนสุดท้ายขึ้นทางลาด
+- ใกล้ทางลาด ซิสอ็อป (ยมทูตผู้คุมทัณฑ์) กำลังกลิ้งหินก้อนสุดท้ายขึ้นทางลาด
 - ด้านหลังขอบลาน ยมบาทน้อยยืนกอดอกนิ่ง นิราจดลงแฟ้ม WATSON-03 ยกแผ่นบันทึก HOME-67 ยืนข้างพวกเขา ตัวเล็กในภาพ
 - ขอบลานมีกองหินที่เรียงไว้รอขนไปชายแดนล่าง (ประตูหลังอยู่คนละที่ ไม่ปรากฏในภาพนี้)
 - อารมณ์: หนัก ร้อน เหนื่อย แต่เป็นงานที่เขายอมรับ ไม่ใช่การประจาน
@@ -163,3 +163,6 @@ Trojan-9 ไปไหนต่อ: ยืนเป็นบานประตู
 
 ---
 _Claudy 11 ธ.ค. 2569: แก้ตาม Reese FIX LIST ข้อ 1–5 (`Output/Reese/2026-12-11-avegee-trojan9-court-factcheck.md`) + ปรับสีแสง/ตาม้าให้ตรงภาพยืนในเกม · ไม่ส่งตรวจซ้ำตามกติกา build_
+
+
+> Claudy 11 ธ.ค. 2569: แก้ชื่อผู้คุม "ทาน" (Claudy สะกดผิดตอนแก้ FIX LIST) → "ซิสอ็อป" / "Sysop" ตามที่คุณเป้ตัดสิน — ลูกทีม taan ใช้ชื่อโซน 4 ว่าซิสอ็อป (data.js `names.cyberhell`)
