@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:38:11.850Z",
+  "updatedAt": "2026-12-11T17:18:51.410Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby builds crew+guard walk GIFs",
       "report": {
         "when": "03:02",
