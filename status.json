@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:08:56.255Z",
+  "updatedAt": "2026-12-11T14:46:51.409Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale reviews and merges TJ2",
+      "status": "working",
+      "task": "Dale in-game check TW2+TJ2 locally",
       "report": {
         "when": "19:42",
         "title": "Dale reviews and merges TW1",
