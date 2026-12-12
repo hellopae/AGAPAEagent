@@ -1,0 +1,95 @@
+{
+ "th": {
+  "draws": 1086,
+  "blank": 0,
+  "blank_sample": [],
+  "grabbed": [
+   "down",
+   "side-left",
+   "side-right",
+   "up"
+  ],
+  "modes": {
+   "('serve', 'worker-th-meal-rig-v3.webp', False, False)": 262,
+   "('serve', 'th-walk.webp', False, True)": 20,
+   "('serve', 'worker-th-side-walk-v3.webp', False, True)": 52,
+   "('cook', 'worker-th-side-walk-v3.webp', False, True)": 91,
+   "('cook', 'worker-th-meal-rig-v3.webp', False, False)": 385,
+   "('auto', 'worker-th-side-walk-v3.webp', False, True)": 88,
+   "('auto', 'th-walk.webp', False, True)": 111,
+   "('auto', 'worker-th-meal-rig-v3.webp', False, False)": 77
+  },
+  "nseq": {
+   "worker:3": 52,
+   "worker:2": 91,
+   "worker:1": 63,
+   "worker:6": 4,
+   "worker:5": 21
+  }
+ },
+ "asia": {
+  "draws": 1650,
+  "blank": 0,
+  "blank_sample": [],
+  "grabbed": [
+   "down",
+   "side-left",
+   "side-right",
+   "up"
+  ],
+  "modes": {
+   "('auto', 'worker-asia-walk-meal-v4.webp', False, True)": 203,
+   "('cook', 'worker-asia-meal-v6.webp', False, False)": 579,
+   "('auto', 'worker-asia-meal-v6.webp', False, False)": 656,
+   "('serve', 'worker-asia-meal-v6.webp', False, False)": 13,
+   "('serve', 'asia-walk.webp', False, True)": 13,
+   "('auto', 'asia-walk.webp', False, True)": 68,
+   "('serve', 'worker-asia-walk-meal-v4.webp', False, True)": 49,
+   "('cook', 'worker-asia-walk-meal-v4.webp', False, True)": 69
+  },
+  "nseq": {
+   "worker:11": 77,
+   "worker:7": 92,
+   "worker:9": 49,
+   "worker:8": 69,
+   "worker:12": 34
+  }
+ },
+ "west": {
+  "draws": 3755,
+  "blank": 0,
+  "blank_sample": [],
+  "grabbed": [
+   "side-left",
+   "side-right"
+  ],
+  "modes": {
+   "('auto', 'worker-west-meal-v7.webp', False, False)": 1368,
+   "('auto', 'worker-west-walk-meal-v4.webp', False, True)": 2387
+  },
+  "nseq": {
+   "worker:17": 2,
+   "worker:13": 1591,
+   "worker:16": 794
+  }
+ },
+ "cyberhell": {
+  "draws": 2,
+  "blank": 0,
+  "blank_sample": [],
+  "grabbed": [
+   "down",
+   "side-left",
+   "side-right",
+   "up"
+  ],
+  "modes": {
+   "('auto', 'cyberhell-walk.webp', False, True)": 1,
+   "('auto', 'worker-cyberhell-walk-meal-v4.webp', False, True)": 1
+  },
+  "nseq": {
+   "worker:1": 1
+  }
+ },
+ "errs": []
+}
