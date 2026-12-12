@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-11T19:28:17.722Z",
+  "updatedAt": "2026-12-12T00:55:36.184Z",
   "entries": [
+    {
+      "id": "wl-261212-dale-e67t",
+      "datetime": "2026-12-12T00:55:36Z",
+      "displayDate": "12 ธ.ค. 2569",
+      "displayTime": "07:55",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale reviews and merges SR1b",
+      "summary": "**PASS** — ไม่มี FIX LIST\n\n- Merge commit: `b7b4d654` (`--no-ff` \"TW1:\") ถูก push ขึ้น main แบบไม่ force (`185ecaf2..b7b4d654`)\n- Pages SHA: `b7b4d654cc68a7a7199cd3aaefddc0dc82bc1021` (Deploy Pages run 48784064147 สำเร็จ)\n- หน้าเว็บจริง: `index.html` บน https://hellopae.github.io/AVEGEE/ มีแท็ก `tw1"
+    },
     {
       "id": "wl-261211-dale-p92z",
       "datetime": "2026-12-11T19:28:17Z",
