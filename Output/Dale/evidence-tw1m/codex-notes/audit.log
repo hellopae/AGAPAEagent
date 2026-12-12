@@ -1,0 +1,21 @@
+th-carry unit 22670 rune -
+th-thorns unit 30980 rune -
+th-shards unit 26361 rune -
+asia-carry unit 25030 rune -
+asia-thorns unit 27744 rune -
+asia-shards unit 27000 rune -
+west-carry unit 25857 rune -
+west-thorns unit 30887 rune -
+west-shards unit 27951 rune -
+cyberhell-carry unit 28121 rune 181
+cyberhell-thorns unit 33641 rune -
+cyberhell-shards unit 30601 rune 181
+worker-th-carry-side-v1.webp 425316 0d0956561870f6970cda2f0ab201ca0b852df44390009e51fb197a303a81cb22
+worker-th-carry-side-v1.json 2047 ce6e7f644b936c272fb09a2730850ee2eb9016fb782030b4be4a57019dfd0620
+worker-asia-carry-side-v1.webp 356272 fbd2436f90999d404bd788e5cba6e1a6fc20f7a16b59d5e8dc2d83f225e2984b
+worker-asia-carry-side-v1.json 2054 a4b8e8c95be4958c470f055a2d35711f65b68935a7e62b253112276f8fbcd2e9
+worker-west-carry-side-v1.webp 400548 79dcbf30760394d950b4b5d7e26a1776eed07629e92a5077e1d7faafd5e2f3c7
+worker-west-carry-side-v1.json 2055 43093de6612aedb6a87486fae700a519c1f1de3d3fcc94cb0e0d56b6214e9b47
+worker-cyberhell-carry-side-v1.webp 271630 db0edb045e22eb41ea7d243ee494baca78a738092b93f54607fa67782401db59
+worker-cyberhell-carry-side-v1.json 2035 d888d87fd45c1f35a6d87303c7e4d94547bdc9fad3dc2d19cd23130337f58d0b
+Counter({'webp': 1453766, 'json': 8191, 'frames': 192, 'loops': 36})

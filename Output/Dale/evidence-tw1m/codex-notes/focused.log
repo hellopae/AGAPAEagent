@@ -1,0 +1,35 @@
+✔ TW1: all 12 carry strips use the registered four-direction layout and background preload (34.08518ms)
+✔ TW1: live renderer crops the requested facing and freezes a stopped worker on frame zero (18.114838ms)
+✔ TW1: unavailable cargo metadata falls back to the original row (6.890223ms)
+✔ TW1: unavailable cargo image falls back to the original row (6.492042ms)
+✔ TW1: release entry and import aliases agree on the cache versions (21.744043ms)
+✔ TW1m: four zone-local lossless atlases with 24 padded right-facing frames each fit 5 MB (30.346656ms)
+✔ TW1m: distance, render scale, wrap, stop, mirror and side to vertical transitions (31.048794ms)
+✔ TW1m: pending atlas uses original side rows and leaves unrelated cargo alone (6.139931ms)
+✔ TW1m: offline atlas uses original side rows and leaves unrelated cargo alone (5.12454ms)
+(node:67255) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ a Thai worker gives exactly one portion and it visibly changes hands at the shared midpoint (11.256ms)
+✔ room projection keeps both sides of the same handoff at the same floor positions (2.339556ms)
+✔ the regular feed action starts a solo bite without a second debit or heal on animation end (1.599927ms)
+✔ the Thai side walk advances only with distance and uses all eight poses before looping (0.292119ms)
+✔ after receiving, the rice stays in the drawn grip through mouth contact and the bitten remainder (2.484804ms)
+✔ regional kitchen workers hand off one portion and reach the mouth with their own costume atlas (13.547292ms)
+✔ the game selects each worker pose and preserves fit and facing (40.654004ms)
+✔ the first download covers walking; work remains available on demand and resting uses its own existing pose (0.689328ms)
+✔ empty-handed walk cels fit their atlas and stay inside the 320 px cell (9.045991ms)
+✔ the Thai repair shadow reaches the far brick on both sides (0.502865ms)
+✔ A3 th: real escort positions choose walk direction and stop on an unchanged frame (2.904607ms)
+✔ A3 asia: real escort positions choose walk direction and stop on an unchanged frame (0.371027ms)
+✔ A3 west: real escort positions choose walk direction and stop on an unchanged frame (0.304471ms)
+✔ A3 cyberhell: real escort positions choose walk direction and stop on an unchanged frame (0.228743ms)
+✔ A3 pickup direction, cargo/work priority and v1 fallback retain their meaning (0.301346ms)
+✔ Sheet fallback draws all eight side cels and preserves up/down rows and fit (3.663557ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 444.007611

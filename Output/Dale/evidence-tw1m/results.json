@@ -1,0 +1,24 @@
+{
+ "west": {
+  "rice": {
+   "stopstable_1": false,
+   "stopstable_-1": false,
+   "tiles": 34
+  },
+  "thorns": {
+   "stopstable_1": false,
+   "stopstable_-1": false,
+   "tiles": 34
+  },
+  "shards": {
+   "stopstable_1": false,
+   "stopstable_-1": false,
+   "tiles": 34
+  }
+ },
+ "carry_side_requests": [
+  "worker-west-carry-side-v1.json",
+  "worker-west-carry-side-v1.webp"
+ ],
+ "errors": []
+}
