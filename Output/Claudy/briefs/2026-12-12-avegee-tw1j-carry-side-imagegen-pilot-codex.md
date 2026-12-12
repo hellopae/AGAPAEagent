@@ -3,7 +3,7 @@
 รันด้วย `--model gpt-6.3-astra --effort high`
 
 ## บริบท
-- **ท่าเดินมือเปล่าผ่านแล้ว:** คุณเป้ผ่านท่าเดินข้างแบบมือเปล่าครบ 4 โซนแล้ว (TW3c+TW3d+TW3e merge เข้า main แล้ว)
+- **ท่าเดินมือเปล่าผ่านแล้ว:** คุณเป้ผ่านท่าเดินข้างแบบมือเปล่าครบ 4 โซนแล้ว (TW3c+TW3d+TW3e merge เข้า main แล้วที่ `d10cfe1e`)
   - ใช้ atlas บน main เป็นฐานของท่าแบกของ
   - atlas: `worker-th-side-walk-v3.webp`, `worker-<asia|west|cyberhell>-walk-meal-v4.webp`
   - ตารางเฟรม: `TH_WALK_PARTS` ใน `src/worker-meal-rig-assets.js` และ `WORKER_REGION_RIGS.<zone>.walk` ใน `src/worker-region-rig-assets.js`
