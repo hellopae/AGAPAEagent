@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-12T03:23:44.531Z",
+  "updatedAt": "2026-12-12T03:55:09.133Z",
   "entries": [
+    {
+      "id": "wl-261212-dale-t2oe",
+      "datetime": "2026-12-12T03:55:09Z",
+      "displayDate": "12 ธ.ค. 2569",
+      "displayTime": "10:55",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale reviews and merges DR1",
+      "summary": "**PASS** — ไม่มี FIX LIST\n\n- Merge commit: `b7b4d654` (`--no-ff` \"TW1:\") ถูก push ขึ้น main แบบไม่ force (`185ecaf2..b7b4d654`)\n- Pages SHA: `b7b4d654cc68a7a7199cd3aaefddc0dc82bc1021` (Deploy Pages run 48784064147 สำเร็จ)\n- หน้าเว็บจริง: `index.html` บน https://hellopae.github.io/AVEGEE/ มีแท็ก `tw1"
+    },
     {
       "id": "wl-261212-dale-ooic",
       "datetime": "2026-12-12T03:23:44Z",
