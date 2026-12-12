@@ -1,0 +1,33 @@
+{
+ "steps": 150,
+ "steps_sample": [
+  "town th",
+  "town th: click |จัดทีม",
+  "town th: click |เพลิงว่าง",
+  "town th: click hud-open-court|เปิดศาล",
+  "fight kind 2 x1",
+  "fight kind 5 x1",
+  "fight kind 8 x1",
+  "fight kind 11 x1",
+  "fight kind 14 x1",
+  "zone asia",
+  "zone asia: click |บุญว่าง",
+  "zone asia: click hud-avatar|★★★\n          \n        \n",
+  "zone asia: click profile-tab-status|สถานะ :",
+  "zone asia: click |",
+  "zone asia: click |โจมตี",
+  "zone asia: click |บุญ\n            100/100",
+  "zone west: click |50",
+  "zone west: click |กานต์ว่าง",
+  "zone west: click hud-bag|",
+  "zone west: click |ยามายมบาทน้อย · ประจำโซน",
+  "zone west: click |",
+  "zone cyberhell",
+  "zone cyberhell: click |บุญว่าง",
+  "zone cyberhell: click hud-avatar|★★★\n          \n        \n",
+  "zone cyberhell: click |บุญพร้อม"
+ ],
+ "responses_4xx": {},
+ "broken_images": {},
+ "page_errors": []
+}
