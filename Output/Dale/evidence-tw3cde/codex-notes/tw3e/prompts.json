@@ -1,0 +1,314 @@
+[
+  {
+    "key": "th1-1",
+    "inputs": [
+      "ref/th1.png",
+      "ref/asia1.png",
+      "ref/thold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Long stride heel strike. The brightly lit NEAR THIGH travels diagonally forward to screen RIGHT and down to the grounded leading heel, toes slightly up. The smaller shadowed far leg is stretched way back to the LEFT, heel up, toes just touching ground. Clear inverted V gap. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th1-1.png",
+    "selected": true
+  },
+  {
+    "key": "th2-1",
+    "inputs": [
+      "ref/th2.png",
+      "ref/asia2.png",
+      "ref/thold1.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Down position. Foreground leg planted slightly ahead to screen right, knee flexed, sole flat. Far leg kicks BACK to the LEFT, knee bent, heel lifted, toes pointing down, behind the planted leg, foot entirely off ground. Clear gap. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th2-1.png",
+    "selected": true
+  },
+  {
+    "key": "th3-1",
+    "inputs": [
+      "ref/th3.png",
+      "ref/asia3.png",
+      "ref/thold3.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Passing pose. NEAR bright leg planted flat almost vertically under hip in foreground, straight down just slightly left. Far thigh lifted up toward screen RIGHT to a distinct bent round knee and its small shadowed foot peeks out to the RIGHT of the standing shin, toes right halfway up shin, clearly above ground. Do not hide the far foot. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th3-1.png",
+    "selected": true
+  },
+  {
+    "key": "th4-1",
+    "inputs": [
+      "ref/th4.png",
+      "ref/asia4.png",
+      "ref/thold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Wide forward swing, just before heel strike. Near leg slopes down BACK LEFT from hip, sole flat planted to left. Far (darker) leg reaches FORWARD RIGHT with knee slightly bent, foot up and toes tilted upwards, heel one fifth foot height above ground. Triangle of air between feet. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th4-1.png",
+    "selected": false
+  },
+  {
+    "key": "th4-2",
+    "inputs": [
+      "ref/th4.png",
+      "ref/asia4.png",
+      "ref/thold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Moderate forward swing, just before heel strike. Near leg slopes down BACK LEFT from hip, sole flat planted to left. Far (darker) leg reaches FORWARD RIGHT with knee slightly bent, foot up and toes tilted upwards, heel one fifth foot height above ground. Triangle of air between feet. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. PRIORITY: keep the original narrow stride width of first image with the EXACT same foot positions as first. Feet large, only a sliver of daylight between heel and toe. Upper thighs well-defined, far leg on the right shadowed, leg on left lighter. The length from belt to floor is a full 37% of the height.",
+    "transparent_background": true,
+    "raw": "raw/th4-2.png",
+    "selected": true
+  },
+  {
+    "key": "th5-1",
+    "inputs": [
+      "ref/th5.png",
+      "ref/asia5.png",
+      "ref/thold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Long stride heel strike. The lit foreground leg behind, extending down and back LEFT with heel raised, tiptoe on floor. Far leg diagonally forward RIGHT to the grounded leading heel, toes up a little. Clear inverted V gap. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th5-1.png",
+    "selected": false
+  },
+  {
+    "key": "th5-2",
+    "inputs": [
+      "ref/th5.png",
+      "ref/asia5.png",
+      "ref/thold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Long stride heel strike. The lit foreground leg behind, extending down and back LEFT with heel raised, tiptoe on floor. Far leg diagonally forward RIGHT to the grounded leading heel, toes up a little. Clear inverted V gap. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. Keep the leading foot large with toes only very slightly lifted, matching the length and angle of Image 1. Make the shorts a little fuller around the thighs and ensure they both lead up to the same belt, one small original pouch only. A natural, very slightly bent front knee and trailing toes just barely touching ground.",
+    "transparent_background": true,
+    "raw": "raw/th5-2.png",
+    "selected": false
+  },
+  {
+    "key": "th5-3",
+    "inputs": [
+      "ref/th5.png",
+      "ref/asia5.png",
+      "ref/thold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Long stride heel strike. The lit foreground leg behind, extending down and back LEFT with heel raised, tiptoe on floor. Far leg diagonally forward RIGHT to the grounded leading heel, toes up a little. Clear inverted V gap. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. Keep the exact same hip location and costume as image 1, including the little gold-trim tab below belt and the pouch. Fit the short pants directly BELOW the pouch with no overlap. Keep legs as short and stocky as original and the same hip width as original. The leading red foot is very broad and low, entire front heel planted.",
+    "transparent_background": true,
+    "raw": "raw/th5-3.png",
+    "selected": true
+  },
+  {
+    "key": "th6-1",
+    "inputs": [
+      "ref/th6.png",
+      "ref/asia6.png",
+      "ref/thold3.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Down position. Near leg drawn back LEFT heel up toes down behind the body, bent knee, foot entirely above ground. Far leg planted slightly forward to the RIGHT with flexed knee and sole flat. Clear gap. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th6-1.png",
+    "selected": true
+  },
+  {
+    "key": "th7-1",
+    "inputs": [
+      "ref/th7.png",
+      "ref/asia7.png",
+      "ref/thold1.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. High knee passing pose. Bright NEAR thigh raised forward almost horizontal to the RIGHT, clearly rounded bent knee, foot suspended in FRONT of the far leg and a little to the RIGHT, pointing right at mid shin height. Darker far leg bearing weight directly below the pouch with its foot FLAT on ground. Show both distinct feet with their own ankles. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th7-1.png",
+    "selected": false
+  },
+  {
+    "key": "th7-2",
+    "inputs": [
+      "ref/th7.png",
+      "ref/asia7.png",
+      "ref/thold1.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. High knee passing pose. Bright NEAR thigh raised forward almost horizontal to the RIGHT, clearly rounded bent knee, foot suspended in FRONT of the far leg and a little to the RIGHT, pointing right at mid shin height. Darker far leg bearing weight directly below the pouch with its foot FLAT on ground. Show both distinct feet with their own ankles. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. CRITICAL: Tuck the raised foot BACK directly over the planted foot, same x as planted foot plus just a few pixels. This is mid passing, NOT a forward stride or a kick. The raised shin folds back beneath the knee. Large broad feet. Keep body very squat. Deep dark brown shadows on the receding leg.",
+    "transparent_background": true,
+    "raw": "raw/th7-2.png",
+    "selected": true
+  },
+  {
+    "key": "th8-1",
+    "inputs": [
+      "ref/th8.png",
+      "ref/asia8.png",
+      "ref/thold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Wide forward swing just before heel strike. Far shadowed leg slopes down BACK LEFT from hip, sole flat planted to left. Near bright leg reaches FORWARD RIGHT knee slightly bent, foot up with toes tilted up, heel one fifth foot height above ground. Triangle of air between feet. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/th8-1.png",
+    "selected": false
+  },
+  {
+    "key": "th8-2",
+    "inputs": [
+      "ref/th8.png",
+      "ref/asia8.png",
+      "ref/thold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Moderate forward swing just before heel strike. Far shadowed leg slopes down BACK LEFT from hip, sole flat planted to left. Near bright leg reaches FORWARD RIGHT knee slightly bent, foot up with toes tilted up, heel one fifth foot height above ground. Triangle of air between feet. Dark charcoal brown SHORTS with TWO separate tailored short pant legs each ending in a narrow patterned gold triangle braid cuff above the knee. Natural crotch seam and distinct bent knees. Red skin only below the cuffs, chunky red bare feet with individual rounded toes. No skirt, no boots, no wraps, no stray red in fabric. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. PRIORITY: Keep a compact stride width, with the EXACT original feet positions and orientation in first image. Feet large, only a sliver of daylight between heel and toe. Upper thighs well-defined, raised leg on right lighter in foreground, standing leg on left in shadow. Distance from belt to floor is a full 37% of height.",
+    "transparent_background": true,
+    "raw": "raw/th8-2.png",
+    "selected": true
+  },
+  {
+    "key": "west1-1",
+    "inputs": [
+      "ref/west1.png",
+      "ref/asia1.png",
+      "ref/westold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Long stride heel strike. The brightly lit NEAR THIGH travels diagonally forward to screen RIGHT and down to the grounded leading heel, toes slightly up. The smaller shadowed far leg is stretched way back to the LEFT, heel up, toes just touching ground. Clear inverted V gap. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west1-1.png",
+    "selected": true
+  },
+  {
+    "key": "west2-1",
+    "inputs": [
+      "ref/west2.png",
+      "ref/asia2.png",
+      "ref/westold1.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Down position. Foreground leg planted slightly ahead to screen right, knee flexed, sole flat. Far leg kicks BACK to the LEFT, knee bent, heel lifted, toes pointing down, behind the planted leg, foot entirely off ground. Clear gap. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west2-1.png",
+    "selected": true
+  },
+  {
+    "key": "west3-1",
+    "inputs": [
+      "ref/west3.png",
+      "ref/asia3.png",
+      "ref/westold3.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Passing pose. NEAR bright leg planted flat almost vertically under hip in foreground, straight down just slightly left. Far thigh lifted up toward screen RIGHT to a distinct bent round knee and its small shadowed foot peeks out to the RIGHT of the standing shin, toes right halfway up shin, clearly above ground. Do not hide the far foot. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west3-1.png",
+    "selected": true
+  },
+  {
+    "key": "west4-1",
+    "inputs": [
+      "ref/west4.png",
+      "ref/asia4.png",
+      "ref/westold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Wide forward swing, just before heel strike. Near leg slopes down BACK LEFT from hip, sole flat planted to left. Far (darker) leg reaches FORWARD RIGHT with knee slightly bent, foot up and toes tilted upwards, heel one fifth foot height above ground. Triangle of air between feet. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west4-1.png",
+    "selected": false
+  },
+  {
+    "key": "west4-2",
+    "inputs": [
+      "ref/west4.png",
+      "ref/asia4.png",
+      "ref/westold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Moderate forward swing, just before heel strike. Near leg slopes down BACK LEFT from hip, sole flat planted to left. Far (darker) leg reaches FORWARD RIGHT with knee slightly bent, foot up and toes tilted upwards, heel one fifth foot height above ground. Triangle of air between feet. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. PRIORITY: keep the original narrow stride width of first image with the EXACT same foot positions as first. Feet large, only a sliver of daylight between heel and toe. Upper thighs well-defined, far leg on the right shadowed, leg on left lighter. The length from belt to floor is a full 37% of the height.",
+    "transparent_background": true,
+    "raw": "raw/west4-2.png",
+    "selected": true
+  },
+  {
+    "key": "west5-1",
+    "inputs": [
+      "ref/west5.png",
+      "ref/asia5.png",
+      "ref/westold4.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Long stride heel strike. The lit foreground leg behind, extending down and back LEFT with heel raised, tiptoe on floor. Far leg diagonally forward RIGHT to the grounded leading heel, toes up a little. Clear inverted V gap. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west5-1.png",
+    "selected": true
+  },
+  {
+    "key": "west6-1",
+    "inputs": [
+      "ref/west6.png",
+      "ref/asia6.png",
+      "ref/westold3.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Down position. Near leg drawn back LEFT heel up toes down behind the body, bent knee, foot entirely above ground. Far leg planted slightly forward to the RIGHT with flexed knee and sole flat. Clear gap. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west6-1.png",
+    "selected": true
+  },
+  {
+    "key": "west7-1",
+    "inputs": [
+      "ref/west7.png",
+      "ref/asia7.png",
+      "ref/westold1.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. High knee passing pose. Bright NEAR thigh raised forward almost horizontal to the RIGHT, clearly rounded bent knee, foot suspended in FRONT of the far leg and a little to the RIGHT, pointing right at mid shin height. Darker far leg bearing weight directly below the pouch with its foot FLAT on ground. Show both distinct feet with their own ankles. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west7-1.png",
+    "selected": false
+  },
+  {
+    "key": "west7-2",
+    "inputs": [
+      "ref/west7.png",
+      "ref/asia7.png",
+      "ref/westold1.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. High knee passing pose. Bright NEAR thigh raised forward almost horizontal to the RIGHT, clearly rounded bent knee, foot suspended in FRONT of the far leg and a little to the RIGHT, pointing right at mid shin height. Darker far leg bearing weight directly below the pouch with its foot FLAT on ground. Show both distinct feet with their own ankles. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. CRITICAL: Tuck the raised foot BACK directly over the planted foot, same x as planted foot plus just a few pixels. This is mid passing, NOT a forward stride or a kick. The raised shin folds back beneath the knee. Large broad feet. Keep body very squat. Deep dark brown shadows on the receding leg.",
+    "transparent_background": true,
+    "raw": "raw/west7-2.png",
+    "selected": true
+  },
+  {
+    "key": "west8-1",
+    "inputs": [
+      "ref/west8.png",
+      "ref/asia8.png",
+      "ref/westold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Wide forward swing just before heel strike. Far shadowed leg slopes down BACK LEFT from hip, sole flat planted to left. Near bright leg reaches FORWARD RIGHT knee slightly bent, foot up with toes tilted up, heel one fifth foot height above ground. Triangle of air between feet. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. ",
+    "transparent_background": true,
+    "raw": "raw/west8-1.png",
+    "selected": false
+  },
+  {
+    "key": "west8-2",
+    "inputs": [
+      "ref/west8.png",
+      "ref/asia8.png",
+      "ref/westold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Moderate forward swing just before heel strike. Far shadowed leg slopes down BACK LEFT from hip, sole flat planted to left. Near bright leg reaches FORWARD RIGHT knee slightly bent, foot up with toes tilted up, heel one fifth foot height above ground. Triangle of air between feet. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. PRIORITY: Keep a compact stride width, with the EXACT original feet positions and orientation in first image. Feet large, only a sliver of daylight between heel and toe. Upper thighs well-defined, raised leg on right lighter in foreground, standing leg on left in shadow. Distance from belt to floor is a full 37% of height.",
+    "transparent_background": true,
+    "raw": "raw/west8-2.png",
+    "selected": false
+  },
+  {
+    "key": "west8-3",
+    "inputs": [
+      "ref/west8.png",
+      "ref/asia8.png",
+      "ref/westold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Compact swing just before heel strike. Far shadowed leg slopes down BACK LEFT from hip, sole flat planted to left. Near bright leg reaches FORWARD RIGHT knee slightly bent, foot up with toes tilted up, heel one fifth foot height above ground. Triangle of air between feet. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. The foreground knee is UP, foot flying at an angle, in front of the darkened other leg. Precisely trace the distance between boots and their height in Image 1. Big thighs visible. Sole of raised boot must be 1/3 of a boot height above ground. Keep the belt high and hip purse small. No spread stance.",
+    "transparent_background": true,
+    "raw": "raw/west8-3.png",
+    "selected": false
+  },
+  {
+    "key": "west8-4",
+    "inputs": [
+      "ref/west8.png",
+      "ref/asia8.png",
+      "ref/westold2.png"
+    ],
+    "prompt": "Precise game sprite edit. Image 1 is the ONLY edit target. Image 2 reference for EXACT leg pose, stride width, foot tilt and overlap only. Image 3 old costume reference only, omit rope. Output one full character identical to first in same square composition, walking in profile towards screen right. Lock head, torso, swinging arms, hands, belt and pouch precisely. Redraw EVERYTHING below belt from scratch in same crisp dark ink outlines, warm painted shading and texture, same squat chibi proportions, short thick legs, same exact planted foot position. Exactly retain foot silhouettes in image one. Left boot standing still planted flat under pouch. Right boot in foreground elevated at mid shin, almost touching the left boot at the toe. The right knee is raised, bent. The boots are close together. Keep short brown leather tunic flap at waist. Two distinct dark chocolate trouser thighs visible between hips and boots. Two chunky chestnut brown leather ankle boots, distinct folded cuffs, rounded toes, dark soles. No fused boots or hidden thighs. Keep same silhouette scale and full feet visible, tiny clear margin under soles, clean transparent background, no ground, shadow, labels or effects. Keep same stride, fairly narrow. Exact orientation of the soles as first image. Redraw to make the knees and upper thighs read clearly as two separate legs.",
+    "transparent_background": true,
+    "raw": "raw/west8-4.png",
+    "selected": true
+  }
+]

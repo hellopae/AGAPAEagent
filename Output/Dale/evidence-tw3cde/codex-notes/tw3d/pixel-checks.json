@@ -1,0 +1,2118 @@
+{
+  "th": {
+    "files": [
+      {
+        "path": "img/workers/worker-th-side-walk-v3.webp",
+        "old": 542804,
+        "new": 550064,
+        "changed": 23295,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/workers/worker-th-sheet-v2.webp",
+        "old": 4066942,
+        "new": 4080580,
+        "changed": 22287,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/worker-rig-v1/th-walk.webp",
+        "old": 1933336,
+        "new": 1944188,
+        "changed": 22287,
+        "outside": 0,
+        "extended": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mask": null,
+        "changed": 0,
+        "hip": [
+          133,
+          207
+        ],
+        "hip_after": [
+          133,
+          207
+        ],
+        "toes": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "toes_after": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "reach": [
+          [
+            -38,
+            103.5
+          ],
+          [
+            93,
+            94.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -38,
+            103.5
+          ],
+          [
+            93,
+            94.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 45871,
+        "fallback_diff_after": 45871
+      },
+      {
+        "frame": 2,
+        "mask": [
+          83,
+          227,
+          140,
+          263
+        ],
+        "changed": 1186,
+        "hip": [
+          132,
+          207
+        ],
+        "hip_after": [
+          132,
+          207
+        ],
+        "toes": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "toes_after": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "reach": [
+          [
+            -38,
+            92.5
+          ],
+          [
+            58,
+            101.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -38,
+            92.5
+          ],
+          [
+            58,
+            101.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 39820,
+        "fallback_diff_after": 38649
+      },
+      {
+        "frame": 3,
+        "mask": [
+          74,
+          209,
+          194,
+          265
+        ],
+        "changed": 4396,
+        "hip": [
+          128,
+          205
+        ],
+        "hip_after": [
+          128,
+          205
+        ],
+        "toes": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "toes_after": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "reach": [
+          [
+            38,
+            103.5
+          ],
+          [
+            49,
+            68.5
+          ]
+        ],
+        "reach_after": [
+          [
+            38,
+            103.5
+          ],
+          [
+            49,
+            68.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 38122,
+        "fallback_diff_after": 34253
+      },
+      {
+        "frame": 4,
+        "mask": [
+          48,
+          211,
+          145,
+          290
+        ],
+        "changed": 2643,
+        "hip": [
+          131,
+          201
+        ],
+        "hip_after": [
+          131,
+          201
+        ],
+        "toes": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "toes_after": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "reach": [
+          [
+            11,
+            107.5
+          ],
+          [
+            79,
+            80.5
+          ]
+        ],
+        "reach_after": [
+          [
+            11,
+            107.5
+          ],
+          [
+            79,
+            80.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 42574,
+        "fallback_diff_after": 40873
+      },
+      {
+        "frame": 5,
+        "mask": [
+          69,
+          211,
+          184,
+          265
+        ],
+        "changed": 3997,
+        "hip": [
+          132,
+          207
+        ],
+        "hip_after": [
+          132,
+          207
+        ],
+        "toes": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "toes_after": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "reach": [
+          [
+            -37,
+            103.5
+          ],
+          [
+            94,
+            94.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -37,
+            103.5
+          ],
+          [
+            94,
+            94.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 43639,
+        "fallback_diff_after": 39982
+      },
+      {
+        "frame": 6,
+        "mask": [
+          71,
+          215,
+          187,
+          268
+        ],
+        "changed": 3889,
+        "hip": [
+          131,
+          209
+        ],
+        "hip_after": [
+          131,
+          209
+        ],
+        "toes": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "toes_after": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "reach": [
+          [
+            -37,
+            90.5
+          ],
+          [
+            59,
+            99.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -37,
+            90.5
+          ],
+          [
+            59,
+            99.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 41510,
+        "fallback_diff_after": 38031
+      },
+      {
+        "frame": 7,
+        "mask": [
+          82,
+          208,
+          192,
+          255
+        ],
+        "changed": 3517,
+        "hip": [
+          130,
+          202
+        ],
+        "hip_after": [
+          130,
+          202
+        ],
+        "toes": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "toes_after": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "reach": [
+          [
+            36,
+            106.5
+          ],
+          [
+            47,
+            71.5
+          ]
+        ],
+        "reach_after": [
+          [
+            36,
+            106.5
+          ],
+          [
+            47,
+            71.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 38729,
+        "fallback_diff_after": 36273
+      },
+      {
+        "frame": 8,
+        "mask": [
+          67,
+          217,
+          153,
+          279
+        ],
+        "changed": 3667,
+        "hip": [
+          133,
+          204
+        ],
+        "hip_after": [
+          133,
+          204
+        ],
+        "toes": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "toes_after": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "reach": [
+          [
+            9,
+            104.5
+          ],
+          [
+            77,
+            77.5
+          ]
+        ],
+        "reach_after": [
+          [
+            9,
+            104.5
+          ],
+          [
+            77,
+            77.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 45341,
+        "fallback_diff_after": 41708
+      }
+    ]
+  },
+  "asia": {
+    "files": [
+      {
+        "path": "img/workers/worker-asia-walk-meal-v4.webp",
+        "old": 1270106,
+        "new": 1282600,
+        "changed": 23567,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/workers/worker-asia-sheet-v2.webp",
+        "old": 3937306,
+        "new": 3951058,
+        "changed": 23567,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/worker-rig-v1/asia-walk.webp",
+        "old": 1879162,
+        "new": 1894702,
+        "changed": 23567,
+        "outside": 0,
+        "extended": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mask": null,
+        "changed": 0,
+        "hip": [
+          178,
+          202
+        ],
+        "hip_after": [
+          178,
+          202
+        ],
+        "toes": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "toes_after": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "reach": [
+          [
+            -35,
+            111.5
+          ],
+          [
+            100,
+            94.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -35,
+            111.5
+          ],
+          [
+            100,
+            94.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 2,
+        "mask": [
+          134,
+          234,
+          212,
+          272
+        ],
+        "changed": 2081,
+        "hip": [
+          179,
+          208
+        ],
+        "hip_after": [
+          179,
+          208
+        ],
+        "toes": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "toes_after": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "reach": [
+          [
+            -40,
+            93.5
+          ],
+          [
+            61,
+            98.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -40,
+            93.5
+          ],
+          [
+            61,
+            98.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 3,
+        "mask": [
+          140,
+          216,
+          212,
+          278
+        ],
+        "changed": 2713,
+        "hip": [
+          164,
+          204
+        ],
+        "hip_after": [
+          164,
+          204
+        ],
+        "toes": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "toes_after": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "reach": [
+          [
+            52,
+            102.0
+          ],
+          [
+            61,
+            64.5
+          ]
+        ],
+        "reach_after": [
+          [
+            52,
+            102.0
+          ],
+          [
+            61,
+            64.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 4,
+        "mask": [
+          97,
+          204,
+          230,
+          268
+        ],
+        "changed": 4749,
+        "hip": [
+          162,
+          199
+        ],
+        "hip_after": [
+          162,
+          199
+        ],
+        "toes": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "toes_after": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "reach": [
+          [
+            30,
+            107.0
+          ],
+          [
+            99,
+            77.5
+          ]
+        ],
+        "reach_after": [
+          [
+            30,
+            107.0
+          ],
+          [
+            99,
+            77.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 5,
+        "mask": [
+          100,
+          217,
+          220,
+          268
+        ],
+        "changed": 3763,
+        "hip": [
+          173,
+          205
+        ],
+        "hip_after": [
+          173,
+          205
+        ],
+        "toes": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "toes_after": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "reach": [
+          [
+            -30,
+            108.5
+          ],
+          [
+            105,
+            91.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -30,
+            108.5
+          ],
+          [
+            105,
+            91.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 6,
+        "mask": [
+          101,
+          218,
+          223,
+          270
+        ],
+        "changed": 3962,
+        "hip": [
+          170,
+          211
+        ],
+        "hip_after": [
+          170,
+          211
+        ],
+        "toes": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "toes_after": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "reach": [
+          [
+            -31,
+            90.5
+          ],
+          [
+            70,
+            95.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -31,
+            90.5
+          ],
+          [
+            70,
+            95.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 7,
+        "mask": [
+          134,
+          208,
+          235,
+          268
+        ],
+        "changed": 3715,
+        "hip": [
+          174,
+          198
+        ],
+        "hip_after": [
+          174,
+          198
+        ],
+        "toes": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "toes_after": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "reach": [
+          [
+            42,
+            108.0
+          ],
+          [
+            51,
+            70.5
+          ]
+        ],
+        "reach_after": [
+          [
+            42,
+            108.0
+          ],
+          [
+            51,
+            70.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 8,
+        "mask": [
+          102,
+          215,
+          196,
+          259
+        ],
+        "changed": 2584,
+        "hip": [
+          174,
+          199
+        ],
+        "hip_after": [
+          174,
+          199
+        ],
+        "toes": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "toes_after": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "reach": [
+          [
+            18,
+            107.0
+          ],
+          [
+            87,
+            77.5
+          ]
+        ],
+        "reach_after": [
+          [
+            18,
+            107.0
+          ],
+          [
+            87,
+            77.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      }
+    ]
+  },
+  "west": {
+    "files": [
+      {
+        "path": "img/workers/worker-west-walk-meal-v4.webp",
+        "old": 1298122,
+        "new": 1308348,
+        "changed": 20418,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/workers/worker-west-sheet-v2.webp",
+        "old": 3964698,
+        "new": 3975540,
+        "changed": 20418,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/worker-rig-v1/west-walk.webp",
+        "old": 1958302,
+        "new": 1956040,
+        "changed": 20418,
+        "outside": 0,
+        "extended": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mask": null,
+        "changed": 0,
+        "hip": [
+          177,
+          220
+        ],
+        "hip_after": [
+          177,
+          220
+        ],
+        "toes": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "reach": [
+          [
+            -24,
+            89.0
+          ],
+          [
+            109,
+            73.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -24,
+            89.0
+          ],
+          [
+            109,
+            73.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 2,
+        "mask": null,
+        "changed": 0,
+        "hip": [
+          171,
+          218
+        ],
+        "hip_after": [
+          171,
+          218
+        ],
+        "toes": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "toes_after": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "reach": [
+          [
+            -21,
+            79.0
+          ],
+          [
+            82,
+            84.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -21,
+            79.0
+          ],
+          [
+            82,
+            84.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 3,
+        "mask": [
+          142,
+          221,
+          246,
+          272
+        ],
+        "changed": 3204,
+        "hip": [
+          180,
+          213
+        ],
+        "hip_after": [
+          180,
+          213
+        ],
+        "toes": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "toes_after": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "reach": [
+          [
+            49,
+            89.5
+          ],
+          [
+            60,
+            54.0
+          ]
+        ],
+        "reach_after": [
+          [
+            49,
+            89.5
+          ],
+          [
+            60,
+            54.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 4,
+        "mask": [
+          121,
+          229,
+          212,
+          267
+        ],
+        "changed": 1819,
+        "hip": [
+          172,
+          215
+        ],
+        "hip_after": [
+          172,
+          215
+        ],
+        "toes": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "toes_after": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "reach": [
+          [
+            33,
+            89.0
+          ],
+          [
+            99,
+            57.5
+          ]
+        ],
+        "reach_after": [
+          [
+            33,
+            89.0
+          ],
+          [
+            99,
+            57.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 5,
+        "mask": [
+          100,
+          222,
+          243,
+          281
+        ],
+        "changed": 4904,
+        "hip": [
+          171,
+          218
+        ],
+        "hip_after": [
+          171,
+          218
+        ],
+        "toes": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "reach": [
+          [
+            -18,
+            91.0
+          ],
+          [
+            115,
+            75.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -18,
+            91.0
+          ],
+          [
+            115,
+            75.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 6,
+        "mask": [
+          96,
+          227,
+          242,
+          292
+        ],
+        "changed": 5123,
+        "hip": [
+          177,
+          220
+        ],
+        "hip_after": [
+          177,
+          220
+        ],
+        "toes": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "toes_after": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "reach": [
+          [
+            -27,
+            77.0
+          ],
+          [
+            76,
+            82.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -27,
+            77.0
+          ],
+          [
+            76,
+            82.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 7,
+        "mask": [
+          135,
+          216,
+          247,
+          263
+        ],
+        "changed": 3265,
+        "hip": [
+          184,
+          211
+        ],
+        "hip_after": [
+          184,
+          211
+        ],
+        "toes": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "toes_after": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "reach": [
+          [
+            45,
+            91.5
+          ],
+          [
+            56,
+            56.0
+          ]
+        ],
+        "reach_after": [
+          [
+            45,
+            91.5
+          ],
+          [
+            56,
+            56.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 8,
+        "mask": [
+          129,
+          225,
+          217,
+          261
+        ],
+        "changed": 2103,
+        "hip": [
+          173,
+          213
+        ],
+        "hip_after": [
+          173,
+          213
+        ],
+        "toes": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "toes_after": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "reach": [
+          [
+            32,
+            91.0
+          ],
+          [
+            98,
+            59.5
+          ]
+        ],
+        "reach_after": [
+          [
+            32,
+            91.0
+          ],
+          [
+            98,
+            59.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      }
+    ]
+  },
+  "cyberhell": {
+    "files": [
+      {
+        "path": "img/workers/worker-cyberhell-walk-meal-v4.webp",
+        "old": 1335254,
+        "new": 1341448,
+        "changed": 31240,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/workers/worker-cyberhell-sheet-v2.webp",
+        "old": 3866808,
+        "new": 3913216,
+        "changed": 31240,
+        "outside": 0,
+        "extended": 0
+      },
+      {
+        "path": "img/worker-rig-v1/cyberhell-walk.webp",
+        "old": 1902862,
+        "new": 1903556,
+        "changed": 31240,
+        "outside": 0,
+        "extended": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mask": [
+          118,
+          229,
+          172,
+          268
+        ],
+        "changed": 764,
+        "hip": [
+          195,
+          213
+        ],
+        "hip_after": [
+          195,
+          213
+        ],
+        "toes": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "toes_after": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "reach": [
+          [
+            -38,
+            101.0
+          ],
+          [
+            97,
+            88.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -38,
+            101.0
+          ],
+          [
+            97,
+            88.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 2,
+        "mask": [
+          97,
+          223,
+          248,
+          291
+        ],
+        "changed": 6139,
+        "hip": [
+          194,
+          215
+        ],
+        "hip_after": [
+          194,
+          215
+        ],
+        "toes": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "reach": [
+          [
+            -41,
+            90.0
+          ],
+          [
+            51,
+            92.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -41,
+            90.0
+          ],
+          [
+            51,
+            92.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 3,
+        "mask": [
+          133,
+          212,
+          251,
+          280
+        ],
+        "changed": 4418,
+        "hip": [
+          168,
+          211
+        ],
+        "hip_after": [
+          168,
+          211
+        ],
+        "toes": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "toes_after": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "reach": [
+          [
+            53,
+            96.0
+          ],
+          [
+            65,
+            53.5
+          ]
+        ],
+        "reach_after": [
+          [
+            53,
+            96.0
+          ],
+          [
+            65,
+            53.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 4,
+        "mask": [
+          108,
+          214,
+          242,
+          276
+        ],
+        "changed": 5576,
+        "hip": [
+          173,
+          210
+        ],
+        "hip_after": [
+          173,
+          210
+        ],
+        "toes": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "toes_after": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "reach": [
+          [
+            24,
+            97.0
+          ],
+          [
+            102,
+            70.5
+          ]
+        ],
+        "reach_after": [
+          [
+            24,
+            97.0
+          ],
+          [
+            102,
+            70.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 5,
+        "mask": [
+          126,
+          230,
+          237,
+          278
+        ],
+        "changed": 3545,
+        "hip": [
+          198,
+          223
+        ],
+        "hip_after": [
+          198,
+          223
+        ],
+        "toes": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "toes_after": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "reach": [
+          [
+            -41,
+            91.0
+          ],
+          [
+            94,
+            78.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -41,
+            91.0
+          ],
+          [
+            94,
+            78.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 6,
+        "mask": [
+          119,
+          233,
+          236,
+          281
+        ],
+        "changed": 3769,
+        "hip": [
+          190,
+          227
+        ],
+        "hip_after": [
+          190,
+          227
+        ],
+        "toes": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "reach": [
+          [
+            -37,
+            78.0
+          ],
+          [
+            55,
+            80.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -37,
+            78.0
+          ],
+          [
+            55,
+            80.0
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 7,
+        "mask": [
+          127,
+          213,
+          242,
+          272
+        ],
+        "changed": 3332,
+        "hip": [
+          191,
+          205
+        ],
+        "hip_after": [
+          191,
+          205
+        ],
+        "toes": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "toes_after": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "reach": [
+          [
+            30,
+            102.0
+          ],
+          [
+            42,
+            59.5
+          ]
+        ],
+        "reach_after": [
+          [
+            30,
+            102.0
+          ],
+          [
+            42,
+            59.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      },
+      {
+        "frame": 8,
+        "mask": [
+          106,
+          219,
+          204,
+          281
+        ],
+        "changed": 3697,
+        "hip": [
+          194,
+          208
+        ],
+        "hip_after": [
+          194,
+          208
+        ],
+        "toes": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "toes_after": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "reach": [
+          [
+            3,
+            99.0
+          ],
+          [
+            81,
+            72.5
+          ]
+        ],
+        "reach_after": [
+          [
+            3,
+            99.0
+          ],
+          [
+            81,
+            72.5
+          ]
+        ],
+        "ground": 319,
+        "delta": 0,
+        "outside": 0,
+        "fallback_diff_before": 0,
+        "fallback_diff_after": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+
+Interrupted while running:
+
+⚠ tests/scene-zones.test.mjs (tests/scene-zones.test.mjs:1:1)
+⚠ tests/skill-atk.test.mjs (tests/skill-atk.test.mjs:1:1)
+⚠ tests/sl1-tea-room.test.mjs (tests/sl1-tea-room.test.mjs:1:1)
+⚠ tests/sl3-krata-room.test.mjs (tests/sl3-krata-room.test.mjs:1:1)
+⚠ tests/sl4-tarang-room.test.mjs (tests/sl4-tarang-room.test.mjs:1:1)
+⚠ tests/tw2-enemy-walk-vertical.test.mjs (tests/tw2-enemy-walk-vertical.test.mjs:1:1)
+✖ tests/scene-zones.test.mjs (381581.941581ms)
+✔ skill atk: new sprites decode as 512x512 RGBA with transparent corners (264.70626ms)
+✔ skill atk: manifest, catalog and preload tier cover all four outfits (51.497352ms)
+✔ ART-ATK2: Asia revision preserves canvas, character height and foot baseline (273.136312ms)
+✔ skill atk: real artUrl and heroAtk select the outfit pose and face right during a fire skill (120.660068ms)
+✔ skill atk: release imports share the preload owner and use a versioned image catalog (107.570471ms)
+(node:38514) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ SL1 floor follows one normalized polygon and stops keyboard movement at the front rail and bed (165.907143ms)
+✔ SL1 seat, bed and stairs are reachable through room pointer movement (78.395619ms)
+✔ SL2 table and cushions block walking from either side and preserve the table and rail draw order (63.06855ms)
+(node:38515) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ SL3 keeps the stone courtyard, three pads, training and carpet reachable (227.226882ms)
+✔ SL3 stops at the jar, forge and shed bases; each occluder sorts by Yama’s feet (161.10947ms)
+✔ SL3 cloud mask covers the buildings, stone and front rail while leaving the lava and cliffs out (2.066609ms)
+(node:38516) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ SL4 Thai prison keeps the cell pads, roster, guard, carpet and bottom gate connected (57.623185ms)
+✔ SL4 cloud shadow follows the roof and terrace, including the carpet and stairs (0.963138ms)
+✔ SL4 room movement stops at a plinth, sorts Yama on both sides and keeps the soul name above the rail (239.006668ms)
+(node:38517) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all 17 monsters have transparent 4×2 sheets with distinct poses and a grounded pivot (3626.840718ms)
+✔ frontier walk chooses down/up rows at the shared gait phase and keeps the side fallback (9.063091ms)
+✔ all enemy vertical sheets preload in the background and modules use their release URLs (54.57371ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 1
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 381597.76729
+
+✖ failing tests:
+
+test at tests/scene-zones.test.mjs:1:1
+✖ tests/scene-zones.test.mjs (381581.941581ms)
+  'Promise resolution is still pending but the event loop has already resolved'

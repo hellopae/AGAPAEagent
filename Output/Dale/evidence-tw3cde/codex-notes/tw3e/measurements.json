@@ -1,0 +1,500 @@
+{
+  "identical": {
+    "img/workers/worker-asia-walk-meal-v4.webp": "4480155a0a10a0c45c1fc14000958700f657aafa8c6aa1cb326c001af2da97b4",
+    "img/workers/worker-asia-sheet-v2.webp": "3c340b5154c347361036cc6fe1193c576b895db0cbbfa44b6be5e495bf2c99d8",
+    "img/worker-rig-v1/asia-walk.webp": "65e20f726684f462d2139b910add4ea471372dcb84054eb2f173a4a719e20a30",
+    "img/workers/worker-cyberhell-walk-meal-v4.webp": "842298564865b7dda005026e03b72e7688f7c071ad1895d89034422954f4a407",
+    "img/workers/worker-cyberhell-sheet-v2.webp": "5bb86f1cc5a70454901af6e4a0b4271ff59ac8b1f5fa4353a9952a7e5f419e2a",
+    "img/worker-rig-v1/cyberhell-walk.webp": "eeb7e1640c8c02d746d679a59f3af2d479ab29f5274ec244dc175cf4b1810203"
+  },
+  "th": [
+    [
+      {
+        "path": "img/workers/worker-th-side-walk-v3.webp",
+        "before": 550064,
+        "after": 518714,
+        "outside": 0,
+        "near": {
+          "bytes": 547992,
+          "maxErr": 0,
+          "diff": 0
+        },
+        "q100": {
+          "bytes": 227738,
+          "maxErr": 49,
+          "diff": 182675
+        }
+      },
+      {
+        "path": "img/workers/worker-th-sheet-v2.webp",
+        "before": 4080580,
+        "after": 4077532,
+        "outside": 0
+      },
+      {
+        "path": "img/worker-rig-v1/th-walk.webp",
+        "before": 1944188,
+        "after": 1950756,
+        "outside": 0
+      }
+    ],
+    [
+      {
+        "frame": "th1",
+        "selected": "th1-1",
+        "tries": 1,
+        "old": [
+          189.5,
+          319
+        ],
+        "new": [
+          190.5,
+          319
+        ],
+        "dx": 1.0,
+        "span": [
+          [
+            155,
+            225
+          ],
+          [
+            162,
+            220
+          ]
+        ],
+        "changed": 12125,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "th2",
+        "selected": "th2-1",
+        "tries": 1,
+        "old": [
+          154.0,
+          319
+        ],
+        "new": [
+          156.0,
+          319
+        ],
+        "dx": 2.0,
+        "span": [
+          [
+            118,
+            191
+          ],
+          [
+            123,
+            190
+          ]
+        ],
+        "changed": 9541,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "th3",
+        "selected": "th3-1",
+        "tries": 1,
+        "old": [
+          130.0,
+          319
+        ],
+        "new": [
+          128.5,
+          319
+        ],
+        "dx": -1.5,
+        "span": [
+          [
+            94,
+            167
+          ],
+          [
+            96,
+            162
+          ]
+        ],
+        "changed": 9200,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "th4",
+        "selected": "th4-2",
+        "tries": 2,
+        "old": [
+          106.0,
+          319
+        ],
+        "new": [
+          103.5,
+          319
+        ],
+        "dx": -2.5,
+        "span": [
+          [
+            70,
+            143
+          ],
+          [
+            66,
+            142
+          ]
+        ],
+        "changed": 12142,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "th5",
+        "selected": "th5-3",
+        "tries": 3,
+        "old": [
+          189.5,
+          319
+        ],
+        "new": [
+          187.5,
+          319
+        ],
+        "dx": -2.0,
+        "span": [
+          [
+            155,
+            225
+          ],
+          [
+            154,
+            222
+          ]
+        ],
+        "changed": 12174,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "th6",
+        "selected": "th6-1",
+        "tries": 1,
+        "old": [
+          154.0,
+          319
+        ],
+        "new": [
+          154.5,
+          319
+        ],
+        "dx": 0.5,
+        "span": [
+          [
+            118,
+            191
+          ],
+          [
+            121,
+            189
+          ]
+        ],
+        "changed": 10352,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "th7",
+        "selected": "th7-2",
+        "tries": 2,
+        "old": [
+          130.0,
+          319
+        ],
+        "new": [
+          128.5,
+          319
+        ],
+        "dx": -1.5,
+        "span": [
+          [
+            94,
+            167
+          ],
+          [
+            96,
+            162
+          ]
+        ],
+        "changed": 9673,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "th8",
+        "selected": "th8-2",
+        "tries": 2,
+        "old": [
+          106.0,
+          319
+        ],
+        "new": [
+          104.0,
+          319
+        ],
+        "dx": -2.0,
+        "span": [
+          [
+            70,
+            143
+          ],
+          [
+            66,
+            143
+          ]
+        ],
+        "changed": 12754,
+        "outside": 0,
+        "outside12": 0
+      }
+    ]
+  ],
+  "west": [
+    [
+      {
+        "path": "img/workers/worker-west-walk-meal-v4.webp",
+        "before": 1308348,
+        "after": 1309010,
+        "outside": 0
+      },
+      {
+        "path": "img/workers/worker-west-sheet-v2.webp",
+        "before": 3975540,
+        "after": 3960824,
+        "outside": 0
+      },
+      {
+        "path": "img/worker-rig-v1/west-walk.webp",
+        "before": 1956040,
+        "after": 1950514,
+        "outside": 0
+      }
+    ],
+    [
+      {
+        "frame": "west1",
+        "selected": "west1-1",
+        "tries": 1,
+        "old": [
+          246.5,
+          319
+        ],
+        "new": [
+          246.5,
+          319
+        ],
+        "dx": 0.0,
+        "span": [
+          [
+            216,
+            278
+          ],
+          [
+            216,
+            278
+          ]
+        ],
+        "changed": 11821,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "west2",
+        "selected": "west2-1",
+        "tries": 1,
+        "old": [
+          217.5,
+          319
+        ],
+        "new": [
+          216.0,
+          319
+        ],
+        "dx": -1.5,
+        "span": [
+          [
+            182,
+            254
+          ],
+          [
+            180,
+            253
+          ]
+        ],
+        "changed": 9631,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "west3",
+        "selected": "west3-1",
+        "tries": 1,
+        "old": [
+          193.5,
+          319
+        ],
+        "new": [
+          192.5,
+          319
+        ],
+        "dx": -1.0,
+        "span": [
+          [
+            158,
+            230
+          ],
+          [
+            163,
+            223
+          ]
+        ],
+        "changed": 7273,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "west4",
+        "selected": "west4-2",
+        "tries": 2,
+        "old": [
+          169.5,
+          319
+        ],
+        "new": [
+          170.0,
+          319
+        ],
+        "dx": 0.5,
+        "span": [
+          [
+            134,
+            206
+          ],
+          [
+            134,
+            207
+          ]
+        ],
+        "changed": 8784,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "west5",
+        "selected": "west5-1",
+        "tries": 1,
+        "old": [
+          246.5,
+          319
+        ],
+        "new": [
+          245.5,
+          319
+        ],
+        "dx": -1.0,
+        "span": [
+          [
+            216,
+            278
+          ],
+          [
+            218,
+            274
+          ]
+        ],
+        "changed": 10097,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "west6",
+        "selected": "west6-1",
+        "tries": 1,
+        "old": [
+          217.5,
+          319
+        ],
+        "new": [
+          217.0,
+          319
+        ],
+        "dx": -0.5,
+        "span": [
+          [
+            182,
+            254
+          ],
+          [
+            182,
+            253
+          ]
+        ],
+        "changed": 8892,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "west7",
+        "selected": "west7-2",
+        "tries": 2,
+        "old": [
+          193.5,
+          319
+        ],
+        "new": [
+          191.0,
+          319
+        ],
+        "dx": -2.5,
+        "span": [
+          [
+            158,
+            230
+          ],
+          [
+            158,
+            225
+          ]
+        ],
+        "changed": 8495,
+        "outside": 0,
+        "outside12": 0
+      },
+      {
+        "frame": "west8",
+        "selected": "west8-4",
+        "tries": 4,
+        "old": [
+          169.5,
+          319
+        ],
+        "new": [
+          170.0,
+          319
+        ],
+        "dx": 0.5,
+        "span": [
+          [
+            134,
+            206
+          ],
+          [
+            132,
+            209
+          ]
+        ],
+        "changed": 10984,
+        "outside": 0,
+        "outside12": 0
+      }
+    ]
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "asia2-1": {
+    "referenced_image_paths": [
+      "input/asia2.png",
+      "input/asia1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Restore the interrupted lower contour and shadow of the dark navy trouser fabric just below the two short red sash tips. Remove the flattened cut over the upper thigh with natural dark ink folds above the cream shin wraps. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/asia2-1.png",
+    "used": true
+  },
+  "asia3-1": {
+    "referenced_image_paths": [
+      "input/asia3.png",
+      "input/asia1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Remove the grey lump above the front wrapped shin. Ink a smooth trouser cuff meeting the cream bandages. The raised far foot stays behind the front shin. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/asia3-1.png",
+    "used": true
+  },
+  "asia4-1": {
+    "referenced_image_paths": [
+      "input/asia4.png",
+      "input/asia1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair the chopped pouch bottom, red sash and sliced thigh above the wrapped shin. Restore a curved outlined leather bag bottom and short red sash ends with natural cloth fold. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/asia4-1.png",
+    "used": true
+  },
+  "asia5-1": {
+    "referenced_image_paths": [
+      "input/asia5.png",
+      "input/asia1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Restore the clipped bottom of the hanging red sash beside the brown pouch. Paint two slightly uneven pointed fabric tips with continuous dark ink outlines over the dark pants. Join torn pouch bottom to trousers naturally. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/asia5-1.png",
+    "used": true
+  },
+  "asia6-1": {
+    "referenced_image_paths": [
+      "input/asia6.png",
+      "input/asia1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Restore the clipped bottom of the hanging red sash beside the brown pouch. Paint two slightly uneven pointed fabric tips with continuous dark ink outlines over the dark pants. Join torn pouch bottom to trousers naturally. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/asia6-1.png",
+    "used": true
+  },
+  "asia7-1": {
+    "referenced_image_paths": [
+      "input/asia7.png",
+      "input/asia1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Reconnect the lifted foreground bent thigh to its raised green sandaled foot directly above the other foot. Replace the triangular broken dark tunic and chopped jump in the cream shin wrappings with a rounded dark trouser knee and continuous wrapped ankle. Keep the raised foot exactly where it is. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/asia7-1.png",
+    "used": true
+  },
+  "asia8-1": {
+    "referenced_image_paths": [
+      "input/asia8.png",
+      "input/asia1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair the jagged cut edge below the pouch and the squared red sash tips meeting trousers. Ink the whole pouch bottom and natural folds into the trousers. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/asia8-1.png",
+    "used": true
+  },
+  "cyberhell1-1": {
+    "referenced_image_paths": [
+      "input/cyberhell1.png",
+      "input/cyberhell2.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Remove the sharp thin stray spike on the left outer edge behind the hip, joining the dark pants to the rear bent knee with a rounded fold. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell1-1.png",
+    "used": true
+  },
+  "cyberhell2-1": {
+    "referenced_image_paths": [
+      "input/cyberhell2.png",
+      "input/cyberhell1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Remove the cut across the rear bent thigh on the left and the small jagged protrusion beyond the front thigh on the right. Draw clean continuous fabric and round knee pad edges. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell2-1.png",
+    "used": true
+  },
+  "cyberhell3-1": {
+    "referenced_image_paths": [
+      "input/cyberhell3.png",
+      "input/cyberhell1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair the jagged stepped edges and broken gold knee pad in the crossing legs. Clearly separate foreground dark boot cuff with small oval copper knee pad from the raised far knee and boot behind. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell3-1.png",
+    "used": true
+  },
+  "cyberhell4-1": {
+    "referenced_image_paths": [
+      "input/cyberhell4.png",
+      "input/cyberhell1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair the horizontal slice through the hip and the smeared copper pads across the knees. Smooth rounded rear hip into thigh, clean individual dark boot cuffs with separate small oval copper pads. Preserve existing long stride. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell4-1.png",
+    "used": false
+  },
+  "cyberhell4-2": {
+    "referenced_image_paths": [
+      "input/cyberhell4.png",
+      "input/cyberhell8.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Keep the leftmost boot planted flat and pointing right, the rightmost foot lifted pointing right. The rear shin MUST slant diagonally UP RIGHT toward the crossing knee in the middle of the image, as in both images. Do NOT spread legs apart. The legs are passing one another. Smooth only the torn outline at the back hip below the pouch and the smeared copper knee pads where the legs cross. Trace the dark cuffs along the original diagonal. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell4-2.png",
+    "used": true
+  },
+  "cyberhell5-1": {
+    "referenced_image_paths": [
+      "input/cyberhell5.png",
+      "input/cyberhell1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Restore the horizontally sliced back hip into continuous trouser folds with a clean outline just below the leather belt pouch on the left. Connect thighs to knee guards. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell5-1.png",
+    "used": true
+  },
+  "cyberhell6-1": {
+    "referenced_image_paths": [
+      "input/cyberhell6.png",
+      "input/cyberhell1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Fix straight horizontal slice under belt pouch and through the top of the copper knee pad. Restore continuous curved dark pants, boot cuff and a single clear oval copper pad at front knee. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell6-1.png",
+    "used": true
+  },
+  "cyberhell7-1": {
+    "referenced_image_paths": [
+      "input/cyberhell7.png",
+      "input/cyberhell1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. The raised foreground leg has a broken knee melted into its boot. Paint a continuous rounded bent trouser knee with small oval copper knee patch, clear dark cuff and separate boot below. Keep both boots directly above one another. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell7-1.png",
+    "used": false
+  },
+  "cyberhell7-2": {
+    "referenced_image_paths": [
+      "input/cyberhell7.png",
+      "input/cyberhell3.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. EXACTLY TRACE BOTH BOOTS of image 1. This is a high stepping pose with the leg folded tightly. The large near boot is raised HIGH with its sole at y=280 immediately ON TOP OF the lower grounded boot ending at y=319. The front of the raised toe is at x=233. Do not move either or shift their separation. Fix only the small brown smear where the raised thigh meets this raised boot. Give the dark bent knee a TINY round copper pad and thin curved outline above boot. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell7-2.png",
+    "used": true
+  },
+  "cyberhell8-1": {
+    "referenced_image_paths": [
+      "input/cyberhell8.png",
+      "input/cyberhell1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Remove ragged slivers on rear outer thigh behind hip on left. Connect pants to rear knee with a clean curved dark boot cuff, small copper knee pad. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/cyberhell8-1.png",
+    "used": true
+  },
+  "th2-1": {
+    "referenced_image_paths": [
+      "input/th2.png",
+      "input/th1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Complete the broken lower outline of the small brown leather pouch below the left fist, rounding off the square missing corner, and continue the adjoining dark brown trouser folds and patterned gold cuff. Keep fingers and belt unchanged. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/th2-1.png",
+    "used": true
+  },
+  "th3-1": {
+    "referenced_image_paths": [
+      "input/th3.png",
+      "input/th1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Connect sliced gold trim of the raised far knee to its trouser leg, behind the nearer dark tunic. Define continuous curved hem with thin gold diamond lattice on its border. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/th3-1.png",
+    "used": true
+  },
+  "th4-1": {
+    "referenced_image_paths": [
+      "input/th4.png",
+      "input/th1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Restore the missing lower outline of the brown leather pouch, and repair the sliced brown fabric below the belt, connecting to the existing patterned gold hem. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/th4-1.png",
+    "used": true
+  },
+  "th5-1": {
+    "referenced_image_paths": [
+      "input/th5.png",
+      "input/th1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair horizontal slice directly below the belt under the pouch by joining the brown tunic to rear thigh in shadow with natural folds. Ink the pouch bottom. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/th5-1.png",
+    "used": true
+  },
+  "th6-1": {
+    "referenced_image_paths": [
+      "input/th6.png",
+      "input/th1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair horizontal slice directly below the belt under the pouch by joining the brown tunic to rear thigh in shadow. Remove jagged overhang in front. Ink the pouch bottom. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/th6-1.png",
+    "used": true
+  },
+  "th7-1": {
+    "referenced_image_paths": [
+      "input/th7.png",
+      "input/th1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repaint the broken plain gold smear on the raised front bent knee into a sweeping patterned gold trim with thin repeating diamond lattice as in image 2. Connect to the dark brown fabric of the raised knee. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/th7-1.png",
+    "used": true
+  },
+  "th8-1": {
+    "referenced_image_paths": [
+      "input/th8.png",
+      "input/th1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Round off chopped pouch bottom and complete the abruptly cut gold border on the rear thigh behind the front foot, with subtle thin gold diamond trim. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/th8-1.png",
+    "used": true
+  },
+  "west3-1": {
+    "referenced_image_paths": [
+      "input/west3.png",
+      "input/west1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair the straight cut through the dark thigh below the pouch. Add natural curved shadow and continuous boot cuff where the raised far leg passes behind the front leg. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/west3-1.png",
+    "used": true
+  },
+  "west4-1": {
+    "referenced_image_paths": [
+      "input/west4.png",
+      "input/west1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Complete the interrupted leather pouch outline and the sliced tunic edge at hip above the foreground boot cuff. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/west4-1.png",
+    "used": true
+  },
+  "west5-1": {
+    "referenced_image_paths": [
+      "input/west5.png",
+      "input/west1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Restore clipped brown leather pouch bottom on left and lower hem of leather tabard on right with dark continuous outline and natural folds meeting the thighs. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/west5-1.png",
+    "used": true
+  },
+  "west6-1": {
+    "referenced_image_paths": [
+      "input/west6.png",
+      "input/west1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Restore clipped leather pouch bottom on left, remove dark notch at rear bent knee and outline the sliced lower brown tunic hem, connecting naturally to trouser legs. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/west6-1.png",
+    "used": true
+  },
+  "west7-1": {
+    "referenced_image_paths": [
+      "input/west7.png",
+      "input/west1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Separate the raised foreground bent trouser knee from boot with a curved leather boot cuff. Ink a dark continuous outline to restore the pouch and knee above the high boot. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/west7-1.png",
+    "used": true
+  },
+  "west8-1": {
+    "referenced_image_paths": [
+      "input/west8.png",
+      "input/west1.png"
+    ],
+    "transparent_background": true,
+    "prompt": "Precise local edit of image 1, a 320x320 transparent game sprite. Output only image 1 in its original square canvas with exactly the same margins, scale, pose and silhouette, including the soles touching bottom. Image 2 is costume and ink style reference ONLY, never copy its pose. Keep the original body, head, arms, hands, belt, feet, toe positions and spacing unchanged. Inpaint only the tiny damaged patch between hips and knees in image 1. Repair tiny cut at lower edge of leather pouch, restore smooth outlines and natural transition to dark rear thigh below. Preserve the same leg directions and knee heights. Continue the existing fine near-black outlines, textured hand-inked shadows, warm highlights and original colors through the repair. No extra features or props, no ground shadow, text or border. Transparent background.",
+    "raw": "raw/west8-1.png",
+    "used": true
+  }
+}

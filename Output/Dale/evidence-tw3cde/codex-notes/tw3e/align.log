@@ -1,0 +1,16 @@
+th1-1 (-15, -6) before (np.float64(189.5), [155, 225]) after (np.float64(190.5), [162, 220]) bbox lower (39, 0, 222, 72) limits 15 232
+th2-1 (-8, 10) before (np.float64(154.0), [118, 191]) after (np.float64(156.0), [123, 190]) bbox lower (54, 0, 190, 72) limits 52 225
+th3-1 (-8, -16) before (np.float64(130.0), [94, 167]) after (np.float64(128.5), [96, 162]) bbox lower (94, 0, 188, 72) limits 44 223
+th4-2 (-7, -10) before (np.float64(106.0), [70, 143]) after (np.float64(103.5), [66, 142]) bbox lower (66, 0, 220, 72) limits 22 224
+th5-3 (-11, -3) before (np.float64(189.5), [155, 225]) after (np.float64(187.5), [154, 222]) bbox lower (47, 0, 226, 72) limits 26 228
+th6-1 (-12, -17) before (np.float64(154.0), [118, 191]) after (np.float64(154.5), [121, 189]) bbox lower (51, 0, 189, 72) limits 26 223
+th7-2 (-14, -21) before (np.float64(130.0), [94, 167]) after (np.float64(128.5), [96, 162]) bbox lower (90, 0, 189, 72) limits 38 228
+th8-2 (-8, -17) before (np.float64(106.0), [70, 143]) after (np.float64(104.0), [66, 143]) bbox lower (66, 0, 227, 72) limits 15 232
+west1-1 (-4, -2) before (np.float64(246.5), [216, 278]) after (np.float64(246.5), [216, 278]) bbox lower (82, 0, 286, 72) limits 69 289
+west2-1 (-5, -10) before (np.float64(217.5), [182, 254]) after (np.float64(216.0), [180, 253]) bbox lower (97, 0, 253, 72) limits 87 268
+west3-1 (-7, -27) before (np.float64(193.5), [158, 230]) after (np.float64(192.5), [163, 223]) bbox lower (160, 0, 267, 72) limits 95 269
+west4-2 (3, -5) before (np.float64(169.5), [134, 206]) after (np.float64(170.0), [134, 207]) bbox lower (134, 0, 283, 72) limits 77 285
+west5-1 (-2, -1) before (np.float64(246.5), [216, 278]) after (np.float64(245.5), [218, 274]) bbox lower (100, 0, 283, 72) limits 72 289
+west6-1 (-15, -6) before (np.float64(217.5), [182, 254]) after (np.float64(217.0), [182, 253]) bbox lower (93, 0, 253, 72) limits 72 280
+west7-2 (6, -5) before (np.float64(193.5), [158, 230]) after (np.float64(191.0), [158, 225]) bbox lower (158, 0, 254, 72) limits 96 272
+west8-4 (-5, -5) before (np.float64(169.5), [134, 206]) after (np.float64(170.0), [132, 209]) bbox lower (131, 0, 279, 72) limits 69 281

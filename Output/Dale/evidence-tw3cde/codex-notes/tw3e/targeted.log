@@ -1,0 +1,64 @@
+(node:93452) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ FN1 th:asia: post caps reject a tap and diagonal push, while the floor accepts both (367.564206ms)
+✔ FN1 asia:west: post caps reject a tap and diagonal push, while the floor accepts both (582.394425ms)
+✔ FN1 west:cyberhell: post caps reject a tap and diagonal push, while the floor accepts both (155.905875ms)
+✔ FN1 th: post caps reject a tap and diagonal push, while the floor accepts both (156.840275ms)
+✔ FN1 asia: post caps reject a tap and diagonal push, while the floor accepts both (66.636153ms)
+✔ FN1 west: post caps reject a tap and diagonal push, while the floor accepts both (57.074811ms)
+✔ FN1 cyberhell: post caps reject a tap and diagonal push, while the floor accepts both (73.150281ms)
+✔ FN1 th:asia: rail strips draw over both characters at and behind the base (3.513526ms)
+✔ FN1 asia:west: rail strips draw over both characters at and behind the base (3.023741ms)
+✔ FN1 west:cyberhell: rail strips draw over both characters at and behind the base (2.044498ms)
+✔ FN1 th: rail strips draw over both characters at and behind the base (1.648564ms)
+✔ FN1 asia: rail strips draw over both characters at and behind the base (1.64795ms)
+✔ FN1 west: rail strips draw over both characters at and behind the base (0.621166ms)
+✔ FN1 cyberhell: rail strips draw over both characters at and behind the base (1.015776ms)
+✔ GT: ordinary return commits through its own journey and keeps the destination harbour and T8c events untouched (1585.58946ms)
+✔ GT asia: actual courtyard input arms each exit separately and cannot leave during battle or recovery (253.321761ms)
+✔ GT asia: destination visit, boss lock and both sides of the seized arc (5.576855ms)
+✔ GT asia: pointer walking respects each lock before, during and after seizure (822.026708ms)
+✔ GT west: actual courtyard input arms each exit separately and cannot leave during battle or recovery (228.313268ms)
+✔ GT west: destination visit, boss lock and both sides of the seized arc (5.886021ms)
+✔ GT west: pointer walking respects each lock before, during and after seizure (909.429658ms)
+✔ FN1: a remounted courtyard relocates an old foot position near the same rail (4.764819ms)
+✔ FN1: changed modules and the UI entry use the current cache keys (11.402621ms)
+(node:93453) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ W4 public merits use green; karma and relief keep numeric colours, including blood donation (5.770762ms)
+✔ J4 mirror only blocks its foot, with reachable front and back depth ordering (2.387288ms)
+✔ J4 gate souls shift onto raised platforms and training is removed only there (31.531753ms)
+✔ J4 prison escort keeps soul until walking completes, rejects duplicate and transfers exactly once (512.933387ms)
+✔ J4 prison controls have no proximity gate and handbook renders all chapters together (2.263768ms)
+✔ UI-JW heaven has no crew fallback; queue keeps its existing courier and both arrive after walking (1224.260552ms)
+(node:93454) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ P5b boss zone 3: cane cutscene points at the v2 art, other zones unchanged, file is 1375x768 (21.238472ms)
+✔ P5b pier: the v5 ground repairs are gone (FB3-CLEAN2) - the registry is empty, the repair files are not in the tree or in the preload list, and the played ground repairs nothing at run time (6.239532ms)
+✔ P5b walk mask is untouched: pier floor strip still walkable, water beside it not (22.325245ms)
+✔ P5b worker sheet v2: 1280x4160, v1 stays for every zone and for thumbnails (P9: all four zones now have a v2 entry) (16.670532ms)
+✔ P5b worker rows follow what the worker is doing (v2) with natural escort walking on both atlas versions (1.736479ms)
+✔ P5b drawWorker falls back to the 12-row v2 sheet by row and the 4-row v1 sheet for a zone without v2 (P9: only an unknown zone falls back now) (7.674269ms)
+(node:93455) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all 17 monsters have transparent 4×2 sheets with distinct poses and a grounded pivot (5543.481615ms)
+✔ frontier walk chooses down/up rows at the shared gait phase and keeps the side fallback (12.953979ms)
+✔ all enemy vertical sheets preload in the background and modules use their release URLs (82.173499ms)
+✔ the game selects each worker pose and preserves fit and facing (179.731186ms)
+✔ the first download covers walking; work remains available on demand and resting uses its own existing pose (2.23782ms)
+✔ empty-handed walk cels fit their atlas and stay inside the 320 px cell (23.83657ms)
+✔ the Thai repair shadow reaches the far brick on both sides (0.767495ms)
+✔ A3 th: real escort positions choose walk direction and stop on an unchanged frame (13.088481ms)
+✔ A3 asia: real escort positions choose walk direction and stop on an unchanged frame (1.337094ms)
+✔ A3 west: real escort positions choose walk direction and stop on an unchanged frame (1.040507ms)
+✔ A3 cyberhell: real escort positions choose walk direction and stop on an unchanged frame (0.837535ms)
+✔ A3 pickup direction, cargo/work priority and v1 fallback retain their meaning (0.688792ms)
+✔ Sheet fallback draws all eight side cels and preserves up/down rows and fit (11.683632ms)
+ℹ tests 48
+ℹ suites 0
+ℹ pass 48
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6882.895734

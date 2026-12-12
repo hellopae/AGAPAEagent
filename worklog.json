@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-12T05:12:31.457Z",
+  "updatedAt": "2026-12-12T10:54:28.980Z",
   "entries": [
+    {
+      "id": "wl-261212-dale-sc50",
+      "datetime": "2026-12-12T10:54:28Z",
+      "displayDate": "12 ธ.ค. 2569",
+      "displayTime": "17:54",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale merges TW3c+d+e walk",
+      "summary": "**PASS** — ไม่มี FIX LIST\n\n- Merge commit: `b7b4d654` (`--no-ff` \"TW1:\") ถูก push ขึ้น main แบบไม่ force (`185ecaf2..b7b4d654`)\n- Pages SHA: `b7b4d654cc68a7a7199cd3aaefddc0dc82bc1021` (Deploy Pages run 48784064147 สำเร็จ)\n- หน้าเว็บจริง: `index.html` บน https://hellopae.github.io/AVEGEE/ มีแท็ก `tw1"
+    },
     {
       "id": "wl-261212-dale-kkpv",
       "datetime": "2026-12-12T05:12:31Z",

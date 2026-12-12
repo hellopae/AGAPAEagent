@@ -1,0 +1,2530 @@
+{
+  "th": {
+    "files": [
+      {
+        "path": "img/workers/worker-th-side-walk-v3.webp",
+        "bytes_before": 159658,
+        "bytes_after": 542804,
+        "rgba_changed": 3591,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/workers/worker-th-sheet-v2.webp",
+        "bytes_before": 4069108,
+        "bytes_after": 4066942,
+        "rgba_changed": 3589,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/worker-rig-v1/th-walk.webp",
+        "bytes_before": 1931144,
+        "bytes_after": 1933336,
+        "rgba_changed": 3589,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "box": null,
+        "mask_pixels": 0,
+        "hip_before": [
+          133,
+          207
+        ],
+        "hip_after": [
+          133,
+          207
+        ],
+        "toes_before": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "toes_after": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -38,
+            103.5
+          ],
+          [
+            93,
+            94.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -38,
+            103.5
+          ],
+          [
+            93,
+            94.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          45871,
+          45871
+        ],
+        "rgba_diffs_after": [
+          45871,
+          45871
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 2,
+        "box": [
+          162,
+          233,
+          168,
+          254
+        ],
+        "mask_pixels": 54,
+        "hip_before": [
+          132,
+          207
+        ],
+        "hip_after": [
+          132,
+          207
+        ],
+        "toes_before": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "toes_after": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -38,
+            92.5
+          ],
+          [
+            58,
+            101.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -38,
+            92.5
+          ],
+          [
+            58,
+            101.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          39874,
+          39874
+        ],
+        "rgba_diffs_after": [
+          39820,
+          39820
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 3,
+        "box": [
+          153,
+          221,
+          188,
+          242
+        ],
+        "mask_pixels": 391,
+        "hip_before": [
+          128,
+          205
+        ],
+        "hip_after": [
+          128,
+          205
+        ],
+        "toes_before": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "toes_after": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            38,
+            103.5
+          ],
+          [
+            49,
+            68.5
+          ]
+        ],
+        "reach_after": [
+          [
+            38,
+            103.5
+          ],
+          [
+            49,
+            68.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          38504,
+          38504
+        ],
+        "rgba_diffs_after": [
+          38122,
+          38122
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 4,
+        "box": [
+          103,
+          218,
+          161,
+          254
+        ],
+        "mask_pixels": 1364,
+        "hip_before": [
+          131,
+          201
+        ],
+        "hip_after": [
+          131,
+          201
+        ],
+        "toes_before": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "toes_after": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            11,
+            107.5
+          ],
+          [
+            79,
+            80.5
+          ]
+        ],
+        "reach_after": [
+          [
+            11,
+            107.5
+          ],
+          [
+            79,
+            80.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          43892,
+          43892
+        ],
+        "rgba_diffs_after": [
+          42574,
+          42574
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 5,
+        "box": [
+          113,
+          225,
+          174,
+          245
+        ],
+        "mask_pixels": 331,
+        "hip_before": [
+          132,
+          207
+        ],
+        "hip_after": [
+          132,
+          207
+        ],
+        "toes_before": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "toes_after": [
+          [
+            95,
+            310.5
+          ],
+          [
+            226,
+            301.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -37,
+            103.5
+          ],
+          [
+            94,
+            94.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -37,
+            103.5
+          ],
+          [
+            94,
+            94.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          43968,
+          43968
+        ],
+        "rgba_diffs_after": [
+          43639,
+          43639
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 6,
+        "box": [
+          113,
+          231,
+          177,
+          249
+        ],
+        "mask_pixels": 397,
+        "hip_before": [
+          131,
+          209
+        ],
+        "hip_after": [
+          131,
+          209
+        ],
+        "toes_before": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "toes_after": [
+          [
+            94,
+            299.5
+          ],
+          [
+            190,
+            308.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -37,
+            90.5
+          ],
+          [
+            59,
+            99.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -37,
+            90.5
+          ],
+          [
+            59,
+            99.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          41905,
+          41905
+        ],
+        "rgba_diffs_after": [
+          41510,
+          41510
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 7,
+        "box": [
+          112,
+          222,
+          182,
+          247
+        ],
+        "mask_pixels": 1054,
+        "hip_before": [
+          130,
+          202
+        ],
+        "hip_after": [
+          130,
+          202
+        ],
+        "toes_before": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "toes_after": [
+          [
+            166,
+            308.5
+          ],
+          [
+            177,
+            273.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            36,
+            106.5
+          ],
+          [
+            47,
+            71.5
+          ]
+        ],
+        "reach_after": [
+          [
+            36,
+            106.5
+          ],
+          [
+            47,
+            71.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          39779,
+          39779
+        ],
+        "rgba_diffs_after": [
+          38729,
+          38729
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 8,
+        "box": null,
+        "mask_pixels": 0,
+        "hip_before": [
+          133,
+          204
+        ],
+        "hip_after": [
+          133,
+          204
+        ],
+        "toes_before": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "toes_after": [
+          [
+            142,
+            308.5
+          ],
+          [
+            210,
+            281.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            9,
+            104.5
+          ],
+          [
+            77,
+            77.5
+          ]
+        ],
+        "reach_after": [
+          [
+            9,
+            104.5
+          ],
+          [
+            77,
+            77.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          45341,
+          45341
+        ],
+        "rgba_diffs_after": [
+          45341,
+          45341
+        ],
+        "holes_before": [],
+        "holes_after": []
+      }
+    ]
+  },
+  "asia": {
+    "files": [
+      {
+        "path": "img/workers/worker-asia-walk-meal-v4.webp",
+        "bytes_before": 1255852,
+        "bytes_after": 1270106,
+        "rgba_changed": 2893,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/workers/worker-asia-sheet-v2.webp",
+        "bytes_before": 3934562,
+        "bytes_after": 3937306,
+        "rgba_changed": 2893,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/worker-rig-v1/asia-walk.webp",
+        "bytes_before": 1881288,
+        "bytes_after": 1879162,
+        "rgba_changed": 2893,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "box": null,
+        "mask_pixels": 0,
+        "hip_before": [
+          178,
+          202
+        ],
+        "hip_after": [
+          178,
+          202
+        ],
+        "toes_before": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "toes_after": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -35,
+            111.5
+          ],
+          [
+            100,
+            94.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -35,
+            111.5
+          ],
+          [
+            100,
+            94.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 2,
+        "box": null,
+        "mask_pixels": 0,
+        "hip_before": [
+          179,
+          208
+        ],
+        "hip_after": [
+          179,
+          208
+        ],
+        "toes_before": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "toes_after": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -40,
+            93.5
+          ],
+          [
+            61,
+            98.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -40,
+            93.5
+          ],
+          [
+            61,
+            98.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 3,
+        "box": [
+          163,
+          223,
+          234,
+          261
+        ],
+        "mask_pixels": 1350,
+        "hip_before": [
+          164,
+          204
+        ],
+        "hip_after": [
+          164,
+          204
+        ],
+        "toes_before": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "toes_after": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          2
+        ],
+        "reach_before": [
+          [
+            52,
+            102.0
+          ],
+          [
+            61,
+            64.5
+          ]
+        ],
+        "reach_after": [
+          [
+            52,
+            102.0
+          ],
+          [
+            61,
+            64.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 4,
+        "box": [
+          98,
+          228,
+          162,
+          255
+        ],
+        "mask_pixels": 666,
+        "hip_before": [
+          162,
+          199
+        ],
+        "hip_after": [
+          162,
+          199
+        ],
+        "toes_before": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "toes_after": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            30,
+            107.0
+          ],
+          [
+            99,
+            77.5
+          ]
+        ],
+        "reach_after": [
+          [
+            30,
+            107.0
+          ],
+          [
+            99,
+            77.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 5,
+        "box": [
+          152,
+          250,
+          179,
+          255
+        ],
+        "mask_pixels": 29,
+        "hip_before": [
+          173,
+          205
+        ],
+        "hip_after": [
+          173,
+          205
+        ],
+        "toes_before": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "toes_after": [
+          [
+            143,
+            313.5
+          ],
+          [
+            278,
+            296.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -30,
+            108.5
+          ],
+          [
+            105,
+            91.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -30,
+            108.5
+          ],
+          [
+            105,
+            91.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 6,
+        "box": [
+          110,
+          233,
+          211,
+          258
+        ],
+        "mask_pixels": 129,
+        "hip_before": [
+          170,
+          211
+        ],
+        "hip_after": [
+          170,
+          211
+        ],
+        "toes_before": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "toes_after": [
+          [
+            139,
+            301.5
+          ],
+          [
+            240,
+            306.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -31,
+            90.5
+          ],
+          [
+            70,
+            95.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -31,
+            90.5
+          ],
+          [
+            70,
+            95.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [
+          [
+            12,
+            112,
+            240,
+            117,
+            244
+          ]
+        ],
+        "holes_after": []
+      },
+      {
+        "frame": 7,
+        "box": [
+          153,
+          230,
+          226,
+          256
+        ],
+        "mask_pixels": 719,
+        "hip_before": [
+          174,
+          198
+        ],
+        "hip_after": [
+          174,
+          198
+        ],
+        "toes_before": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "toes_after": [
+          [
+            216,
+            306.0
+          ],
+          [
+            225,
+            268.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            42,
+            108.0
+          ],
+          [
+            51,
+            70.5
+          ]
+        ],
+        "reach_after": [
+          [
+            42,
+            108.0
+          ],
+          [
+            51,
+            70.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 8,
+        "box": null,
+        "mask_pixels": 0,
+        "hip_before": [
+          174,
+          199
+        ],
+        "hip_after": [
+          174,
+          199
+        ],
+        "toes_before": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "toes_after": [
+          [
+            192,
+            306.0
+          ],
+          [
+            261,
+            276.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            18,
+            107.0
+          ],
+          [
+            87,
+            77.5
+          ]
+        ],
+        "reach_after": [
+          [
+            18,
+            107.0
+          ],
+          [
+            87,
+            77.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      }
+    ]
+  },
+  "west": {
+    "files": [
+      {
+        "path": "img/workers/worker-west-walk-meal-v4.webp",
+        "bytes_before": 1297176,
+        "bytes_after": 1298122,
+        "rgba_changed": 2614,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/workers/worker-west-sheet-v2.webp",
+        "bytes_before": 3964866,
+        "bytes_after": 3964698,
+        "rgba_changed": 2614,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/worker-rig-v1/west-walk.webp",
+        "bytes_before": 1945126,
+        "bytes_after": 1958302,
+        "rgba_changed": 2614,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "box": [
+          131,
+          245,
+          135,
+          249
+        ],
+        "mask_pixels": 6,
+        "hip_before": [
+          177,
+          220
+        ],
+        "hip_after": [
+          177,
+          220
+        ],
+        "toes_before": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -24,
+            89.0
+          ],
+          [
+            109,
+            73.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -24,
+            89.0
+          ],
+          [
+            109,
+            73.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [
+          [
+            1,
+            134,
+            245,
+            135,
+            246
+          ],
+          [
+            1,
+            133,
+            246,
+            134,
+            247
+          ],
+          [
+            3,
+            131,
+            247,
+            133,
+            249
+          ]
+        ],
+        "holes_after": []
+      },
+      {
+        "frame": 2,
+        "box": null,
+        "mask_pixels": 0,
+        "hip_before": [
+          171,
+          218
+        ],
+        "hip_after": [
+          171,
+          218
+        ],
+        "toes_before": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "toes_after": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -21,
+            79.0
+          ],
+          [
+            82,
+            84.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -21,
+            79.0
+          ],
+          [
+            82,
+            84.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 3,
+        "box": [
+          150,
+          233,
+          236,
+          253
+        ],
+        "mask_pixels": 694,
+        "hip_before": [
+          180,
+          213
+        ],
+        "hip_after": [
+          180,
+          213
+        ],
+        "toes_before": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "toes_after": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            49,
+            89.5
+          ],
+          [
+            60,
+            54.0
+          ]
+        ],
+        "reach_after": [
+          [
+            49,
+            89.5
+          ],
+          [
+            60,
+            54.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 4,
+        "box": [
+          119,
+          227,
+          229,
+          250
+        ],
+        "mask_pixels": 188,
+        "hip_before": [
+          172,
+          215
+        ],
+        "hip_after": [
+          172,
+          215
+        ],
+        "toes_before": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "toes_after": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            33,
+            89.0
+          ],
+          [
+            99,
+            57.5
+          ]
+        ],
+        "reach_after": [
+          [
+            33,
+            89.0
+          ],
+          [
+            99,
+            57.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [
+          [
+            99,
+            185,
+            271,
+            201,
+            287
+          ]
+        ],
+        "holes_after": [
+          [
+            99,
+            185,
+            271,
+            201,
+            287
+          ]
+        ]
+      },
+      {
+        "frame": 5,
+        "box": [
+          119,
+          243,
+          147,
+          255
+        ],
+        "mask_pixels": 123,
+        "hip_before": [
+          171,
+          218
+        ],
+        "hip_after": [
+          171,
+          218
+        ],
+        "toes_before": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            309.0
+          ],
+          [
+            286,
+            293.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -18,
+            91.0
+          ],
+          [
+            115,
+            75.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -18,
+            91.0
+          ],
+          [
+            115,
+            75.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [
+          [
+            1,
+            126,
+            252,
+            127,
+            253
+          ]
+        ],
+        "holes_after": []
+      },
+      {
+        "frame": 6,
+        "box": [
+          119,
+          242,
+          230,
+          257
+        ],
+        "mask_pixels": 287,
+        "hip_before": [
+          177,
+          220
+        ],
+        "hip_after": [
+          177,
+          220
+        ],
+        "toes_before": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "toes_after": [
+          [
+            150,
+            297.0
+          ],
+          [
+            253,
+            302.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -27,
+            77.0
+          ],
+          [
+            76,
+            82.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -27,
+            77.0
+          ],
+          [
+            76,
+            82.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 7,
+        "box": [
+          149,
+          223,
+          243,
+          254
+        ],
+        "mask_pixels": 1066,
+        "hip_before": [
+          184,
+          211
+        ],
+        "hip_after": [
+          184,
+          211
+        ],
+        "toes_before": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "toes_after": [
+          [
+            229,
+            302.5
+          ],
+          [
+            240,
+            267.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          2
+        ],
+        "reach_before": [
+          [
+            45,
+            91.5
+          ],
+          [
+            56,
+            56.0
+          ]
+        ],
+        "reach_after": [
+          [
+            45,
+            91.5
+          ],
+          [
+            56,
+            56.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 8,
+        "box": [
+          114,
+          232,
+          223,
+          250
+        ],
+        "mask_pixels": 250,
+        "hip_before": [
+          173,
+          213
+        ],
+        "hip_after": [
+          173,
+          213
+        ],
+        "toes_before": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "toes_after": [
+          [
+            205,
+            304.0
+          ],
+          [
+            271,
+            272.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            32,
+            91.0
+          ],
+          [
+            98,
+            59.5
+          ]
+        ],
+        "reach_after": [
+          [
+            32,
+            91.0
+          ],
+          [
+            98,
+            59.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [
+          [
+            132,
+            183,
+            269,
+            201,
+            287
+          ]
+        ],
+        "holes_after": [
+          [
+            132,
+            183,
+            269,
+            201,
+            287
+          ]
+        ]
+      }
+    ]
+  },
+  "cyberhell": {
+    "files": [
+      {
+        "path": "img/workers/worker-cyberhell-walk-meal-v4.webp",
+        "bytes_before": 1334848,
+        "bytes_after": 1335254,
+        "rgba_changed": 6273,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/workers/worker-cyberhell-sheet-v2.webp",
+        "bytes_before": 3865100,
+        "bytes_after": 3866808,
+        "rgba_changed": 6273,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      },
+      {
+        "path": "img/worker-rig-v1/cyberhell-walk.webp",
+        "bytes_before": 1900592,
+        "bytes_after": 1902862,
+        "rgba_changed": 6273,
+        "outside_mask": 0,
+        "outside_repair_plus_12": 0
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "box": [
+          126,
+          238,
+          156,
+          254
+        ],
+        "mask_pixels": 146,
+        "hip_before": [
+          195,
+          213
+        ],
+        "hip_after": [
+          195,
+          213
+        ],
+        "toes_before": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "toes_after": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -38,
+            101.0
+          ],
+          [
+            97,
+            88.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -38,
+            101.0
+          ],
+          [
+            97,
+            88.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 2,
+        "box": [
+          126,
+          234,
+          237,
+          252
+        ],
+        "mask_pixels": 158,
+        "hip_before": [
+          194,
+          215
+        ],
+        "hip_after": [
+          194,
+          215
+        ],
+        "toes_before": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -41,
+            90.0
+          ],
+          [
+            51,
+            92.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -41,
+            90.0
+          ],
+          [
+            51,
+            92.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 3,
+        "box": [
+          146,
+          231,
+          243,
+          270
+        ],
+        "mask_pixels": 1943,
+        "hip_before": [
+          168,
+          211
+        ],
+        "hip_after": [
+          168,
+          211
+        ],
+        "toes_before": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "toes_after": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            53,
+            96.0
+          ],
+          [
+            65,
+            53.5
+          ]
+        ],
+        "reach_after": [
+          [
+            53,
+            96.0
+          ],
+          [
+            65,
+            53.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 4,
+        "box": [
+          115,
+          223,
+          237,
+          272
+        ],
+        "mask_pixels": 1258,
+        "hip_before": [
+          173,
+          210
+        ],
+        "hip_after": [
+          173,
+          210
+        ],
+        "toes_before": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "toes_after": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            24,
+            97.0
+          ],
+          [
+            102,
+            70.5
+          ]
+        ],
+        "reach_after": [
+          [
+            24,
+            97.0
+          ],
+          [
+            102,
+            70.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 5,
+        "box": [
+          165,
+          244,
+          205,
+          256
+        ],
+        "mask_pixels": 314,
+        "hip_before": [
+          198,
+          223
+        ],
+        "hip_after": [
+          198,
+          223
+        ],
+        "toes_before": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "toes_after": [
+          [
+            157,
+            314.0
+          ],
+          [
+            292,
+            301.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -41,
+            91.0
+          ],
+          [
+            94,
+            78.5
+          ]
+        ],
+        "reach_after": [
+          [
+            -41,
+            91.0
+          ],
+          [
+            94,
+            78.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 6,
+        "box": [
+          169,
+          241,
+          231,
+          267
+        ],
+        "mask_pixels": 621,
+        "hip_before": [
+          190,
+          227
+        ],
+        "hip_after": [
+          190,
+          227
+        ],
+        "toes_before": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "toes_after": [
+          [
+            153,
+            305.0
+          ],
+          [
+            245,
+            307.0
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            -37,
+            78.0
+          ],
+          [
+            55,
+            80.0
+          ]
+        ],
+        "reach_after": [
+          [
+            -37,
+            78.0
+          ],
+          [
+            55,
+            80.0
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 7,
+        "box": [
+          138,
+          230,
+          236,
+          265
+        ],
+        "mask_pixels": 1093,
+        "hip_before": [
+          191,
+          205
+        ],
+        "hip_after": [
+          191,
+          205
+        ],
+        "toes_before": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "toes_after": [
+          [
+            221,
+            307.0
+          ],
+          [
+            233,
+            264.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            30,
+            102.0
+          ],
+          [
+            42,
+            59.5
+          ]
+        ],
+        "reach_after": [
+          [
+            30,
+            102.0
+          ],
+          [
+            42,
+            59.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      },
+      {
+        "frame": 8,
+        "box": [
+          126,
+          236,
+          189,
+          265
+        ],
+        "mask_pixels": 740,
+        "hip_before": [
+          194,
+          208
+        ],
+        "hip_after": [
+          194,
+          208
+        ],
+        "toes_before": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "toes_after": [
+          [
+            197,
+            307.0
+          ],
+          [
+            275,
+            280.5
+          ]
+        ],
+        "toe_box_rgba_changes": [
+          0,
+          0
+        ],
+        "reach_before": [
+          [
+            3,
+            99.0
+          ],
+          [
+            81,
+            72.5
+          ]
+        ],
+        "reach_after": [
+          [
+            3,
+            99.0
+          ],
+          [
+            81,
+            72.5
+          ]
+        ],
+        "max_delta": 0,
+        "baseline": 319,
+        "rgba_diffs_before": [
+          0,
+          0
+        ],
+        "rgba_diffs_after": [
+          0,
+          0
+        ],
+        "holes_before": [],
+        "holes_after": []
+      }
+    ]
+  }
+}
