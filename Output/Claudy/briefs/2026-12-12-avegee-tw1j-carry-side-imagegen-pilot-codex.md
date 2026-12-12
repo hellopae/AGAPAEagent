@@ -22,8 +22,7 @@
   - ไฟล์ `img/workers/worker-<zone>-carry{,-thorns,-shards}-v1.webp`
   - แถว 0 หันขวา แถว 1 หันซ้าย
 - **วิธีที่ได้ผลกับ TW3e:** ImageGen แบบ edit ทั้งเฟรม ใช้ผลเฉพาะในกรอบ mask เกลี่ยขอบ 3 px นอกกรอบไม่เปลี่ยน
-  - สคริปต์อยู่ใน `/Users/agapae/agapae-work/.codex-worktrees/.codex-worktrees/.codex-worktrees/20261212T093107Z-6a320ee9/output/coordination/2026-12-12-tw3e/` (`masks.py`, `align.py`, `protect.py`, `verify.py`, `evidence.py`)
-  - ถ้า Dale ลบ worktree นี้ไปแล้ว ให้ดูสำเนาหลักฐานที่ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-12-tw3e/`
+  - TW3c/d/e merge แล้ว (main `d10cfe1e`) worktree ถูกลบแล้ว สคริปต์และ log เก็บไว้ที่ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/evidence-tw3cde/codex-notes/tw3e/` (`masks.py`, `align.py`, `protect.py`, `verify.py`, `evidence.py`, `prompts.json`)
 
 ## วิธีทำ (ต่อเฟรม)
 1. **ประกอบภาพตั้งต้นแบบ TW1i:** ตัวทั้งตัวจากเฟรมเดินมือเปล่าบน main → ลบแขนแกว่ง → วางแขนถือของและของจาก TW1c ตามจุดไหล่
