@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:59:38.623Z",
+  "updatedAt": "2026-12-13T13:13:04.037Z",
   "agents": [
     {
       "id": "claudy",
@@ -281,9 +281,9 @@
       "status": "done",
       "task": "Dale merge6 FA2d+FA13+FA14 deploy",
       "report": {
-        "when": "14:40",
-        "title": "Dale merge FA2 + FA art",
-        "body": "Those two notifications are the leftover wait-loop helpers I started while the test runs were going. Both exited with code 144, which only means they were killed after the work had finished. They didn't affect anything. The final result is unchanged: the full test suite passed 2971 of 2971 and main is pushed at 1c97e27c.\n\nThe wait-loop helpers themselves started no servers and changed no files. The one thing I left running is the preview server on port 8942, which I started on purpose so the owner can check the game. I haven't stopped it."
+        "when": "20:13",
+        "title": "Dale merge6 FA2d+FA13+FA14 deploy",
+        "body": "สรุปรอบนี้: ปิดเรื่อง N2 แล้ว เทสต์ผ่านหมด push และ deploy สำเร็จ แต่รายงานฉบับสุดท้ายนี้ส่งไม่ถึง Claudy เพราะ report แรกถูกส่งไปแล้ว Claudy จึงยังเห็นแค่ report แรกที่บอกว่า N2 ตก\n\n- **commit:** `f4ca4fbe` บน main (ต่อจาก `ac8c3d36`) push แล้ว\n- **`col-s9/group.webp` f5:** รัน `clean-combat-atlas-bleed.py --apply` ลบ speck 3 px แล้ว เหลือ atlas เดียวที่ถูกแก้\n  - sha256 ต้นฉบับ `edf0175761fab87bb09d9d4eb9ef5e74c3cfa9e9a2a83bf302d361d894686d0b`\n  - sha256 หลังแก้ `75c3ac9efb741fb04adf4325a8a79ae361c3971a289461cf6c5c70dd8462f2df`\n- **อีก 3 ไฟล์ไม่แตะภาพ:** เพิ่ม `EXEMPT` ใน `scripts/art/clean-combat-atlas-bleed.py` ซึ่งเทสต์ N2 เรียกใช้อยู่แล้ว\n  - ระบุไฟล์กับเฟรมชัดเจน 3 รายการ: boss-tester-heavy#4, leader-possessed-group#5, leader-possessed-ko#0\n  - มีคอมเมนต์ \"Claudy อนุมัติ 13 ธ.ค.\" ตา …"
       }
     },
     {
