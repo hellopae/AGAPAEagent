@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:14:33.385Z",
+  "updatedAt": "2026-12-13T17:16:32.768Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale merge7 FA2e+FA15 deploy",
+      "status": "working",
+      "task": "Dale merge9 T11b deploy",
       "report": {
         "when": "23:14",
         "title": "Dale merge7 FA2e+FA15 deploy",
