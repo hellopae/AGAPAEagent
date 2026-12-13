@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:35:51.951Z",
+  "updatedAt": "2026-12-13T06:18:27.707Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,7 +306,7 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "done",
-      "task": "Toby builds crew+guard walk GIFs",
+      "task": "Toby FA2 foe anim wiring",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",

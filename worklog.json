@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-12T17:35:51.951Z",
+  "updatedAt": "2026-12-13T06:18:27.707Z",
   "entries": [
+    {
+      "id": "wl-261213-toby-d81n",
+      "datetime": "2026-12-13T06:18:27Z",
+      "displayDate": "13 ธ.ค. 2569",
+      "displayTime": "13:18",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby FA2 foe anim wiring",
+      "summary": "รอบแก้ทำเสร็จแล้ว แต่รายงานรอบแก้ส่งถึงผู้เรียกไม่ได้ เพราะรายงานชุดแรกถูกส่งไปแล้ว และช่องทางส่งรับได้ครั้งเดียว สรุปด้านล่างนี้จึงเป็นข้อความเดียวที่ผู้เรียกจะเห็นจากรอบนี้\n\n**Branch และเทสต์**\n- branch `toby/e8` HEAD ใหม่ = `5415df2f63d417c2b4bcd456c4df40a4a41fdc3e` (push แล้ว ไม่ได้ merge main)\n"
+    },
     {
       "id": "wl-261212-dale-4iof",
       "datetime": "2026-12-12T17:35:51Z",
