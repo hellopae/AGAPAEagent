@@ -21,7 +21,7 @@
 | ST1 | Steam รอยืนยันตัวตน | รอคุณเป้แจ้ง | รอ |
 | CL1 | ล้างไฟล์ comment/ภาพตัวอย่างงานเก่า ทั้ง Claude และ Codex | `briefs/2026-12-09-cleanup-old-feedback-evidence.md` Dale | กำลังทำ |
 | T1 | เทสต์แดง 13 ข้อบน main | `briefs/2026-12-10-avegee-t1-red-tests-codex.md` Codex (คิวหลัง NM1) | คิว |
-| O1 | T11 บาลานซ์ศึกอื่นนอกจากวาลดริก (จาก handoff 6 ธ.ค.) | ค้างเดิม — ทำหลังคิวนี้ | ค้าง |
+| O1 | T11 บาลานซ์ศึกอื่นนอกจากวาลดริก (จาก handoff 6 ธ.ค.) | T11b Codex (gpt-6.3-astra) → Dale merge9 | เสร็จ 14 ธ.ค. · AVEGEE b0630e3d · 77/77 แถวเข้าเป้า |
 
 ลำดับ: เทสต์+push AVEGEE → Codex ×2 (BT/UI · PF/FX/ZM) → Astra จบ → Codex FN1/GT · Claude: Rae NM1 → Dale CL1 → Dale รีวิว+merge ทีละ branch
 
