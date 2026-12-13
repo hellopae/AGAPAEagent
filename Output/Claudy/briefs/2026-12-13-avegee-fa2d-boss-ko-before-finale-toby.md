@@ -1,6 +1,6 @@
 # ใบงาน Toby FA2d — ให้เห็นท่าล้มบอสนานขึ้นก่อนตัดเข้าเนื้อเรื่อง · 13 ธ.ค. 2569
 
-Repo: `/Users/agapae/agapae-work/AVEGEE` (แตก branch `toby/fa2d-boss-ko-finale` จาก main ล่าสุด หลัง Dale merge5 push) · worktree `/Users/agapae/agapae-work/.toby-worktrees/fa2d` · ห้าม merge/push main · ห้ามแก้ภาพ · เซิร์ฟเวอร์ 8942 ห้ามปิด (ใช้พอร์ตอื่น) · kill เฉพาะ pid ที่ตัวเองเปิด
+Repo: `/Users/agapae/agapae-work/AVEGEE` (แตก branch `toby/fa2d-boss-ko-finale` จาก main c3867ccb) · worktree `/Users/agapae/agapae-work/.toby-worktrees/fa2d` · ห้าม merge/push main · ห้ามแก้ภาพ · เซิร์ฟเวอร์ 8942 ห้ามปิด (ใช้พอร์ตอื่น) · kill เฉพาะ pid ที่ตัวเองเปิด
 
 ## ที่มา
 คุณเป้ 13 ธ.ค.: "ให้ล้มนานขึ้นหน่อยก็ดีครับ" — โน้ต Dale merge3 (`Output/Dale/2026-12-13-fa-merge3.md` ข้อ 1): ศึกที่มี `storyFinale` (เช่น บอสโซนบูรพา, ยมทัต ฯลฯ) ปิดจอต่อสู้เองประมาณ **490 ms** หลัง KO เริ่ม → เห็นท่านอนค้างแค่ ~0.2 วิ (KO ถึงเฟรมสุดท้ายที่ 300 ms) · FA2c แก้แล้วเฉพาะทางปุ่ม `[data-fin]`
