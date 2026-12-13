@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-13T16:01:47.484Z",
+  "updatedAt": "2026-12-13T16:14:33.385Z",
   "entries": [
+    {
+      "id": "wl-261213-dale-nt0p",
+      "datetime": "2026-12-13T16:14:33Z",
+      "displayDate": "13 ธ.ค. 2569",
+      "displayTime": "23:14",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale merge7 FA2e+FA15 deploy",
+      "summary": "รายงานรอบ 7 ส่งไปถึงผู้สั่งแล้ว แต่รายงานรอบ 8 ส่งไม่ผ่าน ระบบแจ้งว่ารับรายงานจากผมได้ฉบับเดียว ผู้สั่งจึงยังไม่เห็นผลรอบ 8 ตามข้างล่างนี้ ต้องหยิบจากข้อความนี้หรือจากโน้ต `Output/Dale/2026-12-13-fa-merge8.md` ไปใช้\n\n**ผลรอบ 8 (FA2f + bodyHeight แวน เฮลซิง)**\n- **รีวิว:** FA2f (`toby/fa2f-controlled"
+    },
     {
       "id": "wl-261213-toby-7e1o",
       "datetime": "2026-12-13T16:01:47Z",

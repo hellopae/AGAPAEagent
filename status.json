@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:01:47.484Z",
+  "updatedAt": "2026-12-13T16:14:33.385Z",
   "agents": [
     {
       "id": "claudy",
@@ -281,9 +281,9 @@
       "status": "done",
       "task": "Dale merge7 FA2e+FA15 deploy",
       "report": {
-        "when": "20:13",
-        "title": "Dale merge6 FA2d+FA13+FA14 deploy",
-        "body": "สรุปรอบนี้: ปิดเรื่อง N2 แล้ว เทสต์ผ่านหมด push และ deploy สำเร็จ แต่รายงานฉบับสุดท้ายนี้ส่งไม่ถึง Claudy เพราะ report แรกถูกส่งไปแล้ว Claudy จึงยังเห็นแค่ report แรกที่บอกว่า N2 ตก\n\n- **commit:** `f4ca4fbe` บน main (ต่อจาก `ac8c3d36`) push แล้ว\n- **`col-s9/group.webp` f5:** รัน `clean-combat-atlas-bleed.py --apply` ลบ speck 3 px แล้ว เหลือ atlas เดียวที่ถูกแก้\n  - sha256 ต้นฉบับ `edf0175761fab87bb09d9d4eb9ef5e74c3cfa9e9a2a83bf302d361d894686d0b`\n  - sha256 หลังแก้ `75c3ac9efb741fb04adf4325a8a79ae361c3971a289461cf6c5c70dd8462f2df`\n- **อีก 3 ไฟล์ไม่แตะภาพ:** เพิ่ม `EXEMPT` ใน `scripts/art/clean-combat-atlas-bleed.py` ซึ่งเทสต์ N2 เรียกใช้อยู่แล้ว\n  - ระบุไฟล์กับเฟรมชัดเจน 3 รายการ: boss-tester-heavy#4, leader-possessed-group#5, leader-possessed-ko#0\n  - มีคอมเมนต์ \"Claudy อนุมัติ 13 ธ.ค.\" ตา …"
+        "when": "23:14",
+        "title": "Dale merge7 FA2e+FA15 deploy",
+        "body": "รายงานรอบ 7 ส่งไปถึงผู้สั่งแล้ว แต่รายงานรอบ 8 ส่งไม่ผ่าน ระบบแจ้งว่ารับรายงานจากผมได้ฉบับเดียว ผู้สั่งจึงยังไม่เห็นผลรอบ 8 ตามข้างล่างนี้ ต้องหยิบจากข้อความนี้หรือจากโน้ต `Output/Dale/2026-12-13-fa-merge8.md` ไปใช้\n\n**ผลรอบ 8 (FA2f + bodyHeight แวน เฮลซิง)**\n- **รีวิว:** FA2f (`toby/fa2f-controlled-crew-scale` c25dba38) ผ่าน merge no-ff แล้ว `8b344e42`\n- **Commit:** แก้ manifest + ตาราง `5ed62412` push main `abd3157a..5ed62412`\n- **bodyHeight ที่วัดได้:** แผ่น `img/crew-combat-v1/west/guard.webp` เฟรม 0 สูง 326 px จึงแก้ `crew:west:guard` attack/hurt จาก 428 เป็น 326 บรรทัดเดียว record ko 451 และ idle ไม่แตะ ตารางของ Toby เหลือ `crew:west:guard {ko:397}` กับ `crew:th:plerng {idle:293}` bump query เป็น `-fc9956a95c`\n- **ในเกม (8942, 1440×900) ส่วนสูงที่เห็น ÷ ภาพยืน ก่อน → หลัง:**\n\n| ฝั่ง  …"
       }
     },
     {

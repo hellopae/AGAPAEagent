@@ -1,0 +1,324 @@
+{
+ "setup": "ok:zoneEvent:w4:crew-taan-west/hyp=false/ctl=true/boss=false,crew-dam-west/hyp=false/ctl=true/boss=false,crew-nira-west/hyp=false/ctl=true/boss=false,boss-cerberus-west/hyp=false/ctl=true/boss=false",
+ "foes": [
+  [
+   "west-hypnotized-0",
+   "crew-taan-west",
+   23,
+   23
+  ],
+  [
+   "west-hypnotized-1",
+   "crew-dam-west",
+   23,
+   23
+  ],
+  [
+   "west-hypnotized-2",
+   "crew-nira-west",
+   23,
+   23
+  ],
+  [
+   "west-hypnotized-3",
+   "boss-cerberus-west",
+   30,
+   30
+  ]
+ ],
+ "final": [
+  {
+   "id": "westVampireBreach-5-0-0",
+   "who": "วาลดริก",
+   "ctl": "",
+   "look": false,
+   "key": "boss:west:boss-frontier",
+   "mode": "idle",
+   "frame": "0",
+   "down": false,
+   "box": [
+    934.93212890625,
+    502.21337890625,
+    331.28125,
+    139.4375
+   ],
+   "wave": 5
+  }
+ ],
+ "poses": [
+  {
+   "id": "west-hypnotized-0",
+   "who": "โพเอน่า · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:taan",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    751.014404296875,
+    352.0953369140625,
+    141.28125,
+    232.0999755859375
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-1",
+   "who": "นัวร์ · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:dam",
+   "mode": "attack",
+   "frame": "1",
+   "down": false,
+   "box": [
+    730.97998046875,
+    427.3134765625,
+    128.4375,
+    211
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-1",
+   "who": "นัวร์ · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:dam",
+   "mode": "attack",
+   "frame": "3",
+   "down": false,
+   "box": [
+    471.88702392578125,
+    467.3551025390625,
+    128.4375,
+    211
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-1",
+   "who": "นัวร์ · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:dam",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    469.8713684082031,
+    468.0235290527344,
+    128.80996704101562,
+    211.61190795898438
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-2",
+   "who": "นิรา · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:nira",
+   "mode": "attack",
+   "frame": "4",
+   "down": false,
+   "box": [
+    1062.296875,
+    399.359375,
+    128.4375,
+    211
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-2",
+   "who": "นิรา · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:nira",
+   "mode": "attack",
+   "frame": "6",
+   "down": false,
+   "box": [
+    387.296875,
+    410.359375,
+    128.4375,
+    211
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-2",
+   "who": "นิรา · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:nira",
+   "mode": "attack",
+   "frame": "7",
+   "down": false,
+   "box": [
+    387.71710205078125,
+    411.7164306640625,
+    129.0411376953125,
+    211.99169921875
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-3",
+   "who": "เซอร์เบอรัส · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "foe:boss-cerberus-west",
+   "mode": "attack",
+   "frame": "0",
+   "down": false,
+   "box": [
+    1105.761962890625,
+    404.4272155761719,
+    128.4375,
+    211.00003051757812
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-3",
+   "who": "เซอร์เบอรัส · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "foe:boss-cerberus-west",
+   "mode": "attack",
+   "frame": "3",
+   "down": false,
+   "box": [
+    432.33233642578125,
+    437.8763122558594,
+    129.0411376953125,
+    211.99166870117188
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-3",
+   "who": "เซอร์เบอรัส · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "foe:boss-cerberus-west",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    529.5603637695312,
+    431.724853515625,
+    128.4375,
+    211
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-1",
+   "who": "นัวร์ · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:dam",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    916.5056762695312,
+    359.39532470703125,
+    141.28118896484375,
+    232.10003662109375
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-2",
+   "who": "นิรา · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "crew:west:nira",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    1081.9769287109375,
+    352.0953369140625,
+    141.28125,
+    232.0999755859375
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-3",
+   "who": "เซอร์เบอรัส · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "foe:boss-cerberus-west",
+   "mode": "attack",
+   "frame": "1",
+   "down": false,
+   "box": [
+    708.2193603515625,
+    423.2608642578125,
+    128.4375,
+    211
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-3",
+   "who": "เซอร์เบอรัส · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "foe:boss-cerberus-west",
+   "mode": "attack",
+   "frame": "4",
+   "down": false,
+   "box": [
+    431.1261291503906,
+    436.2768859863281,
+    128.55313110351562,
+    211.18991088867188
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-3",
+   "who": "เซอร์เบอรัส · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "foe:boss-cerberus-west",
+   "mode": "ko",
+   "frame": "1",
+   "down": true,
+   "box": [
+    1247.46826171875,
+    359.39532470703125,
+    141.28125,
+    232.10003662109375
+   ],
+   "wave": 4
+  },
+  {
+   "id": "west-hypnotized-3",
+   "who": "เซอร์เบอรัส · ถูกสะกดจิต",
+   "ctl": "1",
+   "look": false,
+   "key": "foe:boss-cerberus-west",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    1247.46826171875,
+    359.39532470703125,
+    141.28125,
+    232.10003662109375
+   ],
+   "wave": 4
+  }
+ ],
+ "errors": [],
+ "http>=400": []
+}
