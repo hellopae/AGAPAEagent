@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-13T12:10:49.533Z",
+  "updatedAt": "2026-12-13T12:59:38.623Z",
   "entries": [
+    {
+      "id": "wl-261213-dale-p5a8",
+      "datetime": "2026-12-13T12:59:38Z",
+      "displayDate": "13 ธ.ค. 2569",
+      "displayTime": "19:59",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale merge6 FA2d+FA13+FA14 deploy",
+      "summary": "Those two notifications are the leftover wait-loop helpers I started while the test runs were going. Both exited with code 144, which only means they were killed after the work had finished. They didn't affect anything. The final result is unchanged: the full test suite passed 2971 of 2971 and main "
+    },
     {
       "id": "wl-261213-toby-yd6l",
       "datetime": "2026-12-13T12:10:49Z",

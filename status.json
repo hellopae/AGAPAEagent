@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:10:49.533Z",
+  "updatedAt": "2026-12-13T12:59:38.623Z",
   "agents": [
     {
       "id": "claudy",
@@ -279,7 +279,7 @@
         "ดูแล repo, build, API integrations"
       ],
       "status": "done",
-      "task": "Dale merge5 FA12 zone-4 art",
+      "task": "Dale merge6 FA2d+FA13+FA14 deploy",
       "report": {
         "when": "14:40",
         "title": "Dale merge FA2 + FA art",

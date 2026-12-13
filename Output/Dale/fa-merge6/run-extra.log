@@ -1,0 +1,30 @@
+### practice-ko
+practice-ko setup ok:sword-practice-dummy
+KO start ms 988 | result button ms 1722 | gap 734
+errors ["pageerror: Cannot read properties of undefined (reading 'length')"]
+http>=400 []
+### practice-attack
+practice-attack setup ok:sword-practice-dummy
+KO start ms None | result button ms None | gap None
+move start ms 1626 | back to idle ms 2169 | held 543
+errors ["pageerror: Cannot read properties of undefined (reading 'length')"]
+http>=400 []
+### phantom-group
+phantom-group setup ok:cyberSala:boss-phantom404-cyberhell
+skill chosen phishingFlood
+KO start ms None | result button ms None | gap None
+move start ms 1724 | back to idle ms 3503 | held 1779
+errors []
+http>=400 []
+### phantom-heavy
+phantom-heavy setup ok:cyberSala:boss-phantom404-cyberhell
+skill chosen voiceLikeLove
+KO start ms None | result button ms None | gap None
+move start ms 1572 | back to idle ms 2283 | held 711
+errors []
+http>=400 []
+### phantom-ko
+phantom-ko setup ok:cyberSala:boss-phantom404-cyberhell
+KO start ms 991 | result button ms 2523 | gap 1532
+errors []
+http>=400 []

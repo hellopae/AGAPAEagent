@@ -1,0 +1,374 @@
+##### col10-heavy
+col10-heavy setup ok:col-s10/skills=colMove10:heavyHit
+openBattle True
+foes [['col-s10', 625, 625]]
+skill chosen colMove10
+KO start ms None | result button ms None | gap None
+pose keys seen ['foe:col-s10']
+   [10, '-/', '', False, False, '']
+   [1580, 'heavy/0', 'foe:col-s10', False, False, '']
+   [1644, 'heavy/1', 'foe:col-s10', False, False, '']
+   [1778, 'heavy/2', 'foe:col-s10', False, False, '']
+   [1904, 'heavy/3', 'foe:col-s10', False, False, '']
+   [2026, 'heavy/4', 'foe:col-s10', False, False, '']
+   [2127, 'heavy/5', 'foe:col-s10', False, False, '']
+   [2276, 'idle/', 'foe:col-s10', False, False, '']
+   [3717, '-/', '', False, False, '']
+move start ms 1580 | back to idle ms 2276 | held 696
+endBattle stack 
+errors []
+http>=400 []
+##### col10-ko
+col10-ko setup ok:col-s10/skills=colMove10:heavyHit
+openBattle True
+foes [['col-s10', 625, 625]]
+KO start ms 983 | result button ms 2524 | gap 1541
+pose keys seen ['foe:col-s10']
+   [0, '-/', '', False, False, '']
+   [983, '-//down', '', False, False, 'win']
+   [1034, 'ko/0/down', 'foe:col-s10', False, False, 'win']
+   [1067, 'ko/1/down', 'foe:col-s10', False, False, 'win']
+   [1135, 'ko/2/down', 'foe:col-s10', False, False, 'win']
+   [1217, 'ko/3/down', 'foe:col-s10', False, False, 'win']
+   [1301, 'ko/4/down', 'foe:col-s10', False, False, 'win']
+   [2524, 'ko/4/down', 'foe:col-s10', False, True, 'win']
+endBattle stack 
+errors []
+http>=400 []
+##### col6-group
+col6-group setup ok:col-s6/skills=colMove6:groupHit
+openBattle True
+foes [['col-s6', 425, 425]]
+skill chosen colMove6
+KO start ms None | result button ms None | gap None
+pose keys seen ['foe:col-s6']
+   [4, '-/', '', False, False, '']
+   [1593, '-/', '', True, False, '']
+   [1738, 'group/0', 'foe:col-s6', True, False, '']
+   [2655, 'group/1', 'foe:col-s6', True, False, '']
+   [2770, 'group/2', 'foe:col-s6', True, False, '']
+   [2888, 'group/3', 'foe:col-s6', False, False, '']
+   [3023, 'group/4', 'foe:col-s6', False, False, '']
+   [3165, 'group/5', 'foe:col-s6', False, False, '']
+   [3271, 'group/6', 'foe:col-s6', False, False, '']
+   [3371, 'group/7', 'foe:col-s6', False, False, '']
+   [3487, 'idle/', 'foe:col-s6', False, False, '']
+   [3611, '-/', '', False, False, '']
+move start ms 1738 | back to idle ms 3487 | held 1749
+endBattle stack 
+errors []
+http>=400 []
+##### col3-heavy
+col3-heavy setup ok:col-s3/skills=colMove3:heavyHit
+openBattle True
+foes [['col-s3', 331, 331]]
+skill chosen colMove3
+KO start ms None | result button ms None | gap None
+pose keys seen ['foe:col-s3']
+   [17, '-/', '', False, False, '']
+   [1561, 'heavy/0', 'foe:col-s3', False, False, '']
+   [1664, 'heavy/1', 'foe:col-s3', False, False, '']
+   [1781, 'heavy/2', 'foe:col-s3', False, False, '']
+   [1922, 'heavy/3', 'foe:col-s3', False, False, '']
+   [2015, 'heavy/4', 'foe:col-s3', False, False, '']
+   [2131, 'heavy/5', 'foe:col-s3', False, False, '']
+   [2282, 'idle/', 'foe:col-s3', False, False, '']
+   [3709, '-/', '', False, False, '']
+move start ms 1561 | back to idle ms 2282 | held 721
+endBattle stack 
+errors []
+http>=400 []
+##### col3-ko
+col3-ko setup ok:col-s3/skills=colMove3:heavyHit
+openBattle True
+foes [['col-s3', 331, 331]]
+KO start ms 982 | result button ms 2523 | gap 1541
+pose keys seen ['foe:col-s3']
+   [60, '-/', '', False, False, '']
+   [982, '-//down', '', False, False, 'win']
+   [1039, 'ko/0/down', 'foe:col-s3', False, False, 'win']
+   [1062, 'ko/1/down', 'foe:col-s3', False, False, 'win']
+   [1133, 'ko/2/down', 'foe:col-s3', False, False, 'win']
+   [1212, 'ko/3/down', 'foe:col-s3', False, False, 'win']
+   [1296, 'ko/4/down', 'foe:col-s3', False, False, 'win']
+   [2523, 'ko/4/down', 'foe:col-s3', False, True, 'win']
+endBattle stack 
+errors []
+http>=400 []
+##### col5-group
+col5-group setup ok:col-s5/skills=colMove5:groupHit
+openBattle True
+foes [['col-s5', 394, 394]]
+skill chosen colMove5
+KO start ms None | result button ms None | gap None
+pose keys seen ['foe:col-s5']
+   [1, '-/', '', False, False, '']
+   [1583, '-/', '', True, False, '']
+   [1695, 'group/0', 'foe:col-s5', True, False, '']
+   [2651, 'group/1', 'foe:col-s5', True, False, '']
+   [2768, 'group/2', 'foe:col-s5', True, False, '']
+   [2870, 'group/2', 'foe:col-s5', False, False, '']
+   [2886, 'group/3', 'foe:col-s5', False, False, '']
+   [3021, 'group/4', 'foe:col-s5', False, False, '']
+   [3135, 'group/5', 'foe:col-s5', False, False, '']
+   [3251, 'group/6', 'foe:col-s5', False, False, '']
+   [3369, 'group/7', 'foe:col-s5', False, False, '']
+   [3484, 'idle/', 'foe:col-s5', False, False, '']
+   [3618, '-/', '', False, False, '']
+move start ms 1695 | back to idle ms 3484 | held 1789
+endBattle stack 
+errors []
+http>=400 []
+##### practice-ko
+practice-ko setup fail
+openBattle False
+Traceback (most recent call last):
+  File "/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/fa-merge6/m6-ingame-evidence.py", line 171, in <module>
+    run(sys.argv[1])
+    ~~~^^^^^^^^^^^^^
+  File "/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/fa-merge6/m6-ingame-evidence.py", line 110, in run
+    print('foes', pg.evaluate("()=>G.battle.foes.map(f=>[f.sp,f.hp,f.maxHp])"))
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 9413, in evaluate
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_page.py", line 474, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 346, in evaluate
+    await self._channel.send(
+    ...<6 lines>...
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'foes')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:14)
+    at UtilityScript.evaluate (<anonymous>:318:18)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+##### phantom-group
+phantom-group setup fail
+openBattle False
+Traceback (most recent call last):
+  File "/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/fa-merge6/m6-ingame-evidence.py", line 171, in <module>
+    run(sys.argv[1])
+    ~~~^^^^^^^^^^^^^
+  File "/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/fa-merge6/m6-ingame-evidence.py", line 110, in run
+    print('foes', pg.evaluate("()=>G.battle.foes.map(f=>[f.sp,f.hp,f.maxHp])"))
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 9413, in evaluate
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_page.py", line 474, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 346, in evaluate
+    await self._channel.send(
+    ...<6 lines>...
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'foes')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:14)
+    at UtilityScript.evaluate (<anonymous>:318:18)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+##### phantom-ko
+phantom-ko setup fail
+openBattle False
+Traceback (most recent call last):
+  File "/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/fa-merge6/m6-ingame-evidence.py", line 171, in <module>
+    run(sys.argv[1])
+    ~~~^^^^^^^^^^^^^
+  File "/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/fa-merge6/m6-ingame-evidence.py", line 110, in run
+    print('foes', pg.evaluate("()=>G.battle.foes.map(f=>[f.sp,f.hp,f.maxHp])"))
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 9413, in evaluate
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_page.py", line 474, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 346, in evaluate
+    await self._channel.send(
+    ...<6 lines>...
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'foes')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:14)
+    at UtilityScript.evaluate (<anonymous>:318:18)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+##### lupin-heavy
+lupin-heavy setup ok:char-lupin/skills=stealBeat:heavyHit
+openBattle True
+foes [['char-lupin', 350, 350]]
+skill chosen stealBeat
+KO start ms None | result button ms None | gap None
+pose keys seen ['foe:char-lupin']
+   [17, '-/', '', False, False, '']
+   [1567, 'heavy/0', 'foe:char-lupin', False, False, '']
+   [1649, 'heavy/1', 'foe:char-lupin', False, False, '']
+   [1782, 'heavy/2', 'foe:char-lupin', False, False, '']
+   [1898, 'heavy/3', 'foe:char-lupin', False, False, '']
+   [2033, 'heavy/4', 'foe:char-lupin', False, False, '']
+   [2132, 'heavy/5', 'foe:char-lupin', False, False, '']
+   [2281, 'idle/', 'foe:char-lupin', False, False, '']
+   [3708, '-/', '', False, False, '']
+move start ms 1567 | back to idle ms 2281 | held 714
+endBattle stack 
+errors []
+http>=400 []
+##### zboss-cyber-ko
+zboss-cyber-ko setup ok:zoneBoss:zone-boss/boss=true
+openBattle True
+foes [['zone-boss', 347, 347]]
+KO start ms 980 | result button ms 2516 | gap 1536
+pose keys seen ['boss:cyberhell:zone-boss']
+   [23, 'idle/0', 'boss:cyberhell:zone-boss', False, False, '']
+   [568, 'idle/1', 'boss:cyberhell:zone-boss', False, False, '']
+   [980, '-//down', '', False, False, 'win']
+   [1011, 'ko/0/down', 'boss:cyberhell:zone-boss', False, False, 'win']
+   [1065, 'ko/1/down', 'boss:cyberhell:zone-boss', False, False, 'win']
+   [1143, 'ko/2/down', 'boss:cyberhell:zone-boss', False, False, 'win']
+   [1215, 'ko/3/down', 'boss:cyberhell:zone-boss', False, False, 'win']
+   [1299, 'ko/4/down', 'boss:cyberhell:zone-boss', False, False, 'win']
+   [2516, 'ko/4/down', 'boss:cyberhell:zone-boss', False, True, 'win']
+endBattle stack 
+errors []
+http>=400 []
+##### zboss-cyber-group
+zboss-cyber-group setup ok:zoneBoss:zone-boss/boss=true
+openBattle True
+foes [['zone-boss', 347, 347]]
+skill chosen revokeBolt
+KO start ms None | result button ms None | gap None
+pose keys seen ['boss:cyberhell:zone-boss']
+   [6, 'idle/1', 'boss:cyberhell:zone-boss', False, False, '']
+   [439, 'idle/2', 'boss:cyberhell:zone-boss', False, False, '']
+   [572, 'idle/0', 'boss:cyberhell:zone-boss', False, False, '']
+   [1561, '-/', '', True, False, '']
+   [1615, 'group/0', 'boss:cyberhell:zone-boss', True, False, '']
+   [2654, 'group/1', 'boss:cyberhell:zone-boss', True, False, '']
+   [2772, 'group/2', 'boss:cyberhell:zone-boss', True, False, '']
+   [2855, 'group/2', 'boss:cyberhell:zone-boss', False, False, '']
+   [2887, 'group/3', 'boss:cyberhell:zone-boss', False, False, '']
+   [3025, 'group/4', 'boss:cyberhell:zone-boss', False, False, '']
+   [3139, 'group/5', 'boss:cyberhell:zone-boss', False, False, '']
+   [3272, 'group/6', 'boss:cyberhell:zone-boss', False, False, '']
+   [3372, 'group/7', 'boss:cyberhell:zone-boss', False, False, '']
+   [3506, 'idle/0', 'boss:cyberhell:zone-boss', False, False, '']
+   [3581, 'idle/1', 'boss:cyberhell:zone-boss', False, False, '']
+   [3656, 'idle/2', 'boss:cyberhell:zone-boss', False, False, '']
+   [3789, 'idle/0', 'boss:cyberhell:zone-boss', False, False, '']
+   [4839, 'idle/1', 'boss:cyberhell:zone-boss', False, False, '']
+   [5272, 'idle/2', 'boss:cyberhell:zone-boss', False, False, '']
+   [5405, 'idle/0', 'boss:cyberhell:zone-boss', False, False, '']
+   [6456, 'idle/1', 'boss:cyberhell:zone-boss', False, False, '']
+move start ms 1615 | back to idle ms 3506 | held 1891
+endBattle stack 
+errors []
+http>=400 []
+##### FA2d yomathat-th
+yomathat-th setup ok:zoneBoss:zone-boss/boss=true
+openBattle True
+foes [['zone-boss', 138, 138, True]]
+KO start 846 ms | arena closed 2426 ms (+1580) | story overlay None | result button None (+None)
+   [22, 'idle/1', False, False, '', True]
+   [151, 'idle/2', False, False, '', True]
+   [275, 'idle/0', False, False, '', True]
+   [846, '-//down', False, False, 'win', True]
+   [901, 'ko/0/down', False, False, 'win', True]
+   [908, 'ko/1/down', False, False, 'win', True]
+   [992, 'ko/2/down', False, False, 'win', True]
+   [1074, 'ko/3/down', False, False, 'win', True]
+   [1157, 'ko/4/down', False, False, 'win', True]
+   [2382, 'ko/4/down', False, False, 'nob', True]
+   [2426, '', False, False, 'nob', False]
+errors [] http>=400 []
+##### FA2d zboss-cyber
+zboss-cyber setup ok:zoneBoss:zone-boss/boss=true
+openBattle True
+foes [['zone-boss', 347, 347, True]]
+KO start 840 ms | arena closed None ms (+None) | story overlay None | result button 2372 (+1532)
+   [3, 'idle/0', False, False, '', True]
+   [655, 'idle/1', False, False, '', True]
+   [840, '-//down', False, False, 'win', True]
+   [881, 'ko/0/down', False, False, 'win', True]
+   [921, 'ko/1/down', False, False, 'win', True]
+   [986, 'ko/2/down', False, False, 'win', True]
+   [1069, 'ko/3/down', False, False, 'win', True]
+   [1154, 'ko/4/down', False, False, 'win', True]
+   [2372, 'ko/4/down', False, True, 'win', True]
+errors [] http>=400 []
+##### FA2d zboss-asia
+zboss-asia setup ok:zoneBoss:zone-boss/boss=true,mob-gaki/boss=false,mob-gaki/boss=false
+openBattle True
+foes [['zone-boss', 718, 718, True], ['mob-gaki', 109, 109, False], ['mob-gaki', 109, 109, False]]
+KO start 876 ms | arena closed 2385 ms (+1509) | story overlay None | result button None (+None)
+   [33, 'idle/1 | -/ | -/', False, False, '', True]
+   [47, 'idle/2 | -/ | -/', False, False, '', True]
+   [176, 'idle/0 | -/ | -/', False, False, '', True]
+   [876, '-//down | -/ | -/', False, False, 'win', True]
+   [951, 'ko/0/down | -/ | -/', False, False, 'win', True]
+   [960, 'ko/1/down | -/ | -/', False, False, 'win', True]
+   [1025, 'ko/2/down | -/ | -/', False, False, 'win', True]
+   [1110, 'ko/3/down | -/ | -/', False, False, 'win', True]
+   [1177, 'ko/4/down | -/ | -/', False, False, 'win', True]
+   [1359, 'ko/4/down | -//down | -//down', False, False, 'win', True]
+   [1398, 'ko/4/down | ko/0/down | ko/0/down', False, False, 'win', True]
+   [1425, 'ko/4/down | ko/1/down | ko/1/down', False, False, 'win', True]
+   [1509, 'ko/4/down | ko/2/down | ko/2/down', False, False, 'win', True]
+   [1575, 'ko/4/down | ko/3/down | ko/3/down', False, False, 'win', True]
+   [1658, 'ko/4/down | ko/4/down | ko/4/down', False, False, 'win', True]
+   [2385, '', False, False, 'nob', False]
+errors [] http>=400 []
+##### idle facing
+1 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1159.858154296875, 516.0501708984375, 104.6546630859375, 104.6546630859375], 'pm': '', 'pk': ''}
+2 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1158.8096923828125, 514.0797119140625, 106.7686767578125, 106.7686767578125], 'pm': '', 'pk': ''}
+3 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1176.71875, 515.335693359375, 105.2906494140625, 105.29058837890625], 'pm': '', 'pk': ''}
+4 {'cls': '', 'tf': 'none', 'rect': [1145.592529296875, 487.6450500488281, 133.203125, 133.20315551757812], 'pm': '', 'pk': ''}
+5 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1160.476806640625, 517.478759765625, 103.4344482421875, 103.434326171875], 'pm': '', 'pk': ''}
+6 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1158.6893310546875, 513.8560791015625, 106.9921875, 106.9921875], 'pm': '', 'pk': ''}
+7 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1159.3253173828125, 515.0582275390625, 105.7203369140625, 105.7203369140625], 'pm': '', 'pk': ''}
+8 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1136.5174560546875, 469.5122985839844, 151.3359375, 151.33590698242188], 'pm': '', 'pk': ''}
+9 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1152.381591796875, 501.2402648925781, 119.6077880859375, 119.60775756835938], 'pm': '', 'pk': ''}
+10 {'cls': 'face-flip', 'tf': 'matrix(-1, 0, 0, 1, 0, 0)', 'rect': [1155.7159423828125, 507.8223571777344, 112.9561767578125, 112.95620727539062], 'pm': '', 'pk': ''}
+ALLDONE
