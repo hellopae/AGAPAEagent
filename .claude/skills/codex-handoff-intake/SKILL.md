@@ -40,6 +40,11 @@ worktree นี้มัก **มี commit ที่ยังไม่ push + �
 3. module ใหม่ต้องเพิ่ม entry ใน import map ของ `index.html` และ bump `?v=` ของ module/CSS ที่แก้ (ไม่งั้นเทสต์ hand-over 7 ตก + เว็บเสิร์ฟของเก่า)
 4. commit ใน clone เรา → เทสต์เต็ม → push · ห้าม commit ใน worktree ของ Codex
 
+**ตั้งแต่ 14 ธ.ค.** branch ที่คุณเป้บอกชื่อ (เช่น `codex/avegee-v4-1214`) อาจเป็น **branch local ใน clone หลักของ Codex** ไม่ได้ push และไม่ได้อยู่ใน `~/.codex/worktrees`
+→ `git -C "<clone Codex>" branch --list '*<ชื่อ>*'` แล้วดึงมาแบบไม่แตะของเขา: `git fetch "<clone Codex>" <branch>:<branch>` ใน clone เรา
+โน้ตถึง Claude อยู่ในโฟลเดอร์ผลงานของงานนั้น เช่น `output/trailer-v4/Trailer-V4/CLAUDE-HANDOFF-TH.md` (ไม่อยู่ใน docs/ หรือ claude-reset/)
+หาเร็วที่สุด: `find "<clone Codex>" -newermt '<วันที่>' -name '*.md' -not -path '*/.git/*'`
+
 ## 2. ดึงเข้า clone ของเรา — เฉพาะตอน tree สะอาด
 `git status --porcelain` ว่าง → `git pull --ff-only` · ไม่ว่าง → หยุด ถามคุณเป้
 
