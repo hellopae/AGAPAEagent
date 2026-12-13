@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:05:35.120Z",
+  "updatedAt": "2026-12-13T07:40:29.563Z",
   "agents": [
     {
       "id": "claudy",
@@ -281,9 +281,9 @@
       "status": "done",
       "task": "Dale merge FA2 + FA art",
       "report": {
-        "when": "19:42",
-        "title": "Dale reviews and merges TW1",
-        "body": "**PASS** — ไม่มี FIX LIST\n\n- Merge commit: `b7b4d654` (`--no-ff` \"TW1:\") ถูก push ขึ้น main แบบไม่ force (`185ecaf2..b7b4d654`)\n- Pages SHA: `b7b4d654cc68a7a7199cd3aaefddc0dc82bc1021` (Deploy Pages run 48784064147 สำเร็จ)\n- หน้าเว็บจริง: `index.html` บน https://hellopae.github.io/AVEGEE/ มีแท็ก `tw1` และไฟล์ `worker-west-carry-thorns-v1.webp` ตอบ 200\n\n**รีวิวโค้ด 4 ข้อผ่านหมด**\n- diff ไม่มีไฟล์เดิมถูกแก้ มีแต่ไฟล์เพิ่ม ถ้าไม่มีภาพแบกหรือยังโหลดไม่เสร็จ จะกลับไปใช้แถว 10/11 เดิม\n- `scene.js` แค่จัดโครงบล็อกคนงานใหม่และตัด 🍙 ลอยของโซน 2–4 ไม่กระทบดำ ลูกทีม หรือไกด์\n- `.gitignore` เพิ่มแค่โฟลเดอร์หลักฐาน TW1 ส่วนเทสต์เดิมที่แก้ (`food-system`, `fn1-border`) ไม่ได้ลดความเข้มของเทสต์\n\n**เทสต์:** เทสต์เต็มบน main หลัง merge ผ่าน 2,928/2,928 ไม่มี fail\n\n**ตรวจในเกมจริง:** ใช้ Chrome headless เปิ …"
+        "when": "14:40",
+        "title": "Dale merge FA2 + FA art",
+        "body": "Those two notifications are the leftover wait-loop helpers I started while the test runs were going. Both exited with code 144, which only means they were killed after the work had finished. They didn't affect anything. The final result is unchanged: the full test suite passed 2971 of 2971 and main is pushed at 1c97e27c.\n\nThe wait-loop helpers themselves started no servers and changed no files. The one thing I left running is the preview server on port 8942, which I started on purpose so the owner can check the game. I haven't stopped it."
       }
     },
     {
