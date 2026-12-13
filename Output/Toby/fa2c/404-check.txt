@@ -1,0 +1,8 @@
+FA2c ข้อ 4 — img/crew-nira.webp (ตรวจ 13 ธ.ค. 2569)
+- ไฟล์อยู่ใน git และบนดิสก์: img/crew-nira.webp (40 KB), img/crew-nira-profile.webp ฯลฯ
+- เปิดศึกเควสต์ sqKan จริง (Playwright 1440x900, เล่นจนหลายสิบรอบ) บน main 8942 และ worktree 8971:
+  crew-nira.webp ตอบ 200 ทุกครั้ง (51 / 55 ครั้ง) · HTTP>=400 = [] · pageerror = []
+  requestfailed เดียวที่เห็น = blob: net::ERR_ABORTED (ตัวกรองของ Dale ข้าม blob: อยู่แล้ว)
+- curl http://127.0.0.1:8942/img/crew-nira.webp -> 200
+- สรุป: ไม่มี 404 ให้แก้ ไม่ได้แตะ path · เพิ่มเทสต์เฝ้า (tests/fa2c-foe-anim-polish.test.mjs ข้อ 4) ทุก path img/crew-nira*.webp ใน src ต้องมีไฟล์จริง
+- หมายเหตุ: ภาพ squad ของนิราถูกขอ crew-nira.webp ซ้ำทุกครั้งที่วาดฉากใหม่ (~50 ครั้งต่อศึก) แล้วสลับเป็น -profile — บนเซิร์ฟเวอร์ no-store จึงเห็นเป็นคำขอซ้ำ ถ้าเบราว์เซอร์ยกเลิกคำขอระหว่างโหลดจะขึ้นเป็น requestfailed (ERR_ABORTED) ไม่ใช่ 404

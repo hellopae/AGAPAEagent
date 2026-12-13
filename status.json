@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:25:50.554Z",
+  "updatedAt": "2026-12-13T09:17:07.222Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby FA2c foe anim polish",
       "report": {
         "when": "03:02",
