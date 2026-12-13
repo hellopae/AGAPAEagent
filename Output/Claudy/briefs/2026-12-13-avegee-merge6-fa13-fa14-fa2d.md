@@ -3,7 +3,7 @@
 Repo: `/Users/agapae/agapae-work/AVEGEE` main c3867ccb (รอบก่อนของ Dale) · เช็คว่าไม่มีใคร push เพิ่ม · ไฟล์ค้างใน checkout main ที่ไม่ใช่งานนี้ **อย่าแตะ** · เซิร์ฟเวอร์ 8942 ห้ามปิด · kill เฉพาะ pid ที่ตัวเองเปิด ห้าม pkill แบบกว้าง · ใน Bash ใช้ `command ls`
 
 ## ขั้นตอน
-1. **รีวิว `toby/fa2d-boss-ko-finale`** (worktree `/Users/agapae/agapae-work/.toby-worktrees/fa2d`) ตามใบงาน `Output/Claudy/briefs/2026-12-13-avegee-fa2d-boss-ko-before-finale-toby.md` + โน้ต/ภาพของ Toby ใน `Output/Toby/` · ผ่าน → merge no-ff · ไม่ผ่าน → FIX LIST
+1. **รีวิว `toby/fa2d-boss-ko-finale`** (commit 630e7d55 · Toby แก้บั๊ก FA2c ปุ่มผลบอสชายแดนไทยไม่ขึ้นด้วย — Claudy รับ เก็บไว้ · worktree `/Users/agapae/agapae-work/.toby-worktrees/fa2d`) ตามใบงาน `Output/Claudy/briefs/2026-12-13-avegee-fa2d-boss-ko-before-finale-toby.md` + โน้ต/ภาพของ Toby ใน `Output/Toby/` · ผ่าน → merge no-ff · ไม่ผ่าน → FIX LIST
 2. merge ภาพ no-ff ตามลำดับ (ภาพ + docs/art-reviews เท่านั้น):
    - `codex/20261213T105948Z-76d2e207` FA13a แฟนธอม 404 + ลูแปง (`foe:boss-phantom404-cyberhell:*` `foe:char-lupin:*`)
    - `codex/20261213T111142Z-a58361ad` FA13b บอสหลักไซเบอร์ (`boss:cyberhell:{zone-boss,boss-frontier,boss-tester,hero-boss,leader-possessed}:*`)
