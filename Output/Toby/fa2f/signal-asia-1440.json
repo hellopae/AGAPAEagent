@@ -1,0 +1,466 @@
+{
+ "setup": "ok:zoneEvent:w1:crew-taan/hyp=true/ctl=false/boss=false,crew-plerng/hyp=true/ctl=false/boss=false,crew-kan/hyp=true/ctl=false/boss=false,crew-boon/hyp=true/ctl=false/boss=false,crew-dam/hyp=true/ctl=false/boss=false",
+ "foes": [
+  [
+   "signalAsia-1-0-0",
+   "crew-taan",
+   34,
+   34
+  ],
+  [
+   "signalAsia-1-1-0",
+   "crew-plerng",
+   34,
+   34
+  ],
+  [
+   "signalAsia-1-2-0",
+   "crew-kan",
+   34,
+   34
+  ],
+  [
+   "signalAsia-1-3-0",
+   "crew-boon",
+   34,
+   34
+  ],
+  [
+   "signalAsia-1-4-0",
+   "crew-dam",
+   34,
+   34
+  ]
+ ],
+ "final": [
+  {
+   "id": "signalAsia-2-0-0",
+   "who": "อากุระ",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-frontier-asia-signal-idle",
+   "mode": "ko",
+   "frame": "2",
+   "down": true,
+   "box": [
+    810.5643920898438,
+    352.0953369140625,
+    306.76251220703125,
+    232.0999755859375
+   ],
+   "wave": 2
+  },
+  {
+   "id": "signalAsia-2-1-0",
+   "who": "เหลียนกัง",
+   "ctl": "1",
+   "look": true,
+   "key": "boss:asia:zone-boss",
+   "mode": "idle",
+   "frame": "0",
+   "down": false,
+   "box": [
+    1141.52685546875,
+    352.0953369140625,
+    306.7625732421875,
+    232.0999755859375
+   ],
+   "wave": 2
+  }
+ ],
+ "poses": [
+  {
+   "id": "signalAsia-1-0-0",
+   "who": "โกคุ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:taan",
+   "mode": "hurt",
+   "frame": "6",
+   "down": false,
+   "box": [
+    756.994384765625,
+    352.0953369140625,
+    108.1781005859375,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-0-0",
+   "who": "โกคุ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:taan",
+   "mode": "hurt",
+   "frame": "7",
+   "down": false,
+   "box": [
+    756.994384765625,
+    352.0953369140625,
+    108.1781005859375,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-0-0",
+   "who": "โกคุ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:taan",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    757.00439453125,
+    377.7953186035156,
+    108.1781005859375,
+    232.10000610351562
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-1-0",
+   "who": "โฮมุระ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:plerng",
+   "mode": "attack",
+   "frame": "1",
+   "down": false,
+   "box": [
+    881.765625,
+    399.359375,
+    98.359375,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-1-0",
+   "who": "โฮมุระ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:plerng",
+   "mode": "attack",
+   "frame": "4",
+   "down": false,
+   "box": [
+    509.765625,
+    467.359375,
+    98.359375,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-1-0",
+   "who": "โฮมุระ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:plerng",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    555.9889526367188,
+    458.93609619140625,
+    98.457763671875,
+    211.21099853515625
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-2-0",
+   "who": "ซาโตริ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:kan",
+   "mode": "attack",
+   "frame": "0",
+   "down": false,
+   "box": [
+    932.7852783203125,
+    408.6777648925781,
+    98.34375,
+    210.99996948242188
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-2-0",
+   "who": "ซาโตริ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:kan",
+   "mode": "attack",
+   "frame": "3",
+   "down": false,
+   "box": [
+    496.125,
+    467.359375,
+    98.34375,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-2-0",
+   "who": "ซาโตริ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:kan",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    503.0722961425781,
+    466.1556701660156,
+    98.56008911132812,
+    211.46420288085938
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-3-0",
+   "who": "เมกุมิ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:boon",
+   "mode": "attack",
+   "frame": "0",
+   "down": false,
+   "box": [
+    1037.36279296875,
+    408.6935729980469,
+    98.359375,
+    211.00003051757812
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-3-0",
+   "who": "เมกุมิ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:boon",
+   "mode": "attack",
+   "frame": "3",
+   "down": false,
+   "box": [
+    502.46875,
+    467.359375,
+    98.359375,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-3-0",
+   "who": "เมกุมิ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:boon",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    649.9503784179688,
+    451.22662353515625,
+    98.457763671875,
+    211.2109375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-4-0",
+   "who": "คุโร",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:dam",
+   "mode": "attack",
+   "frame": "1",
+   "down": false,
+   "box": [
+    848.612060546875,
+    435.8807678222656,
+    98.34375,
+    210.99996948242188
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-4-0",
+   "who": "คุโร",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:dam",
+   "mode": "attack",
+   "frame": "3",
+   "down": false,
+   "box": [
+    508.828125,
+    467.359375,
+    98.34375,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-4-0",
+   "who": "คุโร",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:dam",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    684.322265625,
+    451.1432800292969,
+    98.3929443359375,
+    211.10549926757812
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-1-0",
+   "who": "โฮมุระ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:plerng",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    889.37255859375,
+    352.0953369140625,
+    108.1953125,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-2-0",
+   "who": "ซาโตริ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:kan",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    1021.7777709960938,
+    377.9853210449219,
+    108.17828369140625,
+    232.10000610351562
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-3-0",
+   "who": "เมกุมิ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:boon",
+   "mode": "attack",
+   "frame": "1",
+   "down": false,
+   "box": [
+    829.091064453125,
+    406.7658386230469,
+    98.359375,
+    210.99996948242188
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-3-0",
+   "who": "เมกุมิ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:boon",
+   "mode": "attack",
+   "frame": "4",
+   "down": false,
+   "box": [
+    409.9131774902344,
+    418.7893371582031,
+    98.82168579101562,
+    211.99166870117188
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-4-0",
+   "who": "คุโร",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:dam",
+   "mode": "attack",
+   "frame": "2",
+   "down": false,
+   "box": [
+    532.1415405273438,
+    465.1995544433594,
+    98.34375,
+    211.00003051757812
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-4-0",
+   "who": "คุโร",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:dam",
+   "mode": "attack",
+   "frame": "4",
+   "down": false,
+   "box": [
+    509.73956298828125,
+    469.02435302734375,
+    98.805908203125,
+    211.99163818359375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-3-0",
+   "who": "เมกุมิ",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:boon",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    1154.14599609375,
+    352.0953369140625,
+    108.1953125,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "signalAsia-1-4-0",
+   "who": "คุโร",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:dam",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    1286.55126953125,
+    377.9853210449219,
+    108.17822265625,
+    232.10000610351562
+   ],
+   "wave": 1
+  }
+ ],
+ "errors": [],
+ "http>=400": []
+}

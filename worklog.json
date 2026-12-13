@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-13T14:20:32.770Z",
+  "updatedAt": "2026-12-13T16:01:47.484Z",
   "entries": [
+    {
+      "id": "wl-261213-toby-7e1o",
+      "datetime": "2026-12-13T16:01:47Z",
+      "displayDate": "13 ธ.ค. 2569",
+      "displayTime": "23:01",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby FA2e controlled crew wiring",
+      "summary": "รอบแก้ทำเสร็จแล้ว แต่รายงานรอบแก้ส่งถึงผู้เรียกไม่ได้ เพราะรายงานชุดแรกถูกส่งไปแล้ว และช่องทางส่งรับได้ครั้งเดียว สรุปด้านล่างนี้จึงเป็นข้อความเดียวที่ผู้เรียกจะเห็นจากรอบนี้\n\n**Branch และเทสต์**\n- branch `toby/e8` HEAD ใหม่ = `5415df2f63d417c2b4bcd456c4df40a4a41fdc3e` (push แล้ว ไม่ได้ merge main)\n"
+    },
     {
       "id": "wl-261213-dale-l6rm",
       "datetime": "2026-12-13T14:20:32Z",

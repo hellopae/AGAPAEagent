@@ -1,0 +1,187 @@
+{
+ "setup": "ok:zoneEvent:crew-guard/hyp=true",
+ "foes": [
+  [
+   "returnGuard-1-0-0",
+   "crew-guard",
+   139,
+   139
+  ]
+ ],
+ "final": [
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    954.671875,
+    509.15625,
+    331.28125,
+    134.96875
+   ],
+   "wave": 1
+  }
+ ],
+ "poses": [
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "hurt",
+   "frame": "6",
+   "down": false,
+   "box": [
+    1047.159423828125,
+    467.3902282714844,
+    364.4093017578125,
+    148.46566772460938
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "hurt",
+   "frame": "7",
+   "down": false,
+   "box": [
+    1047.159423828125,
+    467.5063171386719,
+    364.4093017578125,
+    148.46560668945312
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "attack",
+   "frame": "0",
+   "down": false,
+   "box": [
+    954.671875,
+    509.15625,
+    331.28125,
+    134.96875
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "attack",
+   "frame": "1",
+   "down": false,
+   "box": [
+    367.5906982421875,
+    431.9559631347656,
+    331.28125,
+    134.96871948242188
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "attack",
+   "frame": "3",
+   "down": false,
+   "box": [
+    300.671875,
+    423.15625,
+    331.28125,
+    134.96875
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "attack",
+   "frame": "4",
+   "down": false,
+   "box": [
+    300.6449890136719,
+    424.60345458984375,
+    332.8382263183594,
+    135.6031494140625
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    723.6048583984375,
+    478.77130126953125,
+    331.28125,
+    134.96875
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "attack",
+   "frame": "2",
+   "down": false,
+   "box": [
+    451.11248779296875,
+    476.84228515625,
+    331.28125,
+    134.96875
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    1046.75927734375,
+    473.0594177246094,
+    364.2769775390625,
+    148.41159057617188
+   ],
+   "wave": 1
+  }
+ ],
+ "errors": [],
+ "http>=400": []
+}
