@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:40:29.563Z",
+  "updatedAt": "2026-12-13T07:46:23.932Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby FA2b ultimate timing",
       "report": {
         "when": "03:02",
