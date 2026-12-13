@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:24:01.329Z",
+  "updatedAt": "2026-12-13T11:24:31.200Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby FA2c foe anim polish",
+      "status": "working",
+      "task": "Toby FA2d boss KO hold",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",
