@@ -1,0 +1,1 @@
+{"setup": "ok:zoneBoss:zone-boss/boss=true", "ko_ms": 997, "arena_closed_ms": null, "story_ms": null, "fin_ms": 997, "errors": [], "bad": [], "timeline": [[36, "idle/0", false, false, "", true], [564, "idle/1", false, false, "", true], [997, "-//down", false, true, "win", true]]}
