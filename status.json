@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:09:55.926Z",
+  "updatedAt": "2026-12-13T19:13:31.919Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,12 +278,12 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale fix, merge, push AVEGEE V4",
       "report": {
-        "when": "23:14",
-        "title": "Dale merge7 FA2e+FA15 deploy",
-        "body": "รายงานรอบ 7 ส่งไปถึงผู้สั่งแล้ว แต่รายงานรอบ 8 ส่งไม่ผ่าน ระบบแจ้งว่ารับรายงานจากผมได้ฉบับเดียว ผู้สั่งจึงยังไม่เห็นผลรอบ 8 ตามข้างล่างนี้ ต้องหยิบจากข้อความนี้หรือจากโน้ต `Output/Dale/2026-12-13-fa-merge8.md` ไปใช้\n\n**ผลรอบ 8 (FA2f + bodyHeight แวน เฮลซิง)**\n- **รีวิว:** FA2f (`toby/fa2f-controlled-crew-scale` c25dba38) ผ่าน merge no-ff แล้ว `8b344e42`\n- **Commit:** แก้ manifest + ตาราง `5ed62412` push main `abd3157a..5ed62412`\n- **bodyHeight ที่วัดได้:** แผ่น `img/crew-combat-v1/west/guard.webp` เฟรม 0 สูง 326 px จึงแก้ `crew:west:guard` attack/hurt จาก 428 เป็น 326 บรรทัดเดียว record ko 451 และ idle ไม่แตะ ตารางของ Toby เหลือ `crew:west:guard {ko:397}` กับ `crew:th:plerng {idle:293}` bump query เป็น `-fc9956a95c`\n- **ในเกม (8942, 1440×900) ส่วนสูงที่เห็น ÷ ภาพยืน ก่อน → หลัง:**\n\n| ฝั่ง  …"
+        "when": "02:13",
+        "title": "Dale fix, merge, push AVEGEE V4",
+        "body": "The review is already delivered, and this notification only reports that a background wait loop finished. The test logs it was waiting on had completed earlier and are in the report.\n\nNothing further is needed from my side. The result stands as a FIX LIST: main passes 3014 of 3014, and the branch passes 3014 of 3019 with 5 new failures. The review note is at `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/2026-12-14-avegee-v4-1214-review.md`."
       }
     },
     {
