@@ -38,3 +38,10 @@ Repo: AVEGEE (worktree ของ run นี้ แตกจาก main f4ca4fbe)
 3. ฐาน y=484 ±6 · ขนาดตัวคงที่ · ไม่ชนขอบเซลล์ · bleed dry-run สะอาด
 4. ท่าไม้ตาย/ฟาดหนักสื่อสกิลจริง อ่านต่างจาก attack · ko ทรุดแล้วล้มคว่ำไปข้างหน้า ไม่มีเลือด
 5. มี contact sheet + GIF + records.json + README
+
+---
+## ผลตรวจ Claudy · 13 ธ.ค.
+run `20261213T132415Z-b11aad7e` · branch `codex/20261213T132415Z-b11aad7e` (a9ab84ea) · **PASS** เกณฑ์ 1–5
+- 11 แผ่น (th/asia: attack group heavy ko · west: attack group ko — `sipOfNight` เป็น heal ไม่มี heavy ถูกต้อง) · ทุกตัวหันซ้าย `face:1` ไม่ต้องเพิ่มกฎพลิก · ko ทรุดแล้วคว่ำไปทางทีม · bleed dry-run 0
+- ข้อสังเกต (ไม่แก้): attack ที่ตัดจากชีตเก่ามีแสงตาเขียวยาวกว่าเฟรม group/heavy ที่วาดใหม่ — ดูในเกมตอน merge
+- ภาพให้คุณเป้: `Output/Review/2026-12-13-fa15-signal-bosses-contact.jpg` · รอ merge รอบ 7 พร้อม Toby FA2e
