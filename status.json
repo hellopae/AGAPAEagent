@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:13:04.037Z",
+  "updatedAt": "2026-12-13T13:54:43.768Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,7 +306,7 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "done",
-      "task": "Toby FA2d boss KO hold",
+      "task": "Toby FA2e controlled crew wiring",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",

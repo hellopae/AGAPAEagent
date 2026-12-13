@@ -1,0 +1,246 @@
+{
+ "setup": "ok:zoneEvent:boss-cerberus-gate-west/hyp=true,crew-guard/hyp=true",
+ "foes": [
+  [
+   "returnGuard-1-0-0",
+   "boss-cerberus-gate-west",
+   119,
+   119
+  ],
+  [
+   "returnGuard-1-1-0",
+   "crew-guard",
+   171,
+   171
+  ]
+ ],
+ "final": [
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    761.421875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-1-0",
+   "who": "แวน เฮลซิง",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:west:guard",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    1062.296875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 1
+  }
+ ],
+ "poses": [
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "hurt",
+   "frame": "6",
+   "down": false,
+   "box": [
+    834.5844116210938,
+    352.0953369140625,
+    306.76251220703125,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "hurt",
+   "frame": "7",
+   "down": false,
+   "box": [
+    834.5844116210938,
+    352.0953369140625,
+    306.76251220703125,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "attack",
+   "frame": "0",
+   "down": false,
+   "box": [
+    713.6312255859375,
+    401.8171691894531,
+    278.875,
+    211.00003051757812
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "attack",
+   "frame": "2",
+   "down": false,
+   "box": [
+    418.17474365234375,
+    417.0120849609375,
+    278.875,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "attack",
+   "frame": "4",
+   "down": false,
+   "box": [
+    411.252685546875,
+    417.34405517578125,
+    279.014404296875,
+    211.10546875
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-1-0",
+   "who": "แวน เฮลซิง",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:west:guard",
+   "mode": "attack",
+   "frame": "1",
+   "down": false,
+   "box": [
+    703.930419921875,
+    437.44921875,
+    278.875,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-1-0",
+   "who": "แวน เฮลซิง",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:west:guard",
+   "mode": "attack",
+   "frame": "3",
+   "down": false,
+   "box": [
+    394.296875,
+    470.359375,
+    278.875,
+    211
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-1-0",
+   "who": "แวน เฮลซิง",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:west:guard",
+   "mode": "attack",
+   "frame": "5",
+   "down": false,
+   "box": [
+    392.34747314453125,
+    471.3179626464844,
+    279.6558837890625,
+    211.59078979492188
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "ko",
+   "frame": "1",
+   "down": true,
+   "box": [
+    834.5844116210938,
+    352.0953369140625,
+    306.76251220703125,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "เซอร์เบอรัส",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-cerberus-gate-west",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    834.5844116210938,
+    352.0953369140625,
+    306.76251220703125,
+    232.0999755859375
+   ],
+   "wave": 1
+  },
+  {
+   "id": "returnGuard-1-1-0",
+   "who": "แวน เฮลซิง",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:west:guard",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    1165.546875,
+    377.975341796875,
+    306.7625732421875,
+    232.0999755859375
+   ],
+   "wave": 1
+  }
+ ],
+ "errors": [
+  "requestfailed: http://127.0.0.1:8981/img/intro-opening-v3.mp4"
+ ],
+ "http>=400": []
+}
