@@ -1,0 +1,74 @@
+{
+ "setup": "ok:zoneEvent:w2:boss-frontier-west-signal/hyp=true/ctl=false/boss=true,boss-jormungandr-west/hyp=true/ctl=false/boss=true",
+ "foes": [
+  [
+   "signalWest-2-0-0",
+   "boss-frontier-west-signal",
+   269,
+   269,
+   true
+  ],
+  [
+   "signalWest-2-1-0",
+   "boss-jormungandr-west",
+   413,
+   413,
+   true
+  ]
+ ],
+ "ko_first": 60.34438896179199,
+ "ko_last_sample": 62.5,
+ "story": null,
+ "closed": null,
+ "keys_modes": [
+  ":",
+  "foe:boss-frontier-west-signal-idle:attack",
+  "foe:boss-frontier-west-signal-idle:group",
+  "foe:boss-frontier-west-signal-idle:hurt",
+  "foe:boss-frontier-west-signal-idle:idle",
+  "foe:boss-frontier-west-signal-idle:ko",
+  "foe:boss-jormungandr-west:attack",
+  "foe:boss-jormungandr-west:group",
+  "foe:boss-jormungandr-west:idle",
+  "foe:boss-jormungandr-west:ko"
+ ],
+ "final": [
+  {
+   "id": "signalWest-2-0-0",
+   "who": "วาลดริก",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-frontier-west-signal-idle",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    761.421875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 2
+  },
+  {
+   "id": "signalWest-2-1-0",
+   "who": "ยอร์มุนกันดร์",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-jormungandr-west",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    1062.296875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 2
+  }
+ ],
+ "errors": [],
+ "http>=400": [],
+ "timeline_len": 1920
+}

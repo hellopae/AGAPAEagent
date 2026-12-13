@@ -1,0 +1,45 @@
+{
+ "setup": "ok:zoneEvent:crew-guard/hyp=true",
+ "foes": [
+  [
+   "returnGuard-1-0-0",
+   "crew-guard",
+   139,
+   139,
+   false
+  ]
+ ],
+ "ko_first": 9.785558938980103,
+ "ko_last_sample": 10.15,
+ "story": null,
+ "closed": null,
+ "keys_modes": [
+  ":",
+  "crew:asia:guard:attack",
+  "crew:asia:guard:hurt",
+  "crew:asia:guard:idle",
+  "crew:asia:guard:ko"
+ ],
+ "final": [
+  {
+   "id": "returnGuard-1-0-0",
+   "who": "กวนอู",
+   "ctl": "1",
+   "look": true,
+   "key": "crew:asia:guard",
+   "mode": "ko",
+   "frame": "0",
+   "down": true,
+   "box": [
+    954.671875,
+    509.15625,
+    331.28125,
+    134.96875
+   ],
+   "wave": 1
+  }
+ ],
+ "errors": [],
+ "http>=400": [],
+ "timeline_len": 160
+}

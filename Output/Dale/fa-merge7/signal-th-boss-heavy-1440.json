@@ -1,0 +1,75 @@
+{
+ "setup": "ok:zoneEvent:w2:boss-frontier-th-signal/hyp=true/ctl=false/boss=true,zone-boss/hyp=true/ctl=false/boss=true",
+ "foes": [
+  [
+   "signalTh-2-0-0",
+   "boss-frontier-th-signal",
+   200,
+   200,
+   true
+  ],
+  [
+   "signalTh-2-1-0",
+   "zone-boss",
+   679,
+   679,
+   true
+  ]
+ ],
+ "ko_first": 46.85177397727966,
+ "ko_last_sample": 48.93,
+ "story": null,
+ "closed": null,
+ "keys_modes": [
+  ":",
+  "boss:th:zone-boss:attack",
+  "boss:th:zone-boss:group",
+  "boss:th:zone-boss:idle",
+  "boss:th:zone-boss:ko",
+  "foe:boss-frontier-th-signal-idle:attack",
+  "foe:boss-frontier-th-signal-idle:group",
+  "foe:boss-frontier-th-signal-idle:heavy",
+  "foe:boss-frontier-th-signal-idle:hurt",
+  "foe:boss-frontier-th-signal-idle:idle",
+  "foe:boss-frontier-th-signal-idle:ko"
+ ],
+ "final": [
+  {
+   "id": "signalTh-2-0-0",
+   "who": "ทัณฑสูร",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-frontier-th-signal-idle",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    761.421875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 2
+  },
+  {
+   "id": "signalTh-2-1-0",
+   "who": "ยมทัต",
+   "ctl": "1",
+   "look": true,
+   "key": "boss:th:zone-boss",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    1062.296875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 2
+  }
+ ],
+ "errors": [],
+ "http>=400": [],
+ "timeline_len": 1560
+}

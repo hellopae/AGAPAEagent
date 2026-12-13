@@ -1,0 +1,73 @@
+{
+ "setup": "ok:zoneEvent:w4:crew-taan-west/hyp=false/ctl=true/boss=false,crew-dam-west/hyp=false/ctl=true/boss=false,crew-nira-west/hyp=false/ctl=true/boss=false,boss-cerberus-west/hyp=false/ctl=true/boss=false",
+ "foes": [
+  [
+   "west-hypnotized-0",
+   "crew-taan-west",
+   23,
+   23,
+   false
+  ],
+  [
+   "west-hypnotized-1",
+   "crew-dam-west",
+   23,
+   23,
+   false
+  ],
+  [
+   "west-hypnotized-2",
+   "crew-nira-west",
+   23,
+   23,
+   false
+  ],
+  [
+   "west-hypnotized-3",
+   "boss-cerberus-west",
+   30,
+   30,
+   false
+  ]
+ ],
+ "ko_first": 0.8692700862884521,
+ "ko_last_sample": 12.21,
+ "story": null,
+ "closed": null,
+ "keys_modes": [
+  ":",
+  "crew:west:dam:attack",
+  "crew:west:dam:idle",
+  "crew:west:dam:ko",
+  "crew:west:nira:attack",
+  "crew:west:nira:idle",
+  "crew:west:nira:ko",
+  "crew:west:taan:idle",
+  "crew:west:taan:ko",
+  "foe:boss-cerberus-west:attack",
+  "foe:boss-cerberus-west:idle",
+  "foe:boss-cerberus-west:ko"
+ ],
+ "final": [
+  {
+   "id": "westVampireBreach-5-0-0",
+   "who": "วาลดริก",
+   "ctl": "",
+   "look": false,
+   "key": "boss:west:boss-frontier",
+   "mode": "idle",
+   "frame": "1",
+   "down": false,
+   "box": [
+    954.671875,
+    500.6600341796875,
+    331.28125,
+    139.4375
+   ],
+   "wave": 5
+  }
+ ],
+ "errors": [],
+ "http>=400": [],
+ "timeline_len": 676
+}

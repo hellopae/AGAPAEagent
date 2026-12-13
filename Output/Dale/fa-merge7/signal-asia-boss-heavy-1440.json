@@ -1,0 +1,75 @@
+{
+ "setup": "ok:zoneEvent:w2:boss-frontier-asia-signal/hyp=true/ctl=false/boss=true,zone-boss/hyp=true/ctl=false/boss=true",
+ "foes": [
+  [
+   "signalAsia-2-0-0",
+   "boss-frontier-asia-signal",
+   333,
+   333,
+   true
+  ],
+  [
+   "signalAsia-2-1-0",
+   "zone-boss",
+   443,
+   443,
+   true
+  ]
+ ],
+ "ko_first": 46.423210859298706,
+ "ko_last_sample": 48.23,
+ "story": null,
+ "closed": null,
+ "keys_modes": [
+  ":",
+  "boss:asia:zone-boss:attack",
+  "boss:asia:zone-boss:group",
+  "boss:asia:zone-boss:idle",
+  "boss:asia:zone-boss:ko",
+  "foe:boss-frontier-asia-signal-idle:attack",
+  "foe:boss-frontier-asia-signal-idle:group",
+  "foe:boss-frontier-asia-signal-idle:heavy",
+  "foe:boss-frontier-asia-signal-idle:hurt",
+  "foe:boss-frontier-asia-signal-idle:idle",
+  "foe:boss-frontier-asia-signal-idle:ko"
+ ],
+ "final": [
+  {
+   "id": "signalAsia-2-0-0",
+   "who": "อากุระ",
+   "ctl": "1",
+   "look": true,
+   "key": "foe:boss-frontier-asia-signal-idle",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    761.421875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 2
+  },
+  {
+   "id": "signalAsia-2-1-0",
+   "who": "เหลียนกัง",
+   "ctl": "1",
+   "look": true,
+   "key": "boss:asia:zone-boss",
+   "mode": "ko",
+   "frame": "4",
+   "down": true,
+   "box": [
+    1062.296875,
+    399.359375,
+    278.875,
+    211
+   ],
+   "wave": 2
+  }
+ ],
+ "errors": [],
+ "http>=400": [],
+ "timeline_len": 1600
+}
