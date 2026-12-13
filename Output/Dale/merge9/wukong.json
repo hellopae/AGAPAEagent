@@ -1,0 +1,36 @@
+{
+ "info": {
+  "kind": "zoneEvent",
+  "wave": 1,
+  "party": 4,
+  "bal": {
+   "version": 1,
+   "wave": 1,
+   "partySize": 4,
+   "hp": 1,
+   "adds": 0,
+   "kind": "other"
+  },
+  "foes": [
+   {
+    "sp": "boss-wukong-asia",
+    "boss": true,
+    "hp": 942,
+    "maxHp": 942,
+    "atk": [
+     25,
+     37
+    ]
+   }
+  ]
+ },
+ "after": {
+  "turn": 4,
+  "over": null,
+  "foes": [
+   845
+  ]
+ },
+ "errors": [],
+ "http_bad": []
+}

@@ -1,0 +1,36 @@
+{
+ "info": {
+  "kind": "zoneEvent",
+  "wave": 1,
+  "party": 3,
+  "bal": {
+   "version": 1,
+   "wave": 1,
+   "partySize": 3,
+   "hp": 1,
+   "adds": 0,
+   "kind": "other"
+  },
+  "foes": [
+   {
+    "sp": "boss-tester-th",
+    "boss": false,
+    "hp": 350,
+    "maxHp": 350,
+    "atk": [
+     20,
+     32
+    ]
+   }
+  ]
+ },
+ "after": {
+  "turn": 4,
+  "over": null,
+  "foes": [
+   289
+  ]
+ },
+ "errors": [],
+ "http_bad": []
+}

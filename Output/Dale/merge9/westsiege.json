@@ -1,0 +1,36 @@
+{
+ "info": {
+  "kind": "zoneEvent",
+  "wave": 5,
+  "party": 4,
+  "bal": {
+   "version": 1,
+   "wave": 5,
+   "partySize": 4,
+   "hp": 1.175,
+   "adds": 0,
+   "kind": "breach"
+  },
+  "foes": [
+   {
+    "sp": "boss-frontier-west",
+    "boss": true,
+    "hp": 373,
+    "maxHp": 373,
+    "atk": [
+     38,
+     59
+    ]
+   }
+  ]
+ },
+ "after": {
+  "turn": 4,
+  "over": null,
+  "foes": [
+   291
+  ]
+ },
+ "errors": [],
+ "http_bad": []
+}
