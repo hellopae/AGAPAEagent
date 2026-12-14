@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-14T13:47:05.277Z",
+  "updatedAt": "2026-12-14T13:55:27.478Z",
   "entries": [
+    {
+      "id": "wl-261214-toby-4rxy",
+      "datetime": "2026-12-14T13:55:27Z",
+      "displayDate": "14 ธ.ค. 2569",
+      "displayTime": "20:55",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby ultimate VFX overhaul",
+      "summary": "รอบแก้ทำเสร็จแล้ว แต่รายงานรอบแก้ส่งถึงผู้เรียกไม่ได้ เพราะรายงานชุดแรกถูกส่งไปแล้ว และช่องทางส่งรับได้ครั้งเดียว สรุปด้านล่างนี้จึงเป็นข้อความเดียวที่ผู้เรียกจะเห็นจากรอบนี้\n\n**Branch และเทสต์**\n- branch `toby/e8` HEAD ใหม่ = `5415df2f63d417c2b4bcd456c4df40a4a41fdc3e` (push แล้ว ไม่ได้ merge main)\n"
+    },
     {
       "id": "wl-261214-toby-u0fy",
       "datetime": "2026-12-14T13:47:05Z",

@@ -48,3 +48,6 @@ python3 -m http.server 8943      # หรือเปิดเซิร์ฟเ
 
 ## ผลเทสต์เต็มชุด
 `node --test --test-concurrency=6 tests/*.test.mjs` = 3209 tests, 3209 pass, 0 fail (worktree toby/tv6-vfx, หลังแก้ครบทั้ง 3 ข้อ)
+
+## ข้อสุดท้าย (fix2): ท่าไม้ตายริวจิน
+ลิ่มสามเหลี่ยมถูกแทนด้วยลำแสงน้ำที่ยิงจากปากมังกรไปทุกศัตรู (ขอบฟ้าฟุ้ง ตัวเขียวน้ำทะเล แกนขาว มีละอองไหลตามลำ แสงกระทบที่เป้าทุกตัว) ลูกแสงชาร์จที่เคยทับอกย้ายไปที่ปาก จังหวะกระทบ 1700 ms เท่าเดิม แก้ที่ `src/battle-ultimate.js` (`waterBeam`, `mouthOf`) เฉพาะ style `ryujin` ของตะเกียง ท่าบอส wrathTide/greenDragonSweep ไม่แตะ หลักฐาน: `output/coordination/2026-12-14-tv6-v/fix2/` (compare-ryujin.jpg, clips/ryujin.mp4, ryujin-before.mp4) เทสต์ที่เกี่ยว 203 ผ่าน
