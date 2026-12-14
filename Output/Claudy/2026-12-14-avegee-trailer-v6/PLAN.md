@@ -17,3 +17,4 @@ P กับ V ทำคู่ขนาน (Claude 1 + Codex 1) แยกไฟ�
 - TV6-V merge main `55b19b9f` (คุณเป้ผ่าน + fix1 ยามา/หงอคง/ริวจิน + fix2 ลำแสงน้ำริวจิน) · เทสต์เต็มชุด 3214/0 · push แล้ว
 - คุณเป้: ริวจินยืนนิ่ง → ใช้ชุดท่าโจมตีบอสที่มีอยู่ → คิว Codex `Output/Codex/runs/queue-1214-tv6.sh` (log `queue-1214-tv6.log`): **W** `briefs/2026-12-14-avegee-tv6-w-summon-anim.md` → **R** ถ่าย Trailer V6 (ต่อบน worktree W)
 - งานถัดไป (หลัง V6): วาดท่าโจมตี/บาดเจ็บ/ล้ม ให้ตัวที่ยังไม่มี — memory `avegee-next-missing-poses`
+- 21:27 W เสร็จ (ริวจิน/จอร์มุนกันด์/ลูแปง/ธอร์/ลูซิเฟอร์ ขยับท่าโจมตี, Claudy ตรวจภาพผ่าน) · R หยุดที่ V6-2: นัวร์ยืนขวาของเซเวอรินหลังการ์ด (จุด walkToCentre) → คิวต่อ **P2** `briefs/2026-12-14-avegee-tv6-p2-centre-spot.md` → **R2** `briefs/2026-12-14-avegee-tv6-r2-trailer.md`
