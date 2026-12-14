@@ -10,3 +10,4 @@
 - 05:30–06:20 SD2–SD5 เสร็จ (ร่าง SD ครบ 25 ไฟล์ + ภาพมอบกุมารทอง SD · เอียร์ลินศัตรู 83 px = อัญเชิญ) · Claudy รวมกับ main แล้วแก้ conflict battle-dash/ui/index → branch `merge/sd5-main` `36cfdf97` (worktree /Users/agapae/agapae-work/.codex-worktrees/merge-sd5) · เทสต์รหัสแคชล้ม 9 → Codex SD5M กำลังแก้ · **main ยังเป็น 430dd00e (ยังไม่มี SD)**
 - รอคุณเป้: ภาพกุมารทอง Golden Aegis + ไอคอน (art-src/sd-illus/) · ภาพส่ง Output/Review/2026-12-15-avegee-sd-final/
 - ถัดไปหลัง SD5M merge: T3R Trailer V7 (รวมช็อต SD)
+- 06:50 SD5M แก้รหัสแคช → main fast-forward `86047545` (SD ทั้ง 4 ตัวอยู่ในเกมแล้ว) · ใบงาน T3R อัปเดตให้รวมช็อต SD · รอคุณเป้ตอบภาพกุมารทอง 2 ภาพ แล้วเริ่ม T3R
