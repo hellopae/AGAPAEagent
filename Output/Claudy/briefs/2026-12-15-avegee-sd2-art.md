@@ -1,0 +1,7 @@
+# ใบงาน Codex SD2: ท่าหมู่และท่าหนัก SD — เหลียนกัง + เอียร์ลิน (L07 L08 E04 E05)
+วันที่ 15 ธ.ค. 2569 · ผู้สั่ง คุณเป้ · ผู้ทำ Codex (`--model gpt-6.3-astra --effort high`) · ผู้ตรวจ Claudy
+แผน Astra `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Astra/2026-12-15-avegee-sd-plan.md` (ข้อ 2 บัญชี atlas, 4.4 สเปก SD, 5 timing, 7 บทเรียน) · ใบงาน pilot `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/briefs/2026-12-15-avegee-sd1-pilot.md`
+ฐาน: worktree นี้ ต่อจาก SD1/SD6 — **ต้นแบบหน้าตา SD คือ `art-src/sd1/`** (อ่าน `docs/handoffs/2026-12-15-sd1.md`) · คุณเป้ไม่ติสไตล์ร่าง SD1 (15 ธ.ค.)
+กติการ่วม: ภาพใหม่ .webp lossless+alpha · **กริด เซลล์ จำนวนเฟรม anchor bodyHeight เท่าเดิมของแต่ละ atlas** (ตามตาราง Astra) · ขนาดตัวเท่ากันทุกโหมด (ไม่ซ้ำปัญหากวนอู) · เฟรมสุดท้าย KO สีต้องต่อเนื่อง · ขอบใส ≥ 16 px · บันทึกใต้ `art-src/sd1/<พาธเดิม>` ห้ามเขียนทับ `img/` ห้ามแก้ `src/` `tests/` manifest · contact sheet ทุก atlas เดิม|ใหม่ ที่ `output/coordination/2026-12-15-<รอบ>/`
+## งาน: L07 `img/boss-combat-v1/asia/zone-boss-group.webp` · L08 `.../asia/zone-boss-heavy.webp` · E04 `img/boss-combat-v1/west/boss-tester-group.webp` · E05 `.../west/boss-tester-heavy.webp`
+เกณฑ์: 4 atlas ครบเฟรม + contact sheet + `docs/handoffs/2026-12-15-sd2.md`
