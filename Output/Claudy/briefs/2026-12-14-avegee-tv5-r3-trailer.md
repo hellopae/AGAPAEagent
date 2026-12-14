@@ -4,7 +4,7 @@
 ชุดงาน TV5 (R1a → R2 → R1b → **R3**) · ใบนี้เริ่มจาก branch ของ R1b (เกมในโฟลเดอร์นี้มีงานแก้ครบแล้ว)
 
 ## บริบท
-- **อ่านก่อน:** `docs/handoffs/2026-12-14-tv5-r1a.md`, `…-tv5-r2.md`, `…-tv5-r1b.md` (ใน repo นี้ — r1b บอกวิธีเรียกแต่ละท่าเพื่อถ่าย)
+- **อ่านก่อน:** `docs/handoffs/2026-12-14-tv5-r1a.md`, `…-tv5-r2.md`, `…-tv5-r1b.md`, `…-tv5-r1c.md` (ใน repo นี้ — r1b บอกวิธีเรียกแต่ละท่าเพื่อถ่าย · r1c เพิ่ม effect ท่าไม้ตายทั้งเกมและบอกเวลากระทบที่เปลี่ยน ให้ถ่ายใหม่ทุกช็อตศึกเพื่อให้เห็น effect ใหม่)
 - ต้นฉบับ comment + รหัส: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-14-avegee-trailer-v5/owner-comments.md`
 - ภาพ comment: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-14-avegee-trailer-v5/input/<เลข>.png` + `i20.png`
 - **trailer V4 ต้นแบบ** (ทำโดย Codex 14 ธ.ค.): สรุป `/Users/agapae/Documents/Work PAE/Claude/AVEGEE/output/trailer-v4/Trailer-V4/CLAUDE-HANDOFF-TH.md` · สคริปต์/ป้าย/เพลง `/Users/agapae/Documents/Work PAE/Claude/AVEGEE/output/trailer-v4/` (`timeline.py` `cut-list.json` `film.py` `score.py` `verify.py` `labels/` `score.wav`) · ตัวอักษรเดิม `/Users/agapae/Documents/Work PAE/Claude/AVEGEE/output/trailer-v3/edit/` · คลิป AI อินโทร `/Users/agapae/Documents/Work PAE/Claude/AVEGEE-trailers/Video AI/AI-*.mp4` · ไฟล์ V4 `/Users/agapae/Documents/Work PAE/Claude/AVEGEE-trailers/Trailer-V4/` หรือ `…/AVEGEE/output/trailer-v4/Trailer-V4/AVEGEE-V4-TH-140s.mp4`

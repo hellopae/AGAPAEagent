@@ -9,6 +9,7 @@
 | R1a | `briefs/2026-12-14-avegee-tv5-r1a-battle-look.md` — ข้อความ ทิศ ขนาด เบลอ ภาพขาด(โค้ด) + สำรวจให้ R2 | XT1 XT2 XT3 XB TR4b TR6 TR17 TR18 TR20 TR22 TR24 TR19 TR16 TR21 TR23 TR25 TR9a TR4a TR8 TR9b TR26 TR27 |
 | R2 | `briefs/2026-12-14-avegee-tv5-r2-art.md` — วาดท่าวิญญาณ cry/scared, ซ่อมภาพขาด(ต้นทาง), คัตซีนโกคุ/นัวร์/ไซเฟอร์ | TR1 TR4a TR8 TR9b TR26 TR27 TR3 TR5 TR7 |
 | R1b | `briefs/2026-12-14-avegee-tv5-r1b-ultimates.md` — เดินกลาง→คัตซีน→ท่าไม้ตาย, วีรชน, บอสโคลอสเซียม, ท่าจบยามา | TR2 TR3 TR5 TR7 TR13 TR14a TR15 TR16 TR19 TR21 TR23 TR25 TR28a TR28b |
+| R1c | `briefs/2026-12-14-avegee-tv5-r1c-ult-vfx.md` — effect ท่าไม้ตายอลังการทั้งเกม (วีรชนทุกตัว บอส event ทุกตัว โคลอสเซียม 10 ด่าน ทีม+ยามา) แทรกก่อน R3 | XV |
 | R3 | `briefs/2026-12-14-avegee-tv5-r3-trailer.md` — ถ่าย/ตัดต่อ V5 TH/EN | TR1 TR2 TR3 TR5 TR7 TR10 TR11 TR12 TR28a XG |
 | ตรวจ | Claudy ดูภาพหลักฐาน + เทียบ V4/V5 → Dale รีวิว diff + merge main + เปิด 8942 → ส่งลิงก์ให้คุณเป้ | XL XM |
 
