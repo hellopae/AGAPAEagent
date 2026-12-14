@@ -6,7 +6,7 @@
 | ลำดับ | ผู้ทำ | ใบงาน | รหัส | สถานะ |
 |---|---|---|---|---|
 | P | Codex (astra/high) | `briefs/2026-12-14-avegee-tv6-p-positions.md` | V6-1..4 | ✅ merge main `4b40caa3` (Claudy ตรวจภาพ+diff, เทสต์ 3131/0) |
-| V | Toby (Claude รุ่นปกติ — Fable ต้องใช้เครดิตเพิ่ม จึงเปลี่ยน) — คุณเป้ขอให้ Claude ทำ effect | `briefs/2026-12-14-avegee-tv6-v-ult-vfx.md` | V6-5 | เริ่ม 14 ธ.ค. branch `toby/tv6-vfx` |
+| V | Toby (Claude รุ่นปกติ — Fable ต้องใช้เครดิตเพิ่ม จึงเปลี่ยน) — คุณเป้ขอให้ Claude ทำ effect | `briefs/2026-12-14-avegee-tv6-v-ult-vfx.md` | V6-5 | เสร็จ รอคุณเป้ดู `Output/Review/2026-12-14-avegee-tv6-vfx/` ก่อน merge · branch `toby/tv6-vfx` dd28a127 · เวลาเฟรมยังวัดไม่ได้ (เครื่องไม่มี GPU) · ยังไม่รันเทสต์เต็มชุดหลังแก้ t1c |
 | P1b | Codex | `briefs/2026-12-14-avegee-tv6-p1b-pot-rim.md` (คุณเป้: วิญญาณยังทับขอบหน้ากระทะ) | V6-1 | ✅ merge main `b9cea7eb` |
 | ตรวจ | Claudy ดูหลักฐานทุกแผ่น → Dale รีวิว+merge P และ V เข้า main | — | — | รอ |
 | R | Codex ถ่าย/ตัดต่อ trailer V6 ใช้สคริปต์ V5 (`…/.codex-worktrees/…/20261214T073753Z-21acb2b4/output/trailer-v5/`) ถ่ายใหม่: ช็อตกระทะ 00:38–00:46, นัวร์, กวนอู, ม้าไม้ และทุกช็อตท่าไม้ตาย | เขียนใบงานหลัง merge | V6-6 | รอ |
