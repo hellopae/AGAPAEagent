@@ -6,3 +6,4 @@
 - ⏸ รอคุณเป้ผ่านสไตล์ pilot → แล้วสั่ง PG2–PG9 (KO 5 เฟรม 30 ชุด, รอบละ 4) ตามคิว Astra ข้อ 7.2 · ใบงานทำตามแบบ `briefs/2026-12-14-avegee-pg1-pilot.md`
 - ข้อที่ต้องถามคุณเป้: สีนิราเฟรมสุดท้าย (ภาพนอนเดิม) ซีดกว่าเฟรมก่อน · ร่างวีรชนตอนตีธรรมดาตัวเล็ก (กุมารทอง หงอคง ยมทัต) · C4 ยังไม่ทำ
 - 01:10 PG-S1 ขนาดวีรชน (อิงหนุมาน 147.7 px · กุมารทอง 80% · ยอร์มุนกันดร์/ริวจิน 2×) merge AVEGEE `8aeaa504` · ภาพ Output/Review/2026-12-15-avegee-summon-scale/ · T3G เริ่ม 01:05 ต่อด้วย SD1 → SD6 · T3R พัก
+- 02:45 PG-S2 ขนาด 3 กลุ่ม merge AVEGEE `430dd00e` (full suite 3266/0) · SD1 ร่าง SD 4 ตัว + SD6 ภาพประกอบ 6 ภาพ อยู่ `art-src/sd1/`, `art-src/sd-illus/` บน branch codex/20261214T191853Z-608a3593 (worktree .codex-worktrees/.codex-worktrees/.codex-worktrees/20261214T191853Z-608a3593 — ห้ามลบจนคุณเป้ตรวจ) · ส่งภาพ Output/Review/2026-12-15-avegee-sd-pilot/ · รอคุณเป้ผ่านสไตล์ → SD2–SD5 (ร่าง) + SD7–SD11 (ภาพประกอบ 22) → แล้ว T3R Trailer V7
