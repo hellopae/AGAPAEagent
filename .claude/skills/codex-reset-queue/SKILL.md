@@ -39,3 +39,10 @@ description: ตั้งคิวงาน Codex (openai-worker.py --write) ใ
 4. `python3 -m py_compile` ก่อนปล่อย → ปล่อยด้วย nohup+caffeinate → เช็ค log บรรทัด "queue armed, waiting Ns" + `pgrep -fl queue-`
 5. บอกคุณเป้: เวลาเริ่ม, ลำดับคิว, ที่อยู่ log, งานที่ไม่ได้ใส่คิวเพราะยังไม่มีใบงาน, อย่าปิดฝาเครื่อง
 6. ตรวจรับตอนจบ: อ่าน log → แต่ละ run ใช้ขั้นรีวิว/merge ตาม `scripts/OPENAI-WORKERS.md` (ถ้า run ค้าง `running` ดู skill `codex-handoff-intake`)
+
+## คิวต่อสายที่งานต้องพึ่งกัน (โค้ด → วาด → โค้ด → ถ่ายวิดีโอ) — 14 ธ.ค. 2569
+ใช้เมื่อใบถัดไปต้องเห็นงานของใบก่อนหน้า แต่ยังไม่อยากให้ Dale merge ระหว่างทาง (ต้นแบบ `Output/Codex/runs/queue-1214-tv5.sh`)
+- ใบถัดไปใช้ `--project <worktree ของ run ก่อนหน้า>` ซึ่งอ่านจาก `status.json` (`worktree`) · หา run ใหม่จากโฟลเดอร์ที่เพิ่มขึ้นใน `Output/Codex/runs/` (เทียบ `comm -13` รายการก่อน/หลัง)
+- **กับดัก:** `output/` ไม่ถูก track จึงไม่ตามเข้า worktree ใหม่ ให้ทุกใบเขียนส่งต่อไว้ที่ `docs/handoffs/<date>-<code>.md` (wrapper จะ commit ให้) แล้วให้ใบถัดไปอ่านไฟล์นั้น · ไฟล์ต้นทางนอก repo (ภาพของคุณเป้ สคริปต์ trailer เก่า) ใส่เป็นพาธเต็ม
+- ถ้า run ไหนจบด้วยสถานะอื่นที่ไม่ใช่ `ready_for_review` ให้หยุดทั้งสายทันที ห้ามต่อใบถัดไปบน worktree ที่ยังทำไม่เสร็จ
+- สั่งเริ่มด้วย Bash `run_in_background` เพื่อให้ Claude ได้รับแจ้งเมื่อจบสาย แล้วตรวจรับครั้งเดียว: branch ของใบสุดท้ายมีงานทุกใบอยู่แล้ว Dale จึง merge แค่ branch เดียว
