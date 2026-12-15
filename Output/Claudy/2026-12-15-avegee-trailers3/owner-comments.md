@@ -12,3 +12,4 @@
 คุณเป้ 15 ธ.ค.: ก่อนหน้านี้ "Trailer ยังไม่ต้องทำ รอ comment ก่อน" → comment มาแล้ว = ทำ V7 ได้
 | — | — | **15 ธ.ค. คุณเป้: พัก T3R (Trailer V7) จนงานทั้งหมดเสร็จ รวม SD** — ใบงาน briefs/2026-12-15-avegee-t3r-trailer-v7.md ต้องเพิ่มช็อต SD ตอนทำ | — |
 | ✅ | T3-2,6,7,8 | T3G merge AVEGEE `5c66dd92` 15 ธ.ค. 02:0x · ภาพ Output/Review/2026-12-15-avegee-t3g/ · T3-1,3,4,5 อยู่ใน T3R (พัก) | — |
+| ✅ | T3-1..8 | **Trailer V7** เสร็จ 15 ธ.ค. 11:49 · AVEGEE main `fa65aa60` (SD7 กุมารทอง) · วิดีโอ Output/Review/2026-12-15-avegee-trailer-v7/ · รอคุณเป้ comment | — |

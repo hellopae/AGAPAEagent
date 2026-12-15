@@ -11,3 +11,4 @@
 - รอคุณเป้: ภาพกุมารทอง Golden Aegis + ไอคอน (art-src/sd-illus/) · ภาพส่ง Output/Review/2026-12-15-avegee-sd-final/
 - ถัดไปหลัง SD5M merge: T3R Trailer V7 (รวมช็อต SD)
 - 06:50 SD5M แก้รหัสแคช → main fast-forward `86047545` (SD ทั้ง 4 ตัวอยู่ในเกมแล้ว) · ใบงาน T3R อัปเดตให้รวมช็อต SD · รอคุณเป้ตอบภาพกุมารทอง 2 ภาพ แล้วเริ่ม T3R
+- 11:55 SD7 + Trailer V7 merge `fa65aa60` · ส่ง preview ให้คุณเป้ · งานค้างหมด เหลือ PG2–PG9 (ท่าล้มทีมเรา 30 ตัว) รอคุณเป้ผ่าน pilot PG1
