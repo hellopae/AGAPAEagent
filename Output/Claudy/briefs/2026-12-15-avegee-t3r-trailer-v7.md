@@ -1,7 +1,7 @@
 # ใบงาน Codex T3R: ตัด Trailer V7 ตาม comment Trailers3
 
 วันที่ 15 ธ.ค. 2569 · ผู้สั่ง คุณเป้ · ผู้ทำ Codex (`--model gpt-6.3-astra --effort high`) · ผู้ตรวจ Claudy
-ฐาน: AVEGEE main ≥ `86047545` (มี T3G, PG-S1/S2, SD1–SD5 แล้ว — อ่าน `docs/handoffs/2026-12-15-{t3g,pgs1,pgs2,sd5,sd5m}.md`)
+ฐาน: worktree นี้ ต่อจาก SD7 (มี T3G, PG-S1/S2, SD1–SD5, SD7 ภาพกุมารทอง แล้ว — อ่าน `docs/handoffs/2026-12-15-{t3g,pgs1,pgs2,sd5,sd5m}.md`)
 ต้นฉบับ V6b (สคริปต์+ไฟล์งานทั้งหมด): `/Users/agapae/agapae-work/.codex-worktrees/20261214T153450Z-7addf0a0/output/trailer-v6/` — คัดลอกมาไว้ใน `output/trailer-v7/` ของ worktree นี้ แล้วทำต่อ ภาพคุณเป้ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-15-avegee-trailers3/input/` ตาราง `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-15-avegee-trailers3/input/../owner-comments.md`
 
 ## สิ่งที่ต้องทำ
