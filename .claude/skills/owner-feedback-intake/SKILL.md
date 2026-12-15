@@ -32,3 +32,11 @@ grep -o -E '\[[A-Z]{2}[0-9A-Z-]*[a-z]?\]' owner-comments.md | tr -d '[]' | sort 
 
 ## ตัวช่วยหา placeholder ที่ยังไม่วาด (AVEGEE)
 placeholder จาก `scripts/build-*-placeholders.py` พื้นหลัง (24,14,20) / ตัว sprite (90,66,52)(120,96,64) — สแกน `img/**/*.webp` หาภาพที่สีนี้ >50% (ภาพจริงพื้นมืดอาจติดมาด้วย ให้เปิดดูยืนยัน) · จำนวนสีไม่ใช้เป็นเกณฑ์ได้ (placeholder มี >6,000 สีหลังบีบ webp)
+
+## กับดักที่เจอ (15 ธ.ค. 2569 ชุด FB4)
+- `openai-worker.py --task` ต้องเป็น **พาธไฟล์ใบงาน** ไม่ใช่เนื้อความ (`--task "$(cat …)"` → OSError File name too long)
+- ภาพหน้าจอ Retina ขนาดใหญ่: ทำภาพย่อเก็บไว้ใน `input/prev/` (ถูก ignore ไปด้วย) แล้วรวมเป็นตาราง 2×2 ด้วย ffmpeg `scale=1000:625` + `xstack` · ใน zsh อย่าเขียน `inputs=$#:layout` (zsh อ่าน `$#:l` เป็น modifier) ให้ต่อสตริงแยก
+- ข้อความที่คุณเป้ขีดแก้บนภาพ: crop ภาพเต็มความละเอียดตรงจุดนั้นแล้วอ่าน ถอดลงใน owner-comments.md แบบตรงตัว
+- คิวหลายใบ: ใช้ chain แบบ `Output/Codex/runs/queue-1215-fb4.sh` (ต่อ worktree กันทีละ run) · ใบงานที่รอผลจากคนอื่น (เช่น Astra) ให้ทำสคริปต์ `wait-…-then-….sh` รอ chain จบ แล้วค่อยรันต่อบน worktree สุดท้าย
+- คุณเป้สั่ง "กันเครื่อง sleep" → `nohup caffeinate -ims -w <pid ของ queue/wait script> & disown` (จบเองเมื่อคิวจบ)
+- เทสต์เต็มชุด AVEGEE (~20 นาที) รันพร้อม Codex/Astra แล้ว `balance28b` ค้าง CPU 100% เกินชั่วโมง → ตอนเครื่องมีงานอื่น ใช้ full.log ของ Codex บน commit เดียวกัน + เทสต์เจาะจงที่ handoff ระบุแทน
