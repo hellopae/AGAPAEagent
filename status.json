@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:35:58.855Z",
+  "updatedAt": "2026-12-16T18:41:21.671Z",
   "agents": [
     {
       "id": "claudy",
@@ -96,7 +96,7 @@
         "ส่ง log ดิบให้ Nick ไม่สรุปผลงานตัวเอง",
         "เปิดช่องทางใหม่ได้ไตรมาสละ 1 ช่อง มีวันตัดสินล่วงหน้า"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Addy AVEGEE promotion plan",
       "report": {
         "when": "16:10",
