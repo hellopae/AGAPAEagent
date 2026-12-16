@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-16T18:53:08.448Z",
+  "updatedAt": "2026-12-16T18:59:10.381Z",
   "entries": [
+    {
+      "id": "wl-261216-addy-v25q",
+      "datetime": "2026-12-16T18:59:10Z",
+      "displayDate": "17 ธ.ค. 2569",
+      "displayTime": "01:59",
+      "agent": "addy",
+      "agentName": "Addy",
+      "agentImg": "avatars/Addy.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "Addy revises promo plan",
+      "summary": "ชี้ว่าทั้งขายเกมและแจกเกมฟรีเพื่อดันโรงพิมพ์ผิดทั้งคู่ · แก้ blocker จาก fact-check 2 ข้อรวมถึงข้อสรุปที่พังตาม · พบความขัดแย้งใจกลางโจทย์: Poki/CrazyGames ใหญ่กว่า Steam มากแต่ไม่รับเกมที่มีข้อความเยอะ ขณะที่งานวัฒนธรรมมักต้องอธิบาย — เสนอให้ใส่วัฒนธรรมลงในสิ่งที่มือทำ ไม่ใช่สิ่งที่ตาอ่าน"
+    },
     {
       "id": "wl-261216-reese-naw1",
       "datetime": "2026-12-16T18:53:08Z",
