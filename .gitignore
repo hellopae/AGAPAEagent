@@ -39,3 +39,6 @@ Output/Claudy/2026-12-15-avegee-fb4/input/
 Output/Claudy/2026-12-16-lan-walk/input/
 Output/Claudy/2026-12-16-tjc-ref/
 Output/Claudy/2026-12-17-canteen-walk/input/
+
+# WIN1 Windows test build (large game folder + zip, never commit)
+Output/Review/2026-12-17-windows-test/
