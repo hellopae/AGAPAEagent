@@ -36,3 +36,6 @@ description: แปลงภาพที่คุณเป้วาดทับ 
 คุณเป้ส่งภาพหน้าจอห้อง 2 ใบ: ใบ "walk" (ส่วนสว่าง = เดินได้, ที่เหลือทำมืด) + ใบ "layer" (ทาแดง = ชั้นบนยามา) · แดงที่ทับ HUD ไม่ใช่ของฉาก
 - เก็บใน `Output/Claudy/<date>-<room>-walk/input/` + .gitignore ทันที → ใบงาน Codex ตามแบบ `briefs/2026-12-10-avegee-sala-th-walk-front-codex.md`
 - AVEGEE มี `scripts/room-markup-extract.py` แล้ว: ต้องใส่ `--reference <ภาพเกมก่อนทาสี ขนาดเดียวกัน>` · `walk.json` ที่ได้เป็นร่างหยาบ ต้องเกลา polygon ก่อนใส่ `room.walk` (src/room.js) · ชั้นหน้า = `img/rooms-wide/<room>-front-vN.webp` (+ เฟอร์นิเจอร์กลางห้องแยกไฟล์ y-sort ตามเส้นฐาน)
+- ตั้งแต่ 12 ธ.ค. มีใบที่ 3 "build" (ทาแดง = สิ่งกีดขวาง y-sort เดินผ่านไม่ได้ + เจาะ hole ใน walk) · ใบงานล่าสุด `briefs/2026-12-16-avegee-sl5-lan-walk-codex.md`
+- **กับดักเงาเมฆสี่เหลี่ยม:** `src/room-open-areas.js` ห้องที่ไม่มี OVERRIDES ของตัวเองตกไปใช้ `WIDE.floor` (คางหมูอันเดียว) → เงาเมฆเป็นแผ่นสี่เหลี่ยม · ทุกครั้งที่ทำห้องใหม่ ให้ใบงานสั่ง `cloud` ตามรูปอาคารของภาพนั้นด้วย (ต้นแบบ `th-tarang-v2`, `KRATA_TH`) · งานกวาดทุกห้อง = `briefs/2026-12-16-avegee-rs1-room-weather-codex.md`
+- เรียก Codex: `openai-worker.py --task <พาธไฟล์ใบงาน>` — ส่ง **พาธ** ไม่ใช่เนื้อหา (`"$(cat brief)"` พังด้วย File name too long)
