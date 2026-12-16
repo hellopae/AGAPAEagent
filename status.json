@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:26:06.464Z",
+  "updatedAt": "2026-12-16T19:44:39.288Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,7 +306,7 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "done",
-      "task": "Toby ultimate VFX overhaul",
+      "task": "Toby builds Windows test package",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",
