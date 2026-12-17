@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:04:59.860Z",
+  "updatedAt": "2026-12-17T16:05:11.312Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby FX2a TsubuNova round A",
+      "status": "working",
+      "task": "Toby FX2b TsubuNova round B",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",
