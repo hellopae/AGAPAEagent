@@ -10,3 +10,8 @@
 | T3 | Toby → Dale | BT1 · BT2 · BT3 · BT4 | ขุนแผนขนาดเท่าทีม · ห้ามยืนบนรั้ว · ประสานพิพากษาท่ายามาฟัน · ศัตรูพุ่ง→ค่อยขึ้น effect โดน | briefs/2026-12-17-avegee-t3-battle-fixes-toby.md |
 | T4 | Toby → Dale | WN1 | 🪷 ไม่ขึ้นบน Windows 10 → ใช้ภาพ item-lotus + สแกน emoji ใหม่ที่ Win10 ไม่มี + เทสต์กันถอย | briefs/2026-12-17-avegee-t4-windows-emoji-toby.md |
 | (รอ) | Codex | FX2b | ถ้า T2 พบว่ายามาไม่มีท่าร่ายไฟในชุดรบ → ใบงานวาด cast-fire (สเปกใน fireball-fx/NOTES.md) — **ถามคุณเป้ก่อน** | — |
+
+## อัปเดต 17 ธ.ค. (หลัง T4)
+- T1 ✅ main 57b7da32 · T4 ✅ main ba82b0d9 + a036edbd (Dale จำกัดลูป balance28b) · 8942 = a036edbd · รอคุณเป้ดูดอกบัวบน PC Win10
+- T2 กำลังทำ (Toby, branch toby/t2-fireball-fx2)
+- งานเพิ่ม (ยังไม่ปล่อย): **FL1** `tests/balance28b.test.mjs:365` `advanceZoneEventWave()` คืน false ~5% (flake เดิมของ main) — ไล่สาเหตุหลัง T3
