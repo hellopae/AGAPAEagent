@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:24:05.004Z",
+  "updatedAt": "2026-12-17T13:24:21.919Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby T3: battle fixes BT1-BT4",
+      "status": "working",
+      "task": "Toby FX1 TsubuNova pilot",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",
