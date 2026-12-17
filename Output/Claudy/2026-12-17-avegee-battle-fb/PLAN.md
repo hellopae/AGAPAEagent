@@ -55,3 +55,5 @@
   - palmFromThrone รัศมีแสงทอง: ส่งภาพให้คุณเป้แล้ว รอตอบ
 - 18 ธ.ค. T2b merged main 366ba6bd (Dale PASS 3376/0) · 8942 อัปเดตแล้ว · Toby เริ่ม FXO1 (เอฟเฟกต์เยื้องขอบ stage) ใบงาน briefs/2026-12-18-avegee-fxo1-effect-offset-toby.md
 - 18 ธ.ค. คุณเป้อนุมัติ PT1 palmFromThrone รัศมีแสงทอง ("ใส่ได้เลยครับ") → รวมเป็น commit แยกใน branch FXO1
+- 18 ธ.ค. FXO1+PT1 Toby เสร็จ branch toby/fxo1-offset a0457ba8 (3380/0) · เอฟเฟกต์ 6 ท่าตรงเป้า ≤0.3 px ทั้ง 1280/390 · Dale กำลังรีวิว+merge
+  - ค้าง: LT1 ท่าอื่นของฝั่งเรายังเล็งตำแหน่งตอนกด (ที่ 390 ศัตรูขยับได้ ~60 px) ยังไม่ได้ตรวจ · RM1 camera.reduced
