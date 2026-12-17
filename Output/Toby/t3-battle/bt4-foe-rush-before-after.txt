@@ -1,0 +1,12 @@
+BT4 enemy rush: foe x (fraction of stage width) by ms since the rush started (1280x720 software render, ~40 ms per sample)
+impact = camera / hit-effect impact event
+
+mob (default foe) BEFORE  impact at [421] ms
+  0:0.718 67:0.718 144:0.425 189:0.329 230:0.297 267:0.279 304:0.267 342:0.264 378:0.264 415:0.264 452:0.264 491:0.264
+mob (default foe) AFTER  impact at [431] ms
+  0:0.718 67:0.690 131:0.489 154:0.414 196:0.371 237:0.338 279:0.330 315:0.328 352:0.328 388:0.328 424:0.328 460:0.328 495:0.328
+
+boss Khun Phaen BEFORE  impact at [316] ms
+  0:0.779 50:0.779 114:0.573 157:0.411 175:0.377 212:0.330 247:0.303 277:0.288 309:0.281 342:0.281 376:0.281 409:0.281 450:0.281 491:0.279
+boss Khun Phaen AFTER  impact at [329] ms
+  0:0.777 52:0.777 150:0.651 174:0.470 213:0.342 251:0.256 289:0.231 322:0.220 356:0.220 390:0.220 425:0.220 465:0.220 507:0.218

@@ -1,0 +1,16 @@
+(0, None, None, False)
+(281, 0, None, False)
+(1112, None, None, False)
+(5819, 1, None, False)
+(7209, 0.07, 0, False)
+(7315, None, 0, False)
+(7380, None, 1, False)
+(7534, None, 2, False)
+(7664, None, 3, False)
+(7702, None, 4, False)
+(7799, None, 5, False)
+(7951, None, 6, False)
+(8154, None, 7, False)
+(8337, None, None, False)
+cut from 281 to 7270 ms; fully opaque (>=.95) until 6789 ; first op<.5 281
+sword canvas frames from 7209 to 8303
