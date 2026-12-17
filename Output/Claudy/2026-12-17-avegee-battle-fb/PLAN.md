@@ -45,3 +45,4 @@
 - VO1: คุณเป้จะลองอัดเสียง
 - คิว Claude: Dale FX1 (กำลังทำ) → Dale PF1 → Toby FX2a → Dale → Toby FX2b → Dale → T2b (ท่าร่ายไฟฝ่ามือ+ลูกไฟ) → VO1-wire เมื่อได้เสียง
 - PF1 merged main 85b7aee4 (Dale PASS 3354/0) · FX1 merged 60b77808 · Toby FX2a เริ่มแล้ว
+- FX2a Toby เสร็จ (0746421b, 3360/0): 6 ท่า · ข้าม blueFlameClose(ไฟ) faFuenSlash(ฟัน) สะกดจิต(18 บังตัว/68 ไม่ต่าง) → Dale merge กำลังทำ · ถัดไป FX2b
