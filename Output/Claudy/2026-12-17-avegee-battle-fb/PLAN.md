@@ -15,3 +15,6 @@
 - T1 ✅ main 57b7da32 · T4 ✅ main ba82b0d9 + a036edbd (Dale จำกัดลูป balance28b) · 8942 = a036edbd · รอคุณเป้ดูดอกบัวบน PC Win10
 - T2 กำลังทำ (Toby, branch toby/t2-fireball-fx2)
 - งานเพิ่ม (ยังไม่ปล่อย): **FL1** `tests/balance28b.test.mjs:365` `advanceZoneEventWave()` คืน false ~5% (flake เดิมของ main) — ไล่สาเหตุหลัง T3
+- T2 ✅ Toby 5b140f23 (ลูกไฟแบบ 2 ใหญ่ขึ้น + วงชาร์จ + กล้องค้างที่ยามา) → Dale กำลังรีวิว/merge
+- ท่ายามา: AN03/AN10 (คิว Codex) วาด cast แล้วแต่เป็นร่ายผ่านดาบ + ไทยมีผลึกน้ำแข็งในภาพ → **YC1** ใบงาน `briefs/2026-12-17-avegee-yc1-yama-cast-fire-codex.md` (ร่ายฝ่ามือ ไม่มี FX ในภาพ 4 ชุด + palm json) คิว `Output/Codex/runs/queue-1217-yc1.py` รันต่อหลัง poses+demo
+- **T2b** (หลัง YC1 ผ่าน + W chain เข้า main): Toby ผูก cast-fire เข้า R.fire (วงชาร์จที่ palm เฟรม 2, ปล่อยที่เฟรม 3)
