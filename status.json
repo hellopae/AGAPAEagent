@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:27:54.633Z",
+  "updatedAt": "2026-12-17T06:36:17.311Z",
   "agents": [
     {
       "id": "claudy",
@@ -148,8 +148,8 @@
         "ดีไซน์รองรับมือถือ",
         "วาง grid + bleed + margin"
       ],
-      "status": "done",
-      "task": "Vera: zone 1 map UI sample",
+      "status": "working",
+      "task": "Vera: map UI variant C",
       "report": {
         "when": "10:43",
         "title": "Vera trial and battle UI layout",
