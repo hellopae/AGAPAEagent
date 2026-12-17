@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:25:43.560Z",
+  "updatedAt": "2026-12-17T10:45:40.798Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby T2: fireball style 2 in battle",
       "report": {
         "when": "03:02",
