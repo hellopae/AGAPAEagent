@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-17T04:18:50.773Z",
+  "updatedAt": "2026-12-17T04:46:40.254Z",
   "entries": [
+    {
+      "id": "wl-261217-dale-ul4u",
+      "datetime": "2026-12-17T04:46:40Z",
+      "displayDate": "17 ธ.ค. 2569",
+      "displayTime": "11:46",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale stops Pages auto-deploy",
+      "summary": "PASS\n\n- **Commit:** `5ff211ce` บน main ในชื่อ \"Pages: หยุด deploy อัตโนมัติ (เกิน 1 GB) เก็บเว็บเดิมไว้\" และ push แล้ว\n- **แก้ไฟล์เดียว:** `/Users/agapae/agapae-work/AVEGEE/.github/workflows/pages.yml`\n  - เอา trigger `push: branches: [main]` ออก เหลือ `workflow_dispatch`\n  - ใส่คอมเมนต์ภาษาไทยบอกเห"
+    },
     {
       "id": "wl-261217-reese-usye",
       "datetime": "2026-12-17T04:18:50Z",
