@@ -21,3 +21,5 @@
 - T2 ✅ Dale merge main 5b140f23 · 3335/3335 pass · 8942 = 5b140f23
 - T3 กำลังทำ (Toby แตกจาก 5b140f23)
 - งานเพิ่ม (ยังไม่ปล่อย): **CB1** ก่อนเปิด Pages deploy อีกครั้ง — bump cache id ของ battle-fx.js / battle-fx-map.js / battle-fx-tex.js / ui.js (+ไฟล์ T1/T4) และผ่อน regex `$` ในเทสต์ tv5-r1c tv6-p tv6-v tv6-w fn1-border tw2 · ทำครั้งเดียวรวม T1–T4
+- **BT5** ยามาตอนร่ายลูกไฟตัวเล็กกว่าท่ายืนถือดาบ → ส่งเพิ่มเข้า T3 (Toby กำลังทำ) 18:52
+- **PF1** วาดรูปโปรไฟล์ยามาใหม่ 4 โซน (ทับไฟล์เดิม hero-yama-*-profile.webp) → Codex ใบงาน `briefs/2026-12-17-avegee-pf1-yama-profile-codex.md` คิว `queue-1217-pf1.py` ต่อหลัง YC1 → Claudy ตรวจ → ให้คุณเป้ดู compare.jpg ก่อน merge
