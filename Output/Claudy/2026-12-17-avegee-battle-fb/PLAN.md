@@ -59,3 +59,6 @@
   - ค้าง: LT1 ท่าอื่นของฝั่งเรายังเล็งตำแหน่งตอนกด (ที่ 390 ศัตรูขยับได้ ~60 px) ยังไม่ได้ตรวจ · RM1 camera.reduced
 - 18 ธ.ค. FXO1+PT1 merged main a0457ba8 (Dale PASS 3380/0) · 8942 อัปเดตแล้ว · Toby เริ่ม LT1+RM1 ใบงาน briefs/2026-12-18-avegee-lt1-rm1-toby.md
 - 18 ธ.ค. LT1+RM1 Toby เสร็จ branch toby/lt1-rm1 c7c567fe (3386/0) · ice 390 จาก 61 px → 0.3 · reduced motion/ปุ่มเอฟเฟกต์กล้องตามค่าปัจจุบันแล้ว · Dale กำลังรีวิว+merge
+- 18 ธ.ค. LT1+RM1 merged main c7c567fe (Dale PASS 3386/0) · 8942 อัปเดตแล้ว
+  - รอคุณเป้: ดูในเกม (T2b ท่าร่าย 4 ชุด, เอฟเฟกต์ตรงเป้า, palmFromThrone แสงจ้าไหม) · อาวุธสกินตอนร่ายต้องวาดเพิ่มไหม · ไฟล์เสียงพากย์ VO1 · hypnosis ลองใหม่ไหม
+  - คิวที่ทำเองได้: FL1 flake balance28b · CB1 cache bump (ทำก่อน deploy) · DM-final สุดท้าย
