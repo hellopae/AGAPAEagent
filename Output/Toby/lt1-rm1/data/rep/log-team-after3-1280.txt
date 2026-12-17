@@ -1,0 +1,9 @@
+None
+{'tr': 0, 'why': ''}
+tj True
+foe True
+{"recipe": "slash", "special": null, "err": [[0.2, "foe:foe-1", -0.2, -0.1]], "srcErr": [0.2, "ally:taan", -0.1, -0.1], "nTruth": 4}
+{"recipe": "slash", "special": null, "err": [[0.2, "foe:foe-1", -0.2, -0.1]], "srcErr": [0.2, "ally:nira", -0.1, -0.1], "nTruth": 4}
+{"recipe": "judgment", "special": "judgment", "err": [[0.2, "foe:foe-1", -0.2, -0.1]], "srcErr": [0.2, "ally:you", -0.1, -0.1], "nTruth": 4}
+{"recipe": "foe_claw_s", "special": null, "err": [[0.1, "ally:you", -0.1, -0.1]], "srcErr": [0.1, "foe:foe-1", -0.1, -0.1], "nTruth": 4}
+[]

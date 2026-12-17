@@ -1,0 +1,12 @@
+['you', 'global:nira', 'west:plerng']
+actor west:plerng [['copperInferno', False], ['crew:plerng', False], ['tea', True], ['health', True], ['holyWater', True], ['food', True]]
+acts [['copperInferno', False], ['crew:plerng', False], ['tea', True], ['health', True], ['holyWater', True], ['food', True]]
+skill True
+foe True
+{"recipe": "shield", "special": null, "err": [[0.1, "ally:you", -0.1, -0.1]], "srcErr": [0.1, "ally:you", -0.1, -0.1], "nTruth": 4}
+{"recipe": "foe_claw_s", "special": null, "err": [[0.1, "ally:plerng", -0.1, -0.1]], "srcErr": [0.1, "foe:foe-1", -0.1, -0.1], "nTruth": 4}
+{"recipe": "shield", "special": null, "err": [[0.1, "ally:nira", -0.1, -0.1]], "srcErr": [0.2, "ally:nira", 0.2, 0.2], "nTruth": 4}
+{"recipe": "foe_claw_s", "special": null, "err": [[0.1, "ally:plerng", -0.1, -0.1]], "srcErr": [0.1, "foe:foe-1", -0.1, -0.1], "nTruth": 4}
+{"recipe": "copperInferno", "special": "copperInferno", "err": [[0.2, "foe:foe-1", -0.2, -0.1]], "srcErr": [0.1, "ally:plerng", -0.1, -0.1], "nTruth": 4}
+{"recipe": "foe_claw_s", "special": null, "err": [[0.1, "ally:you", -0.1, -0.1]], "srcErr": [0.1, "foe:foe-1", -0.1, -0.1], "nTruth": 4}
+[]

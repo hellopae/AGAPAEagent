@@ -1,0 +1,79 @@
+{
+ "phase": "after",
+ "mode": "toggle3",
+ "W": 390,
+ "turns": [
+  {
+   "jitterTx": 7.11,
+   "jitterTy": 12.494,
+   "samples": 468,
+   "maxZoom": 1.26,
+   "minZoom": 1,
+   "maxAbsTx": 88.43483841167743,
+   "maxAbsTy": 210.08000000000004,
+   "leanSeen": true,
+   "recoilSeen": true,
+   "getters_at_turn_start": {
+    "enabled": true,
+    "reduced": false,
+    "motion": true,
+    "mq": false,
+    "ls": null
+   },
+   "turn": "fire"
+  },
+  {
+   "jitterTx": 0,
+   "jitterTy": 0,
+   "samples": 466,
+   "maxZoom": 1,
+   "minZoom": 1,
+   "maxAbsTx": 0,
+   "maxAbsTy": 0,
+   "leanSeen": false,
+   "recoilSeen": false,
+   "getters_at_turn_start": {
+    "enabled": true,
+    "reduced": true,
+    "motion": false,
+    "mq": true,
+    "ls": null
+   },
+   "turn": "fire-2-while-reduced"
+  },
+  {
+   "jitterTx": 3.071,
+   "jitterTy": 5.365,
+   "samples": 466,
+   "maxZoom": 1.26,
+   "minZoom": 1,
+   "maxAbsTx": 88.38976226104886,
+   "maxAbsTy": 210.08000000000004,
+   "leanSeen": true,
+   "recoilSeen": true,
+   "getters_at_turn_start": {
+    "enabled": true,
+    "reduced": false,
+    "motion": true,
+    "mq": false,
+    "ls": null
+   },
+   "turn": "fire-3-after-reduced-off"
+  }
+ ],
+ "getters_after_boot": {
+  "enabled": true,
+  "reduced": false,
+  "motion": true,
+  "mq": false,
+  "ls": null
+ },
+ "settings_checkbox": {
+  "checked": true,
+  "camEnabled": true,
+  "stored": null
+ },
+ "errs": [
+  "console.error: Failed to load resource: net::ERR_FAILED"
+ ]
+}

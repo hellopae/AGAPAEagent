@@ -1,0 +1,3 @@
+{"samples": 444, "maxZoom": 1, "minZoom": 1, "maxAbsTx": 0, "maxAbsTy": 0, "leanSeen": false, "recoilSeen": false, "getters_at_turn_start": {"enabled": false, "reduced": false, "motion": false, "mq": false, "ls": "0"}, "turn": "fire"}
+{"samples": 806, "maxZoom": 1, "minZoom": 1, "maxAbsTx": 0, "maxAbsTy": 0, "leanSeen": false, "recoilSeen": false, "getters_at_turn_start": {"enabled": false, "reduced": false, "motion": false, "mq": false, "ls": "0"}, "turn": "sword"}
+checkbox {'checked': False, 'camEnabled': False, 'stored': '0'} key []

@@ -1,0 +1,7 @@
+fire clicks [False, True, True, True] {'actor': 'you', 'mp': 91, 'busy': True, 'over': None, 'btn': ['', '', 'ทัณฑ์\n    ', 'นิรา\n     ', 'ยามา\n     ']}
+{"jitterTx": 4.967, "jitterTy": 11.121, "samples": 467, "maxZoom": 1.26, "minZoom": 1, "maxAbsTx": 88.3429115217841, "maxAbsTy": 210.08000000000004, "leanSeen": true, "recoilSeen": true, "getters_at_turn_start": {"enabled": true, "reduced": false, "motion": true, "mq": false, "ls": null}, "turn": "fire"}
+fire clicks [False, True, True, True] {'actor': 'you', 'mp': 83, 'busy': True, 'over': None, 'btn': ['', '', 'ทัณฑ์\n    ', 'นิรา\n     ', 'ยามา\n     ']}
+{"jitterTx": 4.673, "jitterTy": 7.891, "samples": 466, "maxZoom": 1.26, "minZoom": 1, "maxAbsTx": 88.5328280300172, "maxAbsTy": 210.08000000000004, "leanSeen": true, "recoilSeen": true, "getters_at_turn_start": {"enabled": true, "reduced": false, "motion": true, "mq": false, "ls": null}, "turn": "fire-2"}
+fire clicks [False, True, True, True] {'actor': 'you', 'mp': 75, 'busy': True, 'over': None, 'btn': ['', '', 'ทัณฑ์\n    ', 'นิรา\n     ', 'ยามา\n     ']}
+{"jitterTx": 2.999, "jitterTy": 6.38, "samples": 467, "maxZoom": 1.26, "minZoom": 1, "maxAbsTx": 88.15682134341114, "maxAbsTy": 210.08000000000004, "leanSeen": true, "recoilSeen": true, "getters_at_turn_start": {"enabled": true, "reduced": false, "motion": true, "mq": false, "ls": null}, "turn": "fire-3"}
+checkbox {'checked': True, 'camEnabled': True, 'stored': None} key []

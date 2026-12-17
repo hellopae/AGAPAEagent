@@ -1,0 +1,6 @@
+power True
+ice True
+foe True
+{"recipe": "ice", "special": null, "err": [[61.1, "foe:foe-1", 61.0, -3.6]], "srcErr": [0.3, "ally:you", 0.1, 0.3], "nTruth": 4}
+{"recipe": "foe_claw_s", "special": null, "err": [[0.3, "ally:you", 0.1, 0.3]], "srcErr": [0.3, "foe:foe-1", 0.1, 0.3], "nTruth": 4}
+[]

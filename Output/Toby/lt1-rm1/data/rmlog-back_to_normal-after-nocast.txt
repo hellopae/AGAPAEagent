@@ -1,0 +1,4 @@
+{"samples": 450, "maxZoom": 1.26, "minZoom": 1, "maxAbsTx": 88.49209045077211, "maxAbsTy": 210.08000000000004, "leanSeen": true, "recoilSeen": true, "getters_at_turn_start": {"enabled": true, "reduced": false, "motion": true, "mq": false, "ls": null}, "turn": "fire"}
+{"samples": 464, "maxZoom": 1.1, "minZoom": 1.1, "maxAbsTx": 0, "maxAbsTy": 80.80000000000007, "leanSeen": false, "recoilSeen": false, "getters_at_turn_start": {"enabled": true, "reduced": true, "motion": false, "mq": true, "ls": null}, "turn": "fire-while-reduced"}
+{"samples": 926, "maxZoom": 1.1, "minZoom": 1.1, "maxAbsTx": 0, "maxAbsTy": 80.80000000000007, "leanSeen": false, "recoilSeen": false, "getters_at_turn_start": {"enabled": true, "reduced": false, "motion": true, "mq": false, "ls": null}, "turn": "fire-after-reduced-off"}
+checkbox {'checked': True, 'camEnabled': True, 'stored': None} key []

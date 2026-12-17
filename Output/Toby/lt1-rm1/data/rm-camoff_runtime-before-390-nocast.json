@@ -1,0 +1,56 @@
+{
+ "phase": "before",
+ "mode": "camoff_runtime",
+ "W": 390,
+ "turns": [
+  {
+   "samples": 452,
+   "maxZoom": 1,
+   "minZoom": 1,
+   "maxAbsTx": 0,
+   "maxAbsTy": 0,
+   "leanSeen": true,
+   "recoilSeen": true,
+   "getters_at_turn_start": {
+    "enabled": true,
+    "reduced": false,
+    "motion": true,
+    "mq": false,
+    "ls": "0"
+   },
+   "turn": "fire"
+  },
+  {
+   "samples": 806,
+   "maxZoom": 1,
+   "minZoom": 1,
+   "maxAbsTx": 0,
+   "maxAbsTy": 0,
+   "leanSeen": false,
+   "recoilSeen": false,
+   "getters_at_turn_start": {
+    "enabled": true,
+    "reduced": false,
+    "motion": true,
+    "mq": false,
+    "ls": "0"
+   },
+   "turn": "sword"
+  }
+ ],
+ "getters_after_boot": {
+  "enabled": true,
+  "reduced": false,
+  "motion": true,
+  "mq": false,
+  "ls": null
+ },
+ "settings_checkbox": {
+  "checked": true,
+  "camEnabled": true,
+  "stored": "0"
+ },
+ "errs": [
+  "console.error: Failed to load resource: net::ERR_FAILED"
+ ]
+}
