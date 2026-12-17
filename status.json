@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:15:53.566Z",
+  "updatedAt": "2026-12-17T04:18:50.773Z",
   "agents": [
     {
       "id": "claudy",
@@ -70,7 +70,7 @@
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
       "status": "done",
-      "task": "Reese fact-check promo plan",
+      "task": "Reese checks game name options",
       "report": {
         "when": "22:02",
         "title": "Reese fact-check frontier weapons",

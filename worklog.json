@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-17T04:15:53.566Z",
+  "updatedAt": "2026-12-17T04:18:50.773Z",
   "entries": [
+    {
+      "id": "wl-261217-reese-usye",
+      "datetime": "2026-12-17T04:18:50Z",
+      "displayDate": "17 ธ.ค. 2569",
+      "displayTime": "11:18",
+      "agent": "reese",
+      "agentName": "Reese",
+      "agentImg": "avatars/Reese.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "Reese checks game name options",
+      "summary": "Fact-check: FIX LIST (VERIFIED/UNVERIFIED ตามรายงาน Output/Reese/2026-10-09-avegee-frontier-weapons-factcheck.md)\n\nผมยังไม่ได้เปิดหัวข้อ 9 ของการ์ด Minnie จึงยืนยันไม่ได้ว่า Claudy ใส่ข้อแก้ครบและถูกต้องหรือไม่ ส่วนท้ายของข้อความที่ขอ (\"Claudy ใส่ข้อแก้ลงหัวข้อ 9 ของการ์ด Minnie แล้ว\") เป็นคำบอกของ "
+    },
     {
       "id": "wl-261217-vera-r07y",
       "datetime": "2026-12-17T04:15:53Z",
