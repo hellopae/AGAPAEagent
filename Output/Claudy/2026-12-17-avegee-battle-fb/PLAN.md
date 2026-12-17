@@ -18,3 +18,6 @@
 - T2 ✅ Toby 5b140f23 (ลูกไฟแบบ 2 ใหญ่ขึ้น + วงชาร์จ + กล้องค้างที่ยามา) → Dale กำลังรีวิว/merge
 - ท่ายามา: AN03/AN10 (คิว Codex) วาด cast แล้วแต่เป็นร่ายผ่านดาบ + ไทยมีผลึกน้ำแข็งในภาพ → **YC1** ใบงาน `briefs/2026-12-17-avegee-yc1-yama-cast-fire-codex.md` (ร่ายฝ่ามือ ไม่มี FX ในภาพ 4 ชุด + palm json) คิว `Output/Codex/runs/queue-1217-yc1.py` รันต่อหลัง poses+demo
 - **T2b** (หลัง YC1 ผ่าน + W chain เข้า main): Toby ผูก cast-fire เข้า R.fire (วงชาร์จที่ palm เฟรม 2, ปล่อยที่เฟรม 3)
+- T2 ✅ Dale merge main 5b140f23 · 3335/3335 pass · 8942 = 5b140f23
+- T3 กำลังทำ (Toby แตกจาก 5b140f23)
+- งานเพิ่ม (ยังไม่ปล่อย): **CB1** ก่อนเปิด Pages deploy อีกครั้ง — bump cache id ของ battle-fx.js / battle-fx-map.js / battle-fx-tex.js / ui.js (+ไฟล์ T1/T4) และผ่อน regex `$` ในเทสต์ tv5-r1c tv6-p tv6-v tv6-w fn1-border tw2 · ทำครั้งเดียวรวม T1–T4
