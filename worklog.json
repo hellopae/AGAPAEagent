@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-17T06:46:07.794Z",
+  "updatedAt": "2026-12-17T07:48:50.870Z",
   "entries": [
+    {
+      "id": "wl-261217-toby-cv92",
+      "datetime": "2026-12-17T07:48:50Z",
+      "displayDate": "17 ธ.ค. 2569",
+      "displayTime": "14:48",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby T1: HUD green HP ring",
+      "summary": "รอบแก้ทำเสร็จแล้ว แต่รายงานรอบแก้ส่งถึงผู้เรียกไม่ได้ เพราะรายงานชุดแรกถูกส่งไปแล้ว และช่องทางส่งรับได้ครั้งเดียว สรุปด้านล่างนี้จึงเป็นข้อความเดียวที่ผู้เรียกจะเห็นจากรอบนี้\n\n**Branch และเทสต์**\n- branch `toby/e8` HEAD ใหม่ = `5415df2f63d417c2b4bcd456c4df40a4a41fdc3e` (push แล้ว ไม่ได้ merge main)\n"
+    },
     {
       "id": "wl-261217-toby-47n6",
       "datetime": "2026-12-17T06:46:07Z",
