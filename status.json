@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:48:50.870Z",
+  "updatedAt": "2026-12-17T07:49:45.875Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale stops Pages auto-deploy",
+      "status": "working",
+      "task": "Dale: review+merge Toby T1",
       "report": {
         "when": "11:46",
         "title": "Dale stops Pages auto-deploy",
