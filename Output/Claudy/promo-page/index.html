@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>แผนโปรโมท AVEGEE</title>
+<meta name="claude:search" content="แผนโปรโมทเกมอินดี้ AVEGEE (อเวจี) ก่อนวางขายบน Steam อ่านไทม์ไลน์ตั้งแต่ ธ.ค. 2569 ถึงหลัง Next Fest มิ.ย. 2570 รายการบัญชีโซเชียลที่ต้องสร้าง ช่องทางเรียงตามความสำคัญ เว็บหน้าเดียว ระบบ AI ช่วยโพสต์ และความเสี่ยง หน้าโทนมืดสีลาวาและทอง มีภาพปกเกมด้านบนและแผนภูมิแกนต์ของแต่ละเฟส">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Trirong:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#140a09;--bg2:#1f1110;--line:#3a2220;--ink:#f3e7dc;--mute:#c3aea1;--gold:#e8b64c;--lava:#e2452a;--ok:#7fc49a;--ghost:#bfe2f0}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Trirong,"IBM Plex Sans Thai",serif;line-height:1.15;margin:0 0 .5em;color:var(--ink)}
+h1{font-size:clamp(34px,5.5vw,54px);font-weight:800}
+h2{font-size:clamp(26px,3.6vw,38px);font-weight:800}
+h3{font-size:20px;font-weight:600;color:var(--gold)}
+p{margin:0 0 .9em;max-width:70ch}
+a{color:var(--gold)}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.alt{background:var(--bg2)}
+.hero{position:relative;min-height:min(78vh,720px);display:grid;align-items:end;background:#000}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,9,0) 25%,rgba(20,10,9,.92) 78%,var(--bg) 100%)}
+.hero .in{position:relative;z-index:1;width:100%}
+.note{display:inline-block;font-size:14px;color:var(--bg);background:var(--gold);padding:3px 10px;border-radius:4px;margin-bottom:14px;font-weight:600}
+.lead{font-size:clamp(18px,2.2vw,22px);color:var(--ink);max-width:46ch}
+.now{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:22px}
+.now div{background:rgba(31,17,16,.88);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.now b{display:block;color:var(--gold);font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:rgba(20,10,9,.95);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding:6px max(5vw,16px);max-width:1280px;margin:0 auto}
+nav a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--line);outline:none}
+.scroll{overflow-x:auto}
+/* gantt */
+.months{display:grid;grid-template-columns:150px 1fr;margin-top:18px}
+.ticks{position:relative;height:24px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.ticks span{position:absolute;top:0;transform:translateX(2px)}
+.ticks span:before{content:"";position:absolute;left:-2px;top:0;height:200px;border-left:1px dashed rgba(255,255,255,.07)}
+.row{display:grid;grid-template-columns:150px 1fr;align-items:center;min-height:46px;border-bottom:1px solid rgba(255,255,255,.05)}
+.row .lb{font-size:15px;font-weight:600;padding-right:10px}
+.row .lb small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:22px}
+.bar{position:absolute;top:0;height:22px;border-radius:4px;background:var(--lava);min-width:8px}
+.bar.g{background:var(--gold)}.bar.o{background:repeating-linear-gradient(90deg,var(--lava) 0 10px,transparent 10px 16px)}
+.bar.f{background:var(--ghost)}
+.pin{position:absolute;top:-4px;width:2px;height:30px;background:var(--gold)}
+.pin i{position:absolute;top:30px;left:-40px;width:80px;text-align:center;font-style:normal;font-size:12px;color:var(--gold)}
+@media(max-width:640px){.months,.row{grid-template-columns:1fr}.months>div:first-child{display:none}.row{padding:8px 0}.row .lb{padding-bottom:4px}}
+.steps{display:grid;gap:0;margin-top:30px}
+.step{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.step .d{font-family:Trirong,serif;font-weight:800;color:var(--gold);font-size:19px;line-height:1.25}
+.step .d small{display:block;font-family:"IBM Plex Sans Thai";font-weight:400;font-size:13px;color:var(--mute)}
+.step ul{margin:0;padding-left:1.1em}.step li{margin:.15em 0}
+@media(max-width:640px){.step{grid-template-columns:1fr;gap:6px}}
+.warn{border-left:3px solid var(--lava);padding:10px 14px;background:rgba(226,69,42,.09);border-radius:0 6px 6px 0;margin:18px 0;max-width:80ch}
+.okb{border-left:3px solid var(--ok);padding:10px 14px;background:rgba(127,196,154,.08);border-radius:0 6px 6px 0;margin:18px 0;max-width:80ch}
+/* accounts */
+.acc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:20px}
+.acc div{border:1px solid var(--line);border-radius:8px;padding:16px;background:var(--bg)}
+.acc h3{margin:0 0 6px;color:var(--ink);font-size:21px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;margin-bottom:8px}
+.t1{background:var(--gold);color:#1a0d06}.t2{background:#5a3a1a;color:var(--gold)}.t3{background:#2c2a35;color:#cfc9e6}.t4{background:#3a1512;color:#ff9c88}
+.acc p{font-size:15px;color:var(--mute);margin:0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--gold);font-weight:600;font-size:14px}
+td b{color:var(--ink)}
+.num{font-family:Trirong,serif;font-weight:800;color:var(--lava);font-size:22px;width:2.2em}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px}
+ul.clean{padding-left:1.1em;margin:0}ul.clean li{margin:.3em 0}
+.lv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin:16px 0}
+.lv div{border-radius:8px;padding:14px 16px;border:1px solid var(--line)}
+.lv .l1{border-color:#3d6b4d}.lv .l2{border-color:#8a6a24}.lv .l3{border-color:#8f2c1c}
+.lv h3{margin-bottom:4px}
+.lv .l1 h3{color:var(--ok)}.lv .l3 h3{color:#ff8f78}
+.lv p{font-size:15px;margin:0;color:var(--mute)}
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin:14px 0}
+.week div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-size:14px;color:var(--mute)}
+.week b{display:block;color:var(--ink);font-size:15px}
+.week .me{border-color:var(--gold)}
+footer{color:var(--mute);font-size:14px}
+code{background:var(--line);padding:1px 6px;border-radius:4px;font-size:14px;overflow-wrap:anywhere}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--gold);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+  <img src="cover.webp" alt="ภาพปกเกมอเวจี: พญายมบนบัลลังก์ ยามา นิรา และวิญญาณเดินแถวบนสะพานเหนือลาวา">
+  <div class="band in">
+    <span class="note">ฉบับภายใน · 17 ธ.ค. 2569 · ยังไม่เผยแพร่ภายนอก</span>
+    <h1>แผนโปรโมท อเวจี (AVEGEE)<br>ก่อนวางขาย → 30 วันหลังขาย</h1>
+    <p class="lead">หน้า Steam กับเดโมคือศูนย์กลาง ทุกช่องทางมีหน้าที่เดียว คือพาคนไปกด wishlist หรือลองเดโม</p>
+    <div class="now">
+      <div><b>ทำได้เลยตอนนี้</b>จองชื่อเดียวกันทุกช่องทาง: YouTube, TikTok, FB เพจ, IG, X, Reddit</div>
+      <div><b>ระหว่างรอ Steam</b>ทดสอบเกมบน PC Windows จริง ด้วยชุด zip ที่ Toby แพ็กให้แล้ว</div>
+      <div><b>ทีมเตรียมให้</b>ภาพปก ภาพหน้าจอ ข้อความหน้าร้าน TH/EN และ trailer ไว้ก่อนผ่านการยืนยันตัวตน</div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="หัวข้อ"><div class="scroll">
+  <a href="#timeline">ไทม์ไลน์</a><a href="#accounts">บัญชีที่ต้องสร้าง</a><a href="#channels">ช่องทาง</a><a href="#nofest">Next Fest และเดโม</a><a href="#website">เว็บไซต์</a><a href="#steam">กติกา Steam</a><a href="#ai">ระบบ AI</a><a href="#metrics">ตัวชี้วัด</a><a href="#risks">ความเสี่ยง</a><a href="#decisions">คำตอบและคำถาม</a>
+</div></nav>
+
+<section class="band" id="timeline"><div class="in">
+  <h2>Coming Soon ราวต้นถึงกลาง มี.ค. แล้วตัดสินเรื่อง Next Fest ต้น เม.ย.</h2>
+  <p>วันที่ทั้งหมดขึ้นกับวันผ่านการยืนยันตัวตนของ Steam ซึ่งส่งเอกสารเมื่อ 5 ธ.ค. และใช้เวลาสูงสุด 45 วันทำการ กรณีช้าสุดราว 5–11 ก.พ. 2570 (Claudy นับวันทำการเอง)</p>
+
+  <div class="months"><div></div>
+    <div class="ticks">
+      <span style="left:0%">ธ.ค.</span><span style="left:11.4%">ม.ค.</span><span style="left:22.7%">ก.พ.</span><span style="left:33%">มี.ค.</span><span style="left:44.3%">เม.ย.</span><span style="left:55.3%">พ.ค.</span><span style="left:66.7%">มิ.ย.</span><span style="left:77.7%">ก.ค.</span><span style="left:89%">ส.ค.</span>
+    </div>
+  </div>
+  <div class="row"><div class="lb">P0 รอ + เตรียม<small>17 ธ.ค. – ~31 ม.ค.</small></div><div class="track"><div class="bar g" style="left:5.9%;width:16.5%"></div></div></div>
+  <div class="row"><div class="lb">P1 ทำหน้าร้าน<small>หลังผ่านตรวจ – ส่งภายใน 19 ก.พ.</small></div><div class="track"><div class="bar" style="left:22.7%;width:6.6%"></div></div></div>
+  <div class="row"><div class="lb">P2 Coming Soon<small>~2 มี.ค. – ต้น เม.ย.</small></div><div class="track"><div class="bar" style="left:33.3%;width:13.9%"></div></div></div>
+  <div class="row"><div class="lb">P3 ตัดสินเข้าเฟสต์<small>ภายใน 9 เม.ย. · ลงทะเบียนภายใน 25 เม.ย.</small></div><div class="track"><div class="bar g" style="left:44.3%;width:8.8%"></div></div></div>
+  <div class="row"><div class="lb">P4 เดโม + ครีเอเตอร์<small>เม.ย. – 13 มิ.ย. · ส่งเดโม 10 พ.ค.</small></div><div class="track"><div class="bar" style="left:47.3%;width:23.8%"></div><div class="pin" style="left:58.6%"><i>10 พ.ค.</i></div></div></div>
+  <div class="row"><div class="lb">P5 Next Fest<small>14–21 มิ.ย. 2570</small></div><div class="track"><div class="bar f" style="left:71.4%;width:2.6%"></div></div></div>
+  <div class="row"><div class="lb">P6 แก้เกม → ตั้งวันขาย<small>หลัง 21 มิ.ย. ไม่ผูกวันตายตัว</small></div><div class="track"><div class="bar o" style="left:74%;width:26%"></div></div></div>
+
+  <div class="steps">
+    <div class="step"><div class="d">ตอนนี้ – ม.ค.<small>P0 · คุณเป้ 3–5 ชม./สัปดาห์</small></div><ul>
+      <li>ดูสถานะการยืนยันตัวตนใน Steamworks ทุกสัปดาห์ (Valve ขอว่าห้ามติดต่อ support ระหว่างรอ) และกด Continue ดูว่ามีขั้นอื่นค้างไหม</li>
+      <li><b>ทดสอบบน Windows จริง:</b> ติดตั้ง เปิด เซฟ เล่นแบบออฟไลน์</li>
+      <li>ล็อกขอบเขตเดโม · ค้นชื่อ AVEGEE ในฐานเครื่องหมายการค้าไทย · ตรวจเส้นแดงศาสนา · ตกลงข้อความเปิดเผยการใช้ AI</li>
+      <li>จองชื่อบัญชีทุกช่องทาง · เตรียมภาพและข้อความหน้าร้านนอก Steamworks (คุณเป้อนุมัติแล้ว) · เริ่มรายชื่อสตรีมเมอร์ไม่เกิน 30 ราย</li>
+    </ul></div>
+    <div class="step"><div class="d">ก.พ.<small>P1 · 6–8 ชม./สัปดาห์</small></div><ul>
+      <li>ผ่านการยืนยันตัวตนแล้ว <b>สร้างหน้าเกม (AppID) ทันที</b> เพราะต้องรอ 3 สัปดาห์หลังสร้างจึงขอคีย์ให้สื่อได้</li>
+      <li>อัปโหลดภาพ Steam ครบชุด · ภาพหน้าจอเกมจริงอย่างน้อย 5 ภาพ · trailer ที่เน้นภาพเล่นจริง · ข้อความ TH/EN · Content Survey · press kit</li>
+      <li>ส่งหน้าร้านให้ Steam ตรวจภายใน ศุกร์ 19 ก.พ. · จ่าย $100 แล้ว</li>
+    </ul></div>
+    <div class="step"><div class="d">~2 มี.ค. – ต้น เม.ย.<small>P2 · 4–6 ชม./สัปดาห์</small></div><ul>
+      <li>กด Coming Soon (ถ้าผ่านการยืนยันตัวตนช้า วันนี้เลื่อนตามทีละวัน เส้นตายคือ 9 เม.ย.)</li>
+      <li><b>เริ่มโพสต์</b> YouTube, Shorts, TikTok, FB สัปดาห์ละ 2–3 คลิป · devlog แรก · เปิดเว็บหน้าเดียว</li>
+      <li>ให้คนนอกทีมลองเล่นเดโม เพื่อหาจุดที่คนเลิกเล่น</li>
+    </ul></div>
+    <div class="step"><div class="d">ต้น เม.ย.<small>P3 · 2–3 ชม./สัปดาห์</small></div><ul>
+      <li>ตัดสินเข้า Next Fest ด้วยเกณฑ์ 4 ข้อ (ดู <a href="#nofest">หัวข้อ Next Fest</a>) ลงทะเบียนภายใน 25 เม.ย.</li>
+      <li>ถ้ายังไม่พร้อม: ทางเลือก B คือเปิด Coming Soon สะสม wishlist ต่อ แล้วรอรอบ ต.ค. 2570 หรือขายโดยไม่ผ่านเฟสต์ ยังไม่เสียสิทธิ์ เพราะเข้าเฟสต์ได้ครั้งเดียวต่อเกม</li>
+    </ul></div>
+    <div class="step"><div class="d">เม.ย. – 13 มิ.ย.<small>P4 · 5–7 ชม./สัปดาห์</small></div><ul>
+      <li>ส่งเดโมให้ Steam ตรวจภายใน <b>10 พ.ค.</b> · ส่งของครบภายใน <b>24 พ.ค.</b></li>
+      <li>ส่งจดหมายถึงสตรีมเมอร์และสื่อทีละคน (เมื่อมีเดโมให้เล่น) · press kit ฉบับสุดท้าย · วางแผนว่าวันเฟสต์ใครโพสต์อะไร</li>
+    </ul></div>
+    <div class="step"><div class="d">14–21 มิ.ย.<small>P5 · 8–10 ชม. ทั้งสัปดาห์</small></div><ul>
+      <li>โพสต์และตอบคอมเมนต์ทุกวัน · เก็บตัวเลข wishlist และข้อมูลการเล่นเดโมรายวันส่งให้ Nick</li>
+      <li>ไม่แก้หน้าร้านครั้งใหญ่ระหว่างเฟสต์ ยกเว้นบั๊กร้ายแรง · เกมต้องไม่วางขายก่อน 21 มิ.ย.</li>
+    </ul></div>
+    <div class="step"><div class="d">หลัง 21 มิ.ย.<small>P6–P7</small></div><ul>
+      <li>วิเคราะห์ผล แก้จุดที่ผู้เล่นเลิกเล่นก่อน <b>แล้วค่อยตั้งวันขาย</b> ต้องประกาศวันล่วงหน้าอย่างน้อย 2 สัปดาห์</li>
+      <li>ตั้งราคา THB และส่วนลดเปิดตัว (ห้ามจัดลดราคาอื่นภายใน 30 วันก่อนหรือหลังวางขาย) · ส่งคีย์ให้สื่อ · ไม่เปลี่ยนราคาใน 30 วันแรก</li>
+      <li>วันขาย: กด Release (ยืนยันผ่าน Steam Mobile) · เฝ้ารีวิวและบั๊ก · ออกแพตช์ · ส่งตัวเลขให้ Nick สัปดาห์ที่ 2–4</li>
+    </ul></div>
+  </div>
+  <p style="color:var(--mute);font-size:14px">ชั่วโมงต่อสัปดาห์เป็นตัวเลขที่ Addy สมมติขึ้น ยังไม่ได้ยืนยันกับคุณเป้</p>
+</div></section>
+
+<section class="band alt" id="accounts"><div class="in">
+  <h2>บัญชีที่ต้องสร้าง: จองชื่อเลย แต่ยังไม่ต้องโพสต์</h2>
+  <p>ใช้ชื่อเดียวกันทุกช่องทาง เช่น <code>@avegeegame</code> ให้คนค้นเจอ เริ่มโพสต์จริงเมื่อเปิด Coming Soon แล้ว เพราะต้องมีหน้า Steam ไว้ให้ลิงก์ไป รูปโปรไฟล์และหน้าปกให้ Mind ทำชุดเดียว ใช้ได้ทุกช่องทาง</p>
+  <div class="acc">
+    <div><span class="tag t2">หลังผ่านการยืนยันตัวตน</span><h3>Steam</h3><p>หน้าร้าน wishlist เดโม ประกาศ Community Hub มาพร้อมหน้าร้าน ไม่ต้องสร้างแยก ปลายทางของทุกช่องทาง</p></div>
+    <div><span class="tag t1">สร้างเลย</span><h3>YouTube</h3><p>เก็บ trailer และ devlog เดือนละครั้ง · Shorts ใช้คลิปชุดเดียวกับ TikTok</p></div>
+    <div><span class="tag t1">จองชื่อเลย</span><h3>TikTok</h3><p>เริ่มโพสต์ราว มี.ค. ลองคลิป 3 แนว: บริหารนรกและตัดสินวิญญาณ (เน้นมากสุด), ตำนานไทยและตัวละครข้ามวัฒนธรรม, ต่อสู้และท่าไม้ตาย</p></div>
+    <div><span class="tag t1">จองชื่อเลย</span><h3>Facebook เพจ</h3><p>ฐานแฟนไทย · โพสต์ในกลุ่มเกมไทยตามกติกาของแต่ละกลุ่ม สัปดาห์ละ 2–3 โพสต์</p></div>
+    <div><span class="tag t3">จองชื่อไว้ก่อน</span><h3>Instagram</h3><p>ลงคลิปซ้ำจาก TikTok เปิดใช้จริงเมื่อผลทดลองบอกว่าคุ้ม</p></div>
+    <div><span class="tag t3">จองชื่อไว้ก่อน</span><h3>X (Twitter)</h3><p>เหมือน IG ใช้คลิปชุดเดียวกัน</p></div>
+    <div><span class="tag t3">สร้างไว้ก่อน</span><h3>Reddit</h3><p>หลายห้องไม่รับโพสต์จากบัญชีใหม่ ควรใช้งานไว้ก่อนโพสต์ · ต้องอ่านกติกาของแต่ละห้อง ณ วันโพสต์ (ข้อนี้ Claudy แนะนำเอง ไม่อยู่ในแผน Addy)</p></div>
+    <div><span class="tag t4">ยังไม่สร้าง</span><h3>Discord</h3><p>เปิดเมื่อเดโมขึ้นแล้วมีคนขอ ห้องที่โตเร็วต้องมีคนดูแล ทำคนเดียวไม่ไหว ก่อนนั้นใช้ Community Hub ของ Steam</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="channels"><div class="in">
+  <h2>ช่องทางเรียงตามความสำคัญ</h2>
+  <p>ช่องทางนอก Steam ทุกช่องเป็นสมมติฐาน ต้องทดลอง 6–8 ชิ้นแล้วดูยอด wishlist ที่มาจากลิงก์ติดตามของช่องนั้น Steam นับ wishlist แยกตามแหล่งที่มาได้บางส่วน: เฉพาะคนที่ล็อกอิน Steam และกดภายใน 72 ชั่วโมงหลังคลิกลิงก์</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>#</th><th>ช่องทาง</th><th>บทบาท</th><th>ความถี่</th><th>ชม./สัปดาห์</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td><b>Steam + เดโม</b></td><td>ที่เดียวที่นับ wishlist ได้ · ให้คนเห็น เข้าใจ ลองเล่น และกด wishlist ในที่เดียว</td><td>ประกาศเดือนละ 1–2 ครั้ง ถี่ขึ้นช่วงเฟสต์และวันขาย</td><td>2–3</td></tr>
+      <tr><td class="num">2</td><td><b>สตรีมเมอร์ / ครีเอเตอร์</b></td><td>ให้คนอื่นสาธิตความสนุก ได้ผลแรงที่สุดนอก Steam · ช่องเล็กถึงกลางที่เคยเล่นเกมบริหารหรือเนื้อเรื่องไทย</td><td>ก่อนเฟสต์ ช่วงเฟสต์ และก่อนวางขาย · ติดต่อเมื่อมีเดโมให้เล่นแล้ว ส่งทีละคน</td><td>2</td></tr>
+      <tr><td class="num">3</td><td><b>Next Fest + เทศกาลเฉพาะแนว</b></td><td>เข้าถึงคนที่กำลังหาเกมเล่น · เกมบริหาร, RPG, ธีมตำนาน, อินดี้อาเซียน เลือกงานออนไลน์ก่อน</td><td>ตามปฏิทินงาน</td><td>0–2</td></tr>
+      <tr><td class="num">4</td><td><b>YouTube + Shorts + TikTok</b></td><td>เก็บ trailer · ลองว่าจุดขายไหนดึงคน · trailer V7 เป็นแนวนอน ต้องจัดภาพใหม่สำหรับคลิปแนวตั้ง</td><td>สัปดาห์ละ 2–3 คลิป ใช้คลิปเดียวลงหลายช่อง</td><td>1.5–2.5</td></tr>
+      <tr><td class="num">5</td><td><b>Facebook กลุ่ม/เพจเกมไทย</b></td><td>ชุมชนที่มีคนเล่นเกมแนวนี้อยู่แล้ว</td><td>สัปดาห์ละ 2–3 โพสต์ ตั้งเวลา</td><td>0.5–1</td></tr>
+      <tr><td class="num">6</td><td><b>Reddit</b></td><td>ผู้เล่นต่างประเทศสาย RPG และธีมตำนาน · มีกระแสต่อต้านภาพ AI จริงในชุมชนเกม</td><td>ทดลองเป็นครั้งคราว</td><td>1</td></tr>
+      <tr><td class="num">7</td><td><b>IG / X / Discord</b></td><td>เปิดเพิ่มเมื่อผลทดลองบอกว่าคุ้ม · ถ้าเวลาไม่พอให้ตัดช่องนี้ก่อน</td><td>—</td><td>0.5–2</td></tr>
+      <tr><td class="num">8</td><td><b>งานและรางวัลไทย</b></td><td>ความน่าเชื่อถือ สื่อไทย และทุน · Thai Game Awards มีสาขา Thai Culture &amp; Creativity (รอบ 2569) ยังไม่พบประกาศรอบ 2570</td><td>ตามปฏิทินงาน</td><td>0–2</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cols" style="margin-top:26px">
+    <div><h3>ไม่ทำ</h3><ul class="clean">
+      <li><b>โฆษณาจ่ายเงิน</b> ไม่มีงบก้อนใหญ่ และวัดผลไม่ได้ก่อนมีหน้า Steam</li>
+      <li><b>ซื้อรีวิว ผู้ติดตาม บัญชีปลอม หรือปั่น wishlist</b> ผิดกติกา Steam และทำลายความน่าเชื่อถือ</li>
+      <li><b>LINE Ads / LINE OA</b> คนซื้อเกมในแพลตฟอร์ม Steam อยู่แล้ว</li>
+      <li><b>Poki / CrazyGames</b> คัดแต่เกมสั้น ไม่รับเกมที่มีข้อความเยอะ</li>
+      <li><b>สตรีมเองทุกสัปดาห์</b> กินเวลามาก ทำแค่ 1–2 ครั้งในสัปดาห์เฟสต์หรือวันขายได้</li>
+      <li><b>Kickstarter, เว็บเต็ม หรือเปิดหลายช่องพร้อมกันวันนี้</b> ดูแลไม่ไหว และวัดไม่ได้ว่าช่องไหนได้ผล</li>
+    </ul></div>
+    <div><h3>จัดคลิปสั้น 3 แนวแยกกัน</h3><ul class="clean">
+      <li><b>ก. บริหารนรกและตัดสินวิญญาณ</b> ให้น้ำหนักมากสุด เพราะเป็นจุดที่ไม่เหมือนเกมอื่น</li>
+      <li><b>ข. ตำนานไทยและตัวละครข้ามวัฒนธรรม</b> หนุมาน หงอคง Cerberus</li>
+      <li><b>ค. ต่อสู้และท่าไม้ตายแบบอนิเมะ</b> cutscene ใช้ได้ใน trailer และโซเชียล แต่ใช้เป็นภาพหน้าจอบน Steam ไม่ได้</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="nofest"><div class="in">
+  <h2>Next Fest มิ.ย. เป็นรอบเดียวก่อน ต.ค. ตัดสินต้น เม.ย. ด้วยเกณฑ์ 4 ข้อ</h2>
+  <div class="warn">Valve ยกเลิก Next Fest รอบ ก.พ. 2570 แล้ว เหลือรอบ 14–21 มิ.ย. 2570 แต่ยังไม่ถือเป็นคำสัญญาเด็ดขาด จนกว่า Valve จะยืนยันอีกครั้งต้นปี 2570</div>
+  <div class="cols">
+    <div><h3>เกณฑ์เข้าเฟสต์ (เสนอโดย Astra)</h3><ul class="clean">
+      <li>คนที่ไม่เคยเล่น เปิดเกมแล้วเข้าใจวิธีเล่นเองได้</li>
+      <li>เดโมเล่นจบได้โดยไม่มีบั๊กขัดขวาง</li>
+      <li>บน Windows ติดตั้ง เปิดเกม และเซฟได้จริง</li>
+      <li>คุณเป้มีเวลารับปัญหาระหว่างและหลังเทศกาล</li>
+    </ul></div>
+    <div><h3>ขอบเขตเดโมที่เสนอ</h3><ul class="clean">
+      <li>เริ่มที่นรกไทยโซนแรก · ตัดสินวิญญาณหนึ่งคดี</li>
+      <li>สร้างหรือบริหารสถานีแล้วเห็นผลของการตัดสินใจ</li>
+      <li>ต่อสู้และเห็นท่าไม้ตายหนึ่งครั้ง · จบด้วยสิ่งที่ชวนให้เล่นต่อ</li>
+      <li>ยาวราว 15–25 นาที เป็นสมมติฐานไว้ออกแบบ แล้วปรับจากการเล่นจริงของคนนอกทีม</li>
+    </ul></div>
+  </div>
+  <div class="okb">วันขายไม่ผูกกับวันจบเฟสต์ ช่วงหลังเฟสต์มักต้องแก้เกมมากที่สุด จึงให้วิเคราะห์และแก้ก่อนค่อยตั้งวัน</div>
+</div></section>
+
+<section class="band" id="website"><div class="in">
+  <h2>เว็บไซต์: ทำแค่หน้าเดียว และต้องไม่ทำให้การเปิด Steam ช้าลง</h2>
+  <div class="cols">
+    <div><h3>ในหน้ามีอะไร</h3><ul class="clean">
+      <li>ปุ่มเด่นปุ่มเดียว: ไป Steam เพื่อกด wishlist (ลิงก์ติดตามแหล่งที่มา) · ฝัง trailer จาก YouTube</li>
+      <li>Press kit ให้สื่อโหลด: โลโก้ ภาพหลัก capsule ภาพหน้าจอ 5 ภาพขึ้นไป ข้อมูลเกม คำบรรยาย TH/EN เครดิต อีเมลติดต่อ และข้อความเปิดเผยการใช้ AI</li>
+      <li>ลิงก์เฉพาะโซเชียลที่เปิดใช้แล้ว</li>
+    </ul></div>
+    <div><h3>โดเมน โฮสต์ และเวลาเปิด</h3><ul class="clean">
+      <li>ใช้ซับโดเมนของโดเมนที่มีอยู่ ไม่ต้องซื้อใหม่ · โฮสต์บน GitHub Pages ใน repo ใหม่แยกจากตัวเกม</li>
+      <li>ใช้ลิงก์ติดตามของ Steam วัดผล ยังไม่ต้องทำตัวนับผู้เข้าเว็บเอง</li>
+      <li>เปิดหลังเคลียร์ชื่อและตรวจเส้นแดงศาสนาแล้ว พร้อมหรือหลัง Coming Soon · ทำหลังส่งหน้าร้านตรวจแล้ว ถ้าไม่ทันก็ไม่เลื่อนการเปิด Steam</li>
+      <li>ช่องรับอีเมลแจ้งเตือน: ต้องมีความยินยอมชัดเจนตาม PDPA · แนะนำให้ตัดออก ใช้ wishlist และการติดตามบน Steam แทน</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="steam"><div class="in">
+  <h2>กติกา Steam ที่ต้องรู้ก่อนทำหน้าร้าน</h2>
+  <div class="cols">
+    <ul class="clean">
+      <li><b>ภาพ capsule:</b> ห้ามใส่คะแนนรีวิว รางวัล ข้อความลดราคา หรือคำชวนอย่าง "Wishlist now!" (คำชวนใส่ในโพสต์ได้ ใส่ในภาพ capsule ไม่ได้)</li>
+      <li><b>ภาพหน้าจอ:</b> อย่างน้อย 5 ภาพ ต้องเป็นภาพเล่นจริง ห้ามภาพ concept หรือ cutscene เรนเดอร์</li>
+      <li><b>Trailer:</b> Steam แนะนำให้ตัวแรกเป็นภาพเล่นจริงเป็นหลัก · สูงสุด 1920×1080 · ยังไม่มีใครตรวจว่า V7 มีภาพเล่นจริงกี่เปอร์เซ็นต์</li>
+    </ul>
+    <ul class="clean">
+      <li><b>คำอธิบายหน้าร้าน</b> ห้ามลิงก์ไปเว็บอื่นรวมถึงโซเชียล · ลิงก์โซเชียลใส่ในแท็บ Basic Info</li>
+      <li><b>ต้องมีข้อความภาษาอังกฤษ</b> (Steam ใช้อังกฤษเป็นภาษาสำรอง)</li>
+      <li><b>ภาพ AI ในเกม</b> ต้องกรอก Content Survey ตามจริง และเกมต้องตรงกับสื่อการตลาด</li>
+      <li><b>Coming Soon</b> ต้องเปิดอย่างน้อย 2 สัปดาห์ก่อนวางขาย · <b>คีย์ให้สื่อ</b> ขอได้หลังสร้าง AppID 3 สัปดาห์ · ห้ามแลกคีย์กับรีวิว ส่งสำเนาให้สื่อหรือครีเอเตอร์ได้</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="ai"><div class="in">
+  <h2>AI ช่วยผลิตและตรวจได้ แต่ AI กดโพสต์เองไม่ได้</h2>
+  <p>ร่าง → ตรวจตามระดับความเสี่ยง → คุณเป้อนุมัติเป็นชุดสัปดาห์ละครั้ง → คุณเป้ตั้งเวลาโพสต์ด้วยเครื่องมือของแต่ละแพลตฟอร์ม ล่วงหน้าไม่เกิน 7 วัน · ก่อนโพสต์ชิ้นแรกต้องสลับระบบตรวจของทีมเป็นโหมด ship</p>
+  <div class="warn">ส่วนนี้เป็นร่างจาก Astra (17 ธ.ค.) คุณเป้ขออ่านก่อน ยังไม่เริ่มทำ · แผนเต็ม: <code>Output/Claudy/briefs/2026-12-17-avegee-promo-review-system-astra-plan.md</code></div>
+  <div class="lv">
+    <div class="l1"><h3>ระดับต่ำ</h3><p>คลิปเล่นเกมที่ใช้ภาพและข้อความซึ่งตรวจไว้แล้ว ไม่มีข้ออ้างใหม่ ไม่มีประเด็นศาสนา · ระบบตรวจว่าตรงแม่แบบ คุณเป้ดู 1–2 นาทีต่อชิ้น · ไม่ต้องให้ Reese ตรวจซ้ำ (รอคุณเป้เห็นชอบ)</p></div>
+    <div class="l2"><h3>ระดับกลาง</h3><p>มีส่วนใหม่ เช่น คลิปที่เพิ่งบันทึก แคปชันหรือคำแปลใหม่ อ้างจำนวนโซนหรือตัวละคร · Reese ตรวจเฉพาะข้ออ้างใหม่ ตรวจภาษาไทยและวัฒนธรรมเฉพาะส่วนที่เปลี่ยน · คุณเป้ดู 3–5 นาที</p></div>
+    <div class="l3"><h3>ระดับสูง</h3><p>เรื่องนรกภูมิ กรรม ศาสนา · ภาพ AI สมจริง · ราคา วันขาย การเข้าเฟสต์ · ประกาศบน Steam · ตอบดราม่า · ตรวจเต็มระบบ คุณเป้ตัดสินทีละชิ้น 8–15 นาที</p></div>
+  </div>
+  <h3>รอบรายสัปดาห์ เริ่ม 2 คลิป สูงสุด 3</h3>
+  <div class="week">
+    <div><b>จันทร์</b>Nick สรุปผล · Addy เลือกหัวข้อ</div>
+    <div><b>อังคาร</b>คัดฟุตเทจ ตัดคลิป ร่างข้อความ TH/EN</div>
+    <div><b>พุธ</b>จัดระดับความเสี่ยง · ตรวจ · แก้ 1 รอบ</div>
+    <div class="me"><b>พฤหัส · คุณเป้</b>อนุมัติเป็นชุด ไม่เกิน 30 นาที</div>
+    <div class="me"><b>ศุกร์ · คุณเป้</b>ตั้งเวลาโพสต์แต่ละแพลตฟอร์ม</div>
+  </div>
+  <div class="cols" style="margin-top:20px">
+    <div><h3>AI ทำได้</h3><ul class="clean">
+      <li>ร่างโพสต์ แคปชัน จดหมายถึงครีเอเตอร์ · แปลไทย↔อังกฤษ</li>
+      <li>ตัดคลิปสั้นจากฟุตเทจเกมจริงพร้อมซับ</li>
+      <li>สรุปคอมเมนต์ประจำสัปดาห์ · ร่างคำตอบจาก FAQ ที่อนุมัติแล้ว</li>
+      <li>อ่านรายงาน wishlist จาก CSV ที่คุณเป้ส่งออกจาก Steamworks · ทำรายชื่อครีเอเตอร์จากแหล่งจริง</li>
+      <li>Dot เฝ้าหน้าสาธารณะ เช่น ลิงก์เสียหรือสื่อพูดถึง (อ่านอย่างเดียว)</li>
+    </ul></div>
+    <div><h3>ห้ามให้ AI ทำเอง</h3><ul class="clean">
+      <li>กดโพสต์หรือตั้งเวลาโดยไม่มีบันทึกอนุมัติจากคุณเป้</li>
+      <li>ตอบดราม่าเรื่องศาสนา AI ราคา การเมือง หรือลิขสิทธิ์ · ตอบหรือเจรจากับครีเอเตอร์และสื่อ</li>
+      <li>ส่งข้อความหาคนแปลกหน้าจำนวนมาก หรือคอมเมนต์ลิงก์ในโพสต์คนอื่น</li>
+      <li>สร้างภาพเล่นเกมปลอม หรืออ้างว่าไม่ใช้ AI ทั้งที่ใช้ · อ้างตัวเลขที่ยังไม่ยืนยัน</li>
+      <li>แก้หน้าร้าน Steam, Content Survey หรือราคา</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="metrics"><div class="in">
+  <h2>ตัวชี้วัดเป็นของเกมล้วน ไม่เกี่ยวกับโรงพิมพ์</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>ช่วง</th><th>ดูอะไร</th><th>แหล่งข้อมูล</th></tr></thead>
+    <tbody>
+      <tr><td><b>ก่อนเดโม</b></td><td>wishlist สุทธิรายสัปดาห์ (ตัวชี้นำหลัก) · wishlist สะสม · แยกตามแหล่งที่มา · ครีเอเตอร์ที่ตอบรับเทียบกับที่ติดต่อ</td><td>Steamworks (CSV) · บันทึกเอง</td></tr>
+      <tr><td><b>หลังเปิดเดโม</b></td><td>จำนวนคนเล่น เล่นต่อ เล่นจบ จุดที่คนเลิกเล่น และเวลาเล่นเฉลี่ย</td><td>Steamworks · ความเห็นผู้ทดลอง</td></tr>
+      <tr><td><b>หลังขาย</b></td><td>ยอดขาย อัตราคืนเงิน รีวิว สัดส่วน wishlist ที่กลายเป็นยอดซื้อ และเวลาที่ใช้ดูแลเกม</td><td>Steamworks · บันทึกเอง</td></tr>
+      <tr><td><b>ใช้วิเคราะห์เท่านั้น</b></td><td>ผู้ติดตาม ยอดดู ไลก์ ไม่นับเป็นความสำเร็จ</td><td>แต่ละแพลตฟอร์ม</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:16px">ตัวเลขอ้างอิงจากที่ปรึกษา (ไม่ใช่เกณฑ์ของ Valve): ระดับ Bronze 5,000 / Silver 8,000 wishlist ตอนเปิดขาย (Chris Zukowski) ใช้เป็นเส้นเตือน ไม่ใช่เส้นตัด ถ้า 2 สัปดาห์ก่อนวันขายยังต่ำกว่า 5,000 ให้คุยกันว่าจะเลื่อนไหม · ปี 2568 มีเกมใหม่บน Steam ราว 19,000 เกม (SteamDB)</p>
+</div></section>
+
+<section class="band" id="risks"><div class="in">
+  <h2>ความเสี่ยง 5 อันดับ</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>#</th><th>ความเสี่ยง</th><th>ทางแก้</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td><b>เดโมยังไม่พร้อม แต่รีบเข้า Next Fest</b></td><td>ล็อกขอบเขตเดโมตั้งแต่ตอนนี้ · ให้คนนอกทีมลองตั้งแต่ มี.ค. · ตัดสินต้น เม.ย. ด้วยเกณฑ์ 4 ข้อ</td></tr>
+      <tr><td class="num">2</td><td><b>คุณเป้เป็นคอขวดทุกช่องทาง</b></td><td>ช่องหลักน้อย · อนุมัติเป็นชุดสัปดาห์ละครั้ง · ตรวจตามความเสี่ยง · ลดช่องรองก่อนเพิ่มเวลา</td></tr>
+      <tr><td class="num">3</td><td><b>ยังไม่เคยรันเกมบน Windows จริง</b></td><td>ชุด zip พร้อมแล้ว (Toby ทดสอบบน Mac ผ่าน) ให้คุณเป้ลองบน PC · ทดสอบติดตั้งผ่าน Steam ทันทีที่เข้า Steamworks ได้</td></tr>
+      <tr><td class="num">4</td><td><b>การยืนยันตัวตนช้ากว่าที่คิด หรือ Valve เปลี่ยนรอบ มิ.ย. อีก</b></td><td>เส้นตายสุดท้ายของแผนคือผ่านภายในราว 12 มี.ค. · มีทางเลือก B พร้อมใช้ · ติดตามประกาศของ Valve ต้นปี 2570</td></tr>
+      <tr><td class="num">5</td><td><b>คลิปได้คนผิดกลุ่ม · กระแสต้านภาพ AI และประเด็นศาสนา</b></td><td>ทดลองคลิป 3 แนวแยกกันแล้ววัดจนถึงการลองเดโม · เตรียมหลักฐานสิทธิ์การใช้ภาพ และคำอธิบายที่ตรงกับเกมจริงก่อนเผยแพร่</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="band alt" id="decisions"><div class="in">
+  <h2>คำตอบของคุณเป้แล้ว และสิ่งที่ยังค้าง</h2>
+  <div class="cols">
+    <div><h3>ตอบแล้ว (17 ธ.ค.)</h3><ul class="clean">
+      <li>เป้าหมายของเกม: <b>ทั้งมีคนเล่นจริงและมีรายได้</b></li>
+      <li>แยกงานเกมออกจากโรงพิมพ์โดยสิ้นเชิง</li>
+      <li>จ่ายค่า Steam $100 แล้ว · การยืนยันตัวตนยังรออยู่ · AppID ยังสร้างไม่ได้</li>
+      <li>ให้ทีมเตรียมภาพและข้อความหน้าร้านไว้ก่อน</li>
+      <li>ระบบตรวจโพสต์: ขออ่านแผนของ Astra ก่อน ยังไม่เริ่ม</li>
+    </ul></div>
+    <div><h3>ยังค้าง</h3><ul class="clean">
+      <li>ชั่วโมงต่อสัปดาห์ที่ใช้โปรโมทได้จริง</li>
+      <li>ชื่อบัญชีที่จะใช้ทุกช่องทาง</li>
+      <li>ผลทดสอบบน PC Windows และสเปกเครื่อง</li>
+      <li>ค้นชื่อ AVEGEE ในฐานเครื่องหมายการค้าไทยและเช็กโดเมน (ทีมค้นจากเว็บได้เท่านั้น ยังสรุปไม่ได้ว่าปลอดภัย)</li>
+      <li>เห็นชอบระดับความเสี่ยงต่ำแบบไม่ต้องตรวจซ้ำไหม และจะเริ่มใบงาน PROMO-01 ถึง 03 เมื่อไร</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="in">
+  <p>ที่มา: แผน Addy ฉบับแก้ 17 ธ.ค. <code>Output/Addy/2026-12-17-avegee-promo-plan.md</code> · ผลตรวจข้อเท็จจริง Reese <code>Output/Reese/2026-12-17-avegee-promo-plan-factcheck.md</code> · ผลตรวจกลยุทธ์และร่างระบบตรวจโพสต์จาก Astra · วันที่ของ Steam ตรวจจากหน้า Steamworks เมื่อ 17 ธ.ค. 2569</p>
+</div></footer>
+
+</body>
+</html>
