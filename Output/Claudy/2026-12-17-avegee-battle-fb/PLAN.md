@@ -49,3 +49,7 @@
 - FX2a merged main 0746421b (Dale PASS 3360/0) · Toby FX2b เริ่มแล้ว
 - FX2b Toby เสร็จ (fee25ca5, 3366/0): 15 ท่า 6 ไฟล์ 4.55 MiB · ข้าม palmFromThrone (ท่าทุบ — รอคุณเป้ตัดสิน), karmaFracture (ฟัน) · effect บางบนท่าที่แรงอยู่แล้ว (gridviolet/tide ถอดได้) → Dale merge กำลังทำ · ถัดไป T2b
 - 18 ธ.ค. FX2b merged main 163b2d9f (Dale PASS 3366/0 + แก้ notice usedFor) · Toby T2b เริ่มแล้ว
+
+- 18 ธ.ค. T2b Toby เสร็จ branch toby/t2b-cast-fire 366ba6bd (3376/0) · ยามาร่ายท่าดันฝ่ามือ 4 ชุด ลูกไฟออกจากฝ่ามือ · เฟรม 1-4 เตี้ยกว่าท่ายืน 1-7% (ภาพวาดย่อตัว) · Dale กำลังรีวิว+merge
+  - บั๊กเดิมที่พบ (ยังไม่แก้ รอคุณเป้ตัดสิน): FXO1 เอฟเฟกต์ทุกตัวเยื้องขวา-ล่างเท่าขอบ stage (~27/23 px ที่ 1280) · RM1 camera.reduced ไม่ตามการตั้งค่า reduced motion · อาวุธสกินอื่นตอนร่ายยังเห็นดาบประจำชุด
+  - palmFromThrone รัศมีแสงทอง: ส่งภาพให้คุณเป้แล้ว รอตอบ
