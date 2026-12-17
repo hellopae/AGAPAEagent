@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:58:47.079Z",
+  "updatedAt": "2026-12-17T09:08:42.281Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby T4: Windows lotus emoji",
       "report": {
         "when": "03:02",
