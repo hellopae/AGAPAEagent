@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:53:59.652Z",
+  "updatedAt": "2026-12-17T19:54:23.712Z",
   "agents": [
     {
       "id": "claudy",
@@ -281,9 +281,9 @@
       "status": "done",
       "task": "Dale review+merge FXO1+PT1",
       "report": {
-        "when": "20:22",
-        "title": "Dale review+merge T3",
-        "body": "**PASS.** `toby/t3-battle-fixes` is fast-forward merged into main and pushed.\n\n- **New main commit:** `222dd843` (origin/main matches). It contains Toby's 4 commits, with no extra commit from me.\n- **Tests:** `node --test tests/*.test.mjs` on 222dd843 gave 3347 tests, 3347 pass, 0 fail, 0 cancelled, 0 skipped. balance28b passed in the full run.\n- **Port 8942:** it serves `222dd843`. I moved `.preview/main` to that commit. `src/battle-floor.js` returns 200, and `battle-foe-size.js` has `KHUNPHAEN_UNITS = 1.04`.\n- **In-game check on 8942:** I opened a real battle in Chromium at 1280x720, in the Thai zone and the Asia zone, and played 3 turns in each. The floor line was set (351.2 and 249.7), there were 0 console errors, and the characters stand on the floor, not on the fence.\n- **Cache id:** …"
+        "when": "02:54",
+        "title": "Dale review+merge FXO1+PT1",
+        "body": "งาน FXO1 + PT1 จบแล้ว และส่งรายงานให้ผู้เรียกไปแล้ว ผลที่ส่งคือ PASS และ merge เข้า AVEGEE main ที่ `a0457ba8`\n\nการแจ้งเตือนนี้มาจากคำสั่ง `sleep` ที่ผมรอเทสต์ ไม่ใช่งานใหม่ ผมไม่ต้องทำอะไรเพิ่ม"
       }
     },
     {
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby FXO1 effect offset fix",
+      "status": "working",
+      "task": "Toby LT1+RM1 live target and reduced motion",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",
