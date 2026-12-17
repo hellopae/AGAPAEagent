@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:11:59.916Z",
+  "updatedAt": "2026-12-17T13:22:55.954Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,12 +278,12 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale review+merge T3",
       "report": {
-        "when": "11:46",
-        "title": "Dale stops Pages auto-deploy",
-        "body": "PASS\n\n- **Commit:** `5ff211ce` บน main ในชื่อ \"Pages: หยุด deploy อัตโนมัติ (เกิน 1 GB) เก็บเว็บเดิมไว้\" และ push แล้ว\n- **แก้ไฟล์เดียว:** `/Users/agapae/agapae-work/AVEGEE/.github/workflows/pages.yml`\n  - เอา trigger `push: branches: [main]` ออก เหลือ `workflow_dispatch`\n  - ใส่คอมเมนต์ภาษาไทยบอกเหตุผล (หยุด 17 ธ.ค. 2569 เพราะเกิน 1 GB, ตรวจที่ 8942 + แจกผ่าน Steam)\n  - คอมเมนต์อ้างแผน Astra หัวข้อ B4 ด้วย\n  - ไม่ได้แตะ Pages source หรือ environment\n- **ยืนยันว่าไม่ trigger run ใหม่:** `gh run list --workflow pages.yml -L 2` หลัง push 15 วินาที ยังมีแค่ run เดิม 2 อัน คือ CT1 และ TR404 (ทั้งคู่ `push`) ไม่มี run ของ commit นี้\n- **Workflow อื่น:** มีแค่ `pages.yml` ไฟล์เดียวใน `.github/workflows/`\n- **ผลต่อ `src/version-check.js`:** ไม่มีปัญหา\n  - `index.html` ใน repo เก็บ `__BUILD_ID__`  …"
+        "when": "20:22",
+        "title": "Dale review+merge T3",
+        "body": "**PASS.** `toby/t3-battle-fixes` is fast-forward merged into main and pushed.\n\n- **New main commit:** `222dd843` (origin/main matches). It contains Toby's 4 commits, with no extra commit from me.\n- **Tests:** `node --test tests/*.test.mjs` on 222dd843 gave 3347 tests, 3347 pass, 0 fail, 0 cancelled, 0 skipped. balance28b passed in the full run.\n- **Port 8942:** it serves `222dd843`. I moved `.preview/main` to that commit. `src/battle-floor.js` returns 200, and `battle-foe-size.js` has `KHUNPHAEN_UNITS = 1.04`.\n- **In-game check on 8942:** I opened a real battle in Chromium at 1280x720, in the Thai zone and the Asia zone, and played 3 turns in each. The floor line was set (351.2 and 249.7), there were 0 console errors, and the characters stand on the floor, not on the fence.\n- **Cache id:** …"
       }
     },
     {
