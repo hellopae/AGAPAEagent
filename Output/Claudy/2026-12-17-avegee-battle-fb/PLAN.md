@@ -54,3 +54,4 @@
   - บั๊กเดิมที่พบ (ยังไม่แก้ รอคุณเป้ตัดสิน): FXO1 เอฟเฟกต์ทุกตัวเยื้องขวา-ล่างเท่าขอบ stage (~27/23 px ที่ 1280) · RM1 camera.reduced ไม่ตามการตั้งค่า reduced motion · อาวุธสกินอื่นตอนร่ายยังเห็นดาบประจำชุด
   - palmFromThrone รัศมีแสงทอง: ส่งภาพให้คุณเป้แล้ว รอตอบ
 - 18 ธ.ค. T2b merged main 366ba6bd (Dale PASS 3376/0) · 8942 อัปเดตแล้ว · Toby เริ่ม FXO1 (เอฟเฟกต์เยื้องขอบ stage) ใบงาน briefs/2026-12-18-avegee-fxo1-effect-offset-toby.md
+- 18 ธ.ค. คุณเป้อนุมัติ PT1 palmFromThrone รัศมีแสงทอง ("ใส่ได้เลยครับ") → รวมเป็น commit แยกใน branch FXO1
