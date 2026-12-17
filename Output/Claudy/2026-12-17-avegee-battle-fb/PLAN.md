@@ -47,3 +47,4 @@
 - PF1 merged main 85b7aee4 (Dale PASS 3354/0) · FX1 merged 60b77808 · Toby FX2a เริ่มแล้ว
 - FX2a Toby เสร็จ (0746421b, 3360/0): 6 ท่า · ข้าม blueFlameClose(ไฟ) faFuenSlash(ฟัน) สะกดจิต(18 บังตัว/68 ไม่ต่าง) → Dale merge กำลังทำ · ถัดไป FX2b
 - FX2a merged main 0746421b (Dale PASS 3360/0) · Toby FX2b เริ่มแล้ว
+- FX2b Toby เสร็จ (fee25ca5, 3366/0): 15 ท่า 6 ไฟล์ 4.55 MiB · ข้าม palmFromThrone (ท่าทุบ — รอคุณเป้ตัดสิน), karmaFracture (ฟัน) · effect บางบนท่าที่แรงอยู่แล้ว (gridviolet/tide ถอดได้) → Dale merge กำลังทำ · ถัดไป T2b
