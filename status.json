@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:23:08.496Z",
+  "updatedAt": "2026-12-17T13:23:16.092Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,8 +122,8 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "done",
-      "task": "Rae writes Trojan-9 court script",
+      "status": "working",
+      "task": "Rae VO1 Yama voice script",
       "report": {
         "when": "08:10",
         "title": "Rae names AVEGEE crew west/cyberhell",
