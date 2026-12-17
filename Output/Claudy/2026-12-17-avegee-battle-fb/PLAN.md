@@ -33,3 +33,10 @@
 - Codex YC1 เสร็จ 19:13 (wt 20261217T120535Z-5bb9460c) Claudy ตรวจ contact sheet ผ่าน: มือเปิดดันไฟ ดาบอีกมือ ไม่มี FX
 - Codex PF1 เสร็จ 19:22 (wt 20261217T121408Z-17e6482b) Claudy ตรวจผ่าน: ยิ้ม ตาประกาย ไม่มี 知識 · รอคุณเป้ดู Output/Review/2026-12-17-yc1-pf1/ ก่อน merge
 - ถัดไป: Rae VO1 หลัง Dale จบ → Toby FX1 → merge YC1/PF1 (หลังคุณเป้ OK) → T2b
+
+## สถานะล่าสุด (คืน 17 ธ.ค.)
+- T3 merged main 222dd843 (Dale PASS 3347/0) · 8942 เสิร์ฟแล้ว
+- VO1 Rae เสร็จ + Reese PASS → รอคุณเป้อัดเสียงใส่ input/vo1/ → Toby VO1-wire
+- FX1 Toby เสร็จ (toby/fx1-tsubunova 60b77808, 3354/0, MIT OK) → Dale รีวิว+merge กำลังทำ · รอคุณเป้ตัดสินความสวยในเกม (น้ำแข็งนุ่ม/ขาวกว่าเดิม, โล่ทองเห็นจางเพราะโดมทองสว่าง)
+- YC1/PF1 รอคุณเป้ OK ก่อน merge → แล้ว T2b
+- ยังค้าง: CB1, FL1, หน้าเครดิตในเกม (ถ้าจะแสดง MIT ในเกม = Vera+Rae), DM-final ท้ายสุด
