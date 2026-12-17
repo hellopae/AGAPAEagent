@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:29:26.114Z",
+  "updatedAt": "2026-12-17T14:42:01.504Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,7 +278,7 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale merge PF1 Yama profiles",
       "report": {
         "when": "20:22",
