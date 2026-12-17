@@ -15,3 +15,8 @@
 - UI1 = แบบ C ใน `Output/Review/2026-12-17-avegee-samples/map-ui/` (C.png, C-zoom.png, NOTES.md หัวข้อแบบ C)
 - FX1 = แบบ 2 ใน `Output/Review/2026-12-17-avegee-samples/fireball-fx/` (fx.js, NOTES.md, fx-2.mp4)
 - ขุนแผน = บอส `khunPhaen` ใน `src/data.js:1998` sprite `boss-khunphaen-th`
+
+## เพิ่ม 17 ธ.ค. ~14:45 — ทดสอบบน PC (Windows 10)
+> อันนี้ผมไปลองเปิดเกมบน PC มาละครับ เล่นได้นะครับ ไม่กระตุก เล่นไปหน่อยที่เห็นมีจุดนึงคือ icon ดอกบัว ไม่ขึ้น แค่นั้นครับ [WN1]
+
+ภาพ: `input/win/20261217_134230.jpg` (วงแดง) · 134321 · 134430 — สาเหตุ 🪷 U+1FAB7 ไม่มีใน Segoe UI Emoji ของ Windows 10
