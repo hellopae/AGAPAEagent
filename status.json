@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:19:37.472Z",
+  "updatedAt": "2026-12-17T06:26:20.202Z",
   "agents": [
     {
       "id": "claudy",
@@ -148,7 +148,7 @@
         "ดีไซน์รองรับมือถือ",
         "วาง grid + bleed + margin"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Vera: zone 1 map UI sample",
       "report": {
         "when": "10:43",
