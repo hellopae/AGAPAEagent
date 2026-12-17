@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:51:57.107Z",
+  "updatedAt": "2026-12-17T16:04:59.860Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,7 +278,7 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale review+merge FX2a",
       "report": {
         "when": "20:22",
