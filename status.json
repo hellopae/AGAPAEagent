@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:42:10.736Z",
+  "updatedAt": "2026-12-17T15:51:38.362Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby FX2a TsubuNova round A",
       "report": {
         "when": "03:02",
