@@ -26,7 +26,7 @@ repo AVEGEE: main `da7a7298` -> **`8457ec7b`** (fast-forward, push แล้ว)
 | battle-turns.css (`<link>` ใน index.html) | T3 BT3+BT4 |
 | fetch `img/manifest.json?v=...-cb1` ใน art.js | ไฟล์ manifest เปลี่ยนใน F4C (`fc58186f`) แต่สตริง id ใน art.js ไม่เคยเปลี่ยน |
 
-รวม 20 โมดูล JS + 1 CSS + 1 สตริง fetch = index.html 29 บรรทัด (alias ซ้ำของ data/weapons/yama-sword/battle-fx*/battle-camera/turn-step ฯลฯ) + src/art.js 1 บรรทัด
+รวม 20 โมดูล JS + 1 CSS + 1 สตริง fetch = index.html 31 บรรทัด (alias ซ้ำของ data/weapons/yama-sword/battle-fx*/battle-camera/turn-step ฯลฯ) + src/art.js 1 บรรทัด
 
 เช็คแล้วไม่ต้อง bump:
 - ไฟล์ที่ id ต่างจากของเว็บจริงอยู่แล้ว (รายการเต็มจากสคริปต์: art, asset-preload, game, scene, preload, combat-sprites ฯลฯ รวม ~45 ไฟล์), CSS menu-ui / training / team-hud (id ต่างแล้ว), `img/preload-catalog.json` (CATALOG_VERSION เปลี่ยนแล้ว), `img/combat-animation-v1/manifest.json` (id มี hash ของไฟล์ ตรงกับไฟล์ปัจจุบัน)
@@ -48,7 +48,7 @@ repo AVEGEE: main `da7a7298` -> **`8457ec7b`** (fast-forward, push แล้ว)
 
 ## ยังไม่ได้ยืนยัน
 - ยังไม่ได้ deploy จริง จึงไม่ได้ทดสอบบน URL เว็บจริง และไม่ได้ลองกับเบราว์เซอร์ที่มี cache เก่าของ `430dd00e` จริง
-- ภาพที่ **แก้ทับชื่อเดิม** (M, 38 ไฟล์ เช่น hero-yama-profile.webp, zone-boss-*, kuman-thong*, battle-lupin) โหลดโดยไม่มี `?v=` ในโค้ด จึงไม่มี id ให้ bump ตามขอบเขตใบงาน — ผู้เล่นที่มี cache เก่าอาจเห็นภาพเดิมจนกว่า cache หมดอายุ (GitHub Pages max-age ~10 นาที) ถ้าต้องการให้ชัวร์ต้องมีใบงานแยก (เปลี่ยนชื่อไฟล์หรือเพิ่ม ?v= ที่จุดโหลดภาพ)
+- ภาพที่ **แก้ทับชื่อเดิม** (M, 36 ไฟล์ เช่น hero-yama-profile.webp, zone-boss-*, kuman-thong*, battle-lupin) โหลดโดยไม่มี `?v=` ในโค้ด จึงไม่มี id ให้ bump ตามขอบเขตใบงาน — ผู้เล่นที่มี cache เก่าอาจเห็นภาพเดิมจนกว่า cache หมดอายุ (GitHub Pages max-age ~10 นาที) ถ้าต้องการให้ชัวร์ต้องมีใบงานแยก (เปลี่ยนชื่อไฟล์หรือเพิ่ม ?v= ที่จุดโหลดภาพ)
 - เข้าฉากต่อสู้แค่ 1 ฉากในโซน 1 (th) ไม่ได้ไล่ทุกโซน/ทุก effect
 - เทสต์เต็มรันบนเครื่องนี้ครั้งเดียวหลังแก้ (รอบแรกตก 8 ข้อที่ล็อก id ตามคาด)
 
