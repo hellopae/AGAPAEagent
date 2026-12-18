@@ -62,3 +62,4 @@
 - 18 ธ.ค. LT1+RM1 merged main c7c567fe (Dale PASS 3386/0) · 8942 อัปเดตแล้ว
   - รอคุณเป้: ดูในเกม (T2b ท่าร่าย 4 ชุด, เอฟเฟกต์ตรงเป้า, palmFromThrone แสงจ้าไหม) · อาวุธสกินตอนร่ายต้องวาดเพิ่มไหม · ไฟล์เสียงพากย์ VO1 · hypnosis ลองใหม่ไหม
   - คิวที่ทำเองได้: FL1 flake balance28b · CB1 cache bump (ทำก่อน deploy) · DM-final สุดท้าย
+- 18 ธ.ค. ~04:00 คุณเป้ "ทำต่อครับ" → Toby เริ่ม FL1 (balance28b flake) ใบงาน briefs/2026-12-18-avegee-fl1-balance28b-flake-toby.md

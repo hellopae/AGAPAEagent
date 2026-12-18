@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:50:56.848Z",
+  "updatedAt": "2026-12-18T03:32:50.236Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby LT1+RM1 live target and reduced motion",
+      "status": "working",
+      "task": "Toby FL1 balance28b flake",
       "report": {
         "when": "03:02",
         "title": "Toby E8 WATSON move + Nira regional walks",
