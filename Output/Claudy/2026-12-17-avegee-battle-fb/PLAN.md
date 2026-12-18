@@ -64,3 +64,6 @@
   - คิวที่ทำเองได้: FL1 flake balance28b · CB1 cache bump (ทำก่อน deploy) · DM-final สุดท้าย
 - 18 ธ.ค. ~04:00 คุณเป้ "ทำต่อครับ" → Toby เริ่ม FL1 (balance28b flake) ใบงาน briefs/2026-12-18-avegee-fl1-balance28b-flake-toby.md
 - 18 ธ.ค. FL1 merged main da7a7298 (Dale PASS 3386/0, balance28b 20/20) · 11:05 Dale เริ่ม CB1 cache bump รวบยอด ใบงาน briefs/2026-12-18-avegee-cb1-cache-bump-dale.md (ไม่เปิด deploy)
+- 18 ธ.ค. CB1 merged main 8457ec7b (Dale 3390/0, ถอย id แล้วเทสต์ตก) · อ้าง deploy ล่าสุด 430dd00e (14 ธ.ค.) · bump 20 JS + 1 CSS + manifest fetch · 8942 อัปเดต · ไม่ได้ deploy
+  - ค้าง IMG-CB: ภาพ 35 ไฟล์ที่ทับชื่อเดิม (hero-yama-profile, zone-boss-*, kuman-thong*, battle-lupin…) ไม่มี ?v= → ผู้เล่นที่มี cache อาจเห็นภาพเก่า · ทำตอนจะเปิด deploy
+  - คิวที่ทำเองได้หมดแล้ว · ที่เหลือรอคุณเป้ (ดูในเกม, อาวุธสกินท่าร่าย, ไฟล์เสียง VO1, hypnosis) + DM-final สุดท้าย
