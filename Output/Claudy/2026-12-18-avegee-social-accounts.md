@@ -4,7 +4,7 @@
 
 | ช่อง | ลิงก์ |
 |---|---|
-| Facebook Page | https://www.facebook.com/profile.php?id=61597482041779 (ยังไม่ได้ตั้ง username เพจ) |
+| Facebook Page | https://www.facebook.com/avegeegame/ |
 | Instagram | https://www.instagram.com/avegeegame/ |
 | X | https://x.com/avegeegame |
 | TikTok | https://www.tiktok.com/@avegeegame |
@@ -14,5 +14,4 @@
 ## ค้าง
 - ใส่ Bio/คำอธิบาย: `Output/Rae/2026-12-18-avegee-social-profile.md`
 - โลโก้โปรไฟล์ + Banner ทุกช่อง (คุณเป้จะทำเอง/ยังไม่สั่ง)
-- ตั้ง username เพจ FB เป็น avegeegame
 - ก่อนโพสต์สาธารณะชิ้นแรก: สลับ review-mode เป็น ship
