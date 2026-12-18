@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-18T06:09:39.846Z",
+  "updatedAt": "2026-12-18T07:23:49.144Z",
   "entries": [
+    {
+      "id": "wl-261218-dale-wj6g",
+      "datetime": "2026-12-18T07:23:49Z",
+      "displayDate": "18 ธ.ค. 2569",
+      "displayTime": "14:23",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale review+merge HY1",
+      "summary": "งาน FXO1 + PT1 จบแล้ว และส่งรายงานให้ผู้เรียกไปแล้ว ผลที่ส่งคือ PASS และ merge เข้า AVEGEE main ที่ `a0457ba8`\n\nการแจ้งเตือนนี้มาจากคำสั่ง `sleep` ที่ผมรอเทสต์ ไม่ใช่งานใหม่ ผมไม่ต้องทำอะไรเพิ่ม"
+    },
     {
       "id": "wl-261218-toby-962u",
       "datetime": "2026-12-18T06:09:39Z",
