@@ -76,3 +76,4 @@
 - 18 ธ.ค. 15:40 — CR2 Codex จบ ready_for_review (run 20261218T073429Z-a7316cc8) รอ Dale รีวิวหลัง Rae · คุณเป้สร้างเพจ FB/IG เกม → ใบงาน Rae social profile
 - 18 ธ.ค. 15:55 — CR2 Dale PASS merge main 8cc49fe9 (3411/0) preview ย้ายแล้ว · ภาพ Output/Review/cr2/ · ส่งภาพรวมคุณเป้
 - 18 ธ.ค. — SB1 โซเชียล: Rae bio เสร็จ · Mind สเปก Output/Mind/2026-12-18-avegee-social-brand-spec.md · Codex SB1 เริ่ม (queue-1218-sb1) ผลที่ Output/Review/social/
+- 18 ธ.ค. 17:40 SB1 Codex เสร็จ (wt 20261218T103150Z-7eae50a9 fc0cc443, art-src/promo/social) Claudy ตรวจ: โลโก้จริง ยามาตรง · ส่ง contact sheet คุณเป้ รอเลือกโปรไฟล์+แบนเนอร์
