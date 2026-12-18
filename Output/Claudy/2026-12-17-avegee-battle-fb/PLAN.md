@@ -77,3 +77,4 @@
 - 18 ธ.ค. 15:55 — CR2 Dale PASS merge main 8cc49fe9 (3411/0) preview ย้ายแล้ว · ภาพ Output/Review/cr2/ · ส่งภาพรวมคุณเป้
 - 18 ธ.ค. — SB1 โซเชียล: Rae bio เสร็จ · Mind สเปก Output/Mind/2026-12-18-avegee-social-brand-spec.md · Codex SB1 เริ่ม (queue-1218-sb1) ผลที่ Output/Review/social/
 - 18 ธ.ค. 17:40 SB1 Codex เสร็จ (wt 20261218T103150Z-7eae50a9 fc0cc443, art-src/promo/social) Claudy ตรวจ: โลโก้จริง ยามาตรง · ส่ง contact sheet คุณเป้ รอเลือกโปรไฟล์+แบนเนอร์
+- 18 ธ.ค. Reese ตรวจชื่อ AVEGEE: เหลือง ไม่พบชนตรงตัว · Avici มีเกม Steam 2 เกม + TM US AVICI คลาส 9 · ฐาน TM เปิดไม่ได้ → คุณเป้ค้นเอง/ปรึกษาทนาย · คิวที่ทำเองได้หมด รอคุณเป้
