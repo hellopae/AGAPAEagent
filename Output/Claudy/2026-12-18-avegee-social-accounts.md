@@ -12,6 +12,6 @@
 | Discord | username `avegeegame` (บัญชีผู้ใช้ ยังไม่มีเซิร์ฟเวอร์ — แผน Addy: เปิดเซิร์ฟเวอร์เมื่อเดโมขึ้นและมีคนขอ) |
 
 ## ค้าง
-- ใส่ Bio/คำอธิบาย: `Output/Rae/2026-12-18-avegee-social-profile.md`
+- Bio/Description ทุกช่อง (คุณเป้เคาะ 18 ธ.ค.): `เกมบริหารนรก Simulation RPG, Coming to Steam.`
 - โลโก้โปรไฟล์ + Banner ทุกช่อง (คุณเป้จะทำเอง/ยังไม่สั่ง)
 - ก่อนโพสต์สาธารณะชิ้นแรก: สลับ review-mode เป็น ship
