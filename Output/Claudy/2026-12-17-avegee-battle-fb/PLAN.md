@@ -67,3 +67,4 @@
 - 18 ธ.ค. CB1 merged main 8457ec7b (Dale 3390/0, ถอย id แล้วเทสต์ตก) · อ้าง deploy ล่าสุด 430dd00e (14 ธ.ค.) · bump 20 JS + 1 CSS + manifest fetch · 8942 อัปเดต · ไม่ได้ deploy
   - ค้าง IMG-CB: ภาพ 35 ไฟล์ที่ทับชื่อเดิม (hero-yama-profile, zone-boss-*, kuman-thong*, battle-lupin…) ไม่มี ?v= → ผู้เล่นที่มี cache อาจเห็นภาพเก่า · ทำตอนจะเปิด deploy
   - คิวที่ทำเองได้หมดแล้ว · ที่เหลือรอคุณเป้ (ดูในเกม, อาวุธสกินท่าร่าย, ไฟล์เสียง VO1, hypnosis) + DM-final สุดท้าย
+- 18 ธ.ค. คุณเป้: ข้อ 1-2 (ดูในเกม, อาวุธสกินท่าร่าย) จะลองเล่นเอง · ขอลิงก์บท VO1 (ส่งแล้ว) · HY1 hypnosis "ทำได้เลยครับ" → Toby เริ่ม ใบงาน briefs/2026-12-18-avegee-hy1-hypnosis-fx-toby.md

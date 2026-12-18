@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:29:04.985Z",
+  "updatedAt": "2026-12-18T05:18:58.277Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby FL1 balance28b flake",
+      "status": "working",
+      "task": "Toby HY1 hypnosis TsubuNova retry",
       "report": {
         "when": "11:01",
         "title": "Toby FL1 balance28b flake",
