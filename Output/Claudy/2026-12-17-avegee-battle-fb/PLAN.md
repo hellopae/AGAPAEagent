@@ -72,3 +72,5 @@
 - 18 ธ.ค. คุณเป้เลือก HY1 แบบใหม่ ("ใช้แบบใหม่ที่ Toby เลือกครับ") → Dale รีวิว+merge
 - 18 ธ.ค. HY1 merged main eb83d411 (Dale PASS 3395/0) · 8942 อัปเดตแล้ว · คิวที่ทำเองได้หมด รอคุณเป้ลองเล่น + ไฟล์เสียง VO1
 - 18 ธ.ค. 14:34 คุณเป้ส่งภาพพื้นที่เดินอาคารโซน 1 อีก 5 ห้อง (dab krajok sawan lokan sala · ห้องละ walk/layer/build) → input Output/Claudy/2026-12-18-z1-rooms-walk/input/ (ignored) · Codex CR2 เริ่มแล้ว ใบงาน briefs/2026-12-18-avegee-cr2-z1-rooms-walk-codex.md · เหลือดงต้นงิ้ว (ngiw) ยังไม่มีภาพ
+
+- 18 ธ.ค. 15:40 — CR2 Codex จบ ready_for_review (run 20261218T073429Z-a7316cc8) รอ Dale รีวิวหลัง Rae · คุณเป้สร้างเพจ FB/IG เกม → ใบงาน Rae social profile
