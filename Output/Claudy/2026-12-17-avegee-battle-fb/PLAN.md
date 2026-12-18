@@ -63,3 +63,4 @@
   - รอคุณเป้: ดูในเกม (T2b ท่าร่าย 4 ชุด, เอฟเฟกต์ตรงเป้า, palmFromThrone แสงจ้าไหม) · อาวุธสกินตอนร่ายต้องวาดเพิ่มไหม · ไฟล์เสียงพากย์ VO1 · hypnosis ลองใหม่ไหม
   - คิวที่ทำเองได้: FL1 flake balance28b · CB1 cache bump (ทำก่อน deploy) · DM-final สุดท้าย
 - 18 ธ.ค. ~04:00 คุณเป้ "ทำต่อครับ" → Toby เริ่ม FL1 (balance28b flake) ใบงาน briefs/2026-12-18-avegee-fl1-balance28b-flake-toby.md
+- 18 ธ.ค. FL1 merged main da7a7298 (Dale PASS 3386/0, balance28b 20/20) · 11:05 Dale เริ่ม CB1 cache bump รวบยอด ใบงาน briefs/2026-12-18-avegee-cb1-cache-bump-dale.md (ไม่เปิด deploy)

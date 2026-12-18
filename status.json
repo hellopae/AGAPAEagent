@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:05:29.988Z",
+  "updatedAt": "2026-12-18T04:05:59.123Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale review+merge FL1",
+      "status": "working",
+      "task": "Dale CB1 cache bump",
       "report": {
         "when": "02:54",
         "title": "Dale review+merge FXO1+PT1",
