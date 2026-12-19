@@ -97,3 +97,4 @@
 - 19 ธ.ค. คุณเป้ขอบทอังกฤษชุดใหม่ (ตรงบทไทยที่อัด 16+4) → ใบงาน Rae briefs/2026-12-19-avegee-vo-en-yama-rae.md → Reese ตรวจ · คิว Claude: Toby TK1 (กำลังทำ) → Rae VO-EN → Reese → Toby VO1-wire → Dale
 - 19 ธ.ค. คุณเป้ขอบทตัวละครอื่น (ท่าไม้ตาย + ฟัน/โดนตีใช้ร่วมกัน · หญิงต้องพากย์แยก) → ใบงาน Rae **VO3** briefs/2026-12-19-avegee-vo3-other-characters-rae.md ทำรอบเดียวกับ VO-EN → Reese ตรวจทั้งคู่
 - 19 ธ.ค. คุณเป้: ไม่พากย์บทคุยบนแผนที่/ในอาคาร (บทเยอะ ไฟล์หนัก) — พากย์แค่ศึก + สอบสวน
+- 19 ธ.ค. Toby TK1 เสร็จ (toby/tk1-talk-portrait 08d99980, 3421/0) Claudy ดูภาพ: ใช้ได้ กล่องโปร่งเห็น HUD ทะลุ → แก้ตอน merge · ตัดสิน: นิรายังเปิดโต๊ะทีม · คุณเป้: เสียงตอนคุยยังไม่ต้อง · ถัดไป Dale รีวิว+merge TK1+PT2 (briefs/2026-12-19-avegee-tk1-pt2-merge-dale.md) → Rae VO-EN+VO3 → Reese → Toby VO1-wire
