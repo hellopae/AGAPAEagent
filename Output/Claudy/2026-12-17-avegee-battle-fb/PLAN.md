@@ -94,3 +94,4 @@
 - 19 ธ.ค. 17:51 PT2 เสร็จ (wt 20261219T104335Z-3dfa83ee commit 89be1078) img/talk/ 10 ไฟล์ 640×960 · Claudy ตรวจผ่าน on-model ทุกตัว · ตอน merge: Toby TK1 แปลงยามา/นิราเองชื่อเดียวกัน → ใช้ของ PT2 หรือของ Toby อย่างใดอย่างหนึ่ง (ชนไบนารี)
 - 19 ธ.ค. คุณเป้ส่งเสียง VO1 (input/vo1/Yama fight.m4a 16 ประโยค แก้บท 9 ประโยค — บันทึกท้าย Output/Rae/2026-12-17-vo1-yama-script.md) · ใบงาน Toby **VO1-wire** briefs/2026-12-19-avegee-vo1-wire-toby.md คิวหลัง TK1
 - 19 ธ.ค. คุณเป้อัด fire-A ใหม่ (Fire.m4a 1.2 วิ) + VO2 หน้าสอบสวนเหลือ 4 ประโยค (Invest.m4a: ลงทัณฑ์/ประตูสวรรค์/พักคดี/ขังไว้ก่อน) → รวมในใบงาน Toby VO1-wire
+- 19 ธ.ค. คุณเป้ขอบทอังกฤษชุดใหม่ (ตรงบทไทยที่อัด 16+4) → ใบงาน Rae briefs/2026-12-19-avegee-vo-en-yama-rae.md → Reese ตรวจ · คิว Claude: Toby TK1 (กำลังทำ) → Rae VO-EN → Reese → Toby VO1-wire → Dale
