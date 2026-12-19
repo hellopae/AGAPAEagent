@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:53:06.452Z",
+  "updatedAt": "2026-12-19T15:59:30.891Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,7 +306,7 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "done",
-      "task": "Toby VO1 cut and wire",
+      "task": "Toby TK2 talk over team HUD",
       "report": {
         "when": "11:01",
         "title": "Toby FL1 balance28b flake",
