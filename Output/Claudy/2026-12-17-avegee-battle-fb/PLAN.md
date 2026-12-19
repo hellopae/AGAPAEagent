@@ -78,3 +78,4 @@
 - 18 ธ.ค. — SB1 โซเชียล: Rae bio เสร็จ · Mind สเปก Output/Mind/2026-12-18-avegee-social-brand-spec.md · Codex SB1 เริ่ม (queue-1218-sb1) ผลที่ Output/Review/social/
 - 18 ธ.ค. 17:40 SB1 Codex เสร็จ (wt 20261218T103150Z-7eae50a9 fc0cc443, art-src/promo/social) Claudy ตรวจ: โลโก้จริง ยามาตรง · ส่ง contact sheet คุณเป้ รอเลือกโปรไฟล์+แบนเนอร์
 - 18 ธ.ค. Reese ตรวจชื่อ AVEGEE: เหลือง ไม่พบชนตรงตัว · Avici มีเกม Steam 2 เกม + TM US AVICI คลาส 9 · ฐาน TM เปิดไม่ได้ → คุณเป้ค้นเอง/ปรึกษาทนาย · คิวที่ทำเองได้หมด รอคุณเป้
+- 19 ธ.ค. — SB2: คุณเป้ว่ายามาโซเชียลดูแก่นซนไป → โปรไฟล์ใช้รูปโปรไฟล์ในเกม · แบนเนอร์เปลี่ยนเป็นยืนกอดหนังสือ ส่วนอื่นคงเดิม · Codex queue-1219-sb2 (ใบงาน briefs/2026-12-19-avegee-sb2-yama-gentle-codex.md) ผลที่ Output/Review/social/compare-sb2.jpg
