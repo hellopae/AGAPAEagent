@@ -117,3 +117,4 @@
 - 20 ธ.ค. Dale VO1b PASS merged main eef91df7 (3437/0) · รอคุณเป้เลือกกรอบ TK3 A/B/C
 - 20 ธ.ค. คุณเป้เลือกกรอบ B → Toby TK3 เสียบ briefs/2026-12-20-avegee-tk3-talk-frame-b-toby.md
 - 20 ธ.ค. คุณเป้เพิ่ม: ซ่อน bubble บนหัวตอนคุย + รูปหันเข้ากลาง (Claudy จัดทิศ 36 รูป) → ส่งเข้า Toby TK3 รอบเดียวกัน
+- 20 ธ.ค. Toby TK3 เสร็จ 1057fed6+97377b22 (3442/0) กรอบ B + ซ่อน bubble + flip · Claudy ดูภาพผ่าน · Dale merge briefs/2026-12-20-avegee-tk3-merge-dale.md
