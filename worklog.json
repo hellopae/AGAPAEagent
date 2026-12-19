@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-19T18:16:33.927Z",
+  "updatedAt": "2026-12-19T18:16:57.294Z",
   "entries": [
+    {
+      "id": "wl-261219-dale-obm6",
+      "datetime": "2026-12-19T18:16:57Z",
+      "displayDate": "20 ธ.ค. 2569",
+      "displayTime": "01:16",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale review merge TK3",
+      "summary": "งานนี้จบแล้ว และส่งรายงานให้ Claudy ไปแล้วในรอบก่อน\n\n- **ผลรีวิว:** PASS\n- **commit บน main:** `1e36862b`\n- **ผลเทสต์:** 3442 ผ่าน และ 0 ล้ม\n\ntask พื้นหลังที่เพิ่งจบเป็นแค่ `sleep` ที่ค้างอยู่ ไม่มีผลกับงาน\n\nเรื่องไอคอนบนแผนที่ (📜 ❗ 💬) ที่คุณเป้ให้เก็บไว้ ไม่กระทบกับ merge นี้ TK3b ซ่อนแค่บทพูดบนห"
+    },
     {
       "id": "wl-261219-dale-ntl4",
       "datetime": "2026-12-19T18:16:33Z",

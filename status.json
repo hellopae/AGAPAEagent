@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:16:33.927Z",
+  "updatedAt": "2026-12-19T18:16:57.294Z",
   "agents": [
     {
       "id": "claudy",
@@ -281,9 +281,9 @@
       "status": "done",
       "task": "Dale review merge TK3",
       "report": {
-        "when": "23:30",
-        "title": "Dale review merge TK2",
-        "body": "ผมส่งรายงานให้ผู้เรียกไปแล้ว ผลสุดท้ายคือ **PASS** ไม่มี FIX LIST\n\n- **commit main:** `a114a792` merge TK2 แล้ว และ push ขึ้น origin/main แล้ว ไม่ได้ deploy\n- **เทสต์:** `node --test tests/*.test.mjs` ผ่าน 3437 ล้ม 0\n- **8942:** เสิร์ฟ main ล่าสุด (`talk-box.js?v=20261219-tk2`)\n- **worktree:** ลบ `/Users/agapae/agapae-work/AVEGEE-tk2` และ branch `toby/tk2-over-hud` แล้ว\n\nข้อสังเกตเหมือนในรายงาน ไม่ต้องแก้อะไร\n\nBackground task ที่ค้างอยู่ (`bxne58zjw`) เป็นแค่คำสั่ง sleep ที่ผมใช้รอเทสต์ จบเรียบร้อยแล้ว ไม่มีงานเพิ่ม"
+        "when": "01:16",
+        "title": "Dale review merge TK3",
+        "body": "งานนี้จบแล้ว และส่งรายงานให้ Claudy ไปแล้วในรอบก่อน\n\n- **ผลรีวิว:** PASS\n- **commit บน main:** `1e36862b`\n- **ผลเทสต์:** 3442 ผ่าน และ 0 ล้ม\n\ntask พื้นหลังที่เพิ่งจบเป็นแค่ `sleep` ที่ค้างอยู่ ไม่มีผลกับงาน\n\nเรื่องไอคอนบนแผนที่ (📜 ❗ 💬) ที่คุณเป้ให้เก็บไว้ ไม่กระทบกับ merge นี้ TK3b ซ่อนแค่บทพูดบนหัวตัวละครใน `scene.js` ส่วนหมุด 📜 อยู่ชั้น HTML ใน `ui.js` ซึ่งไม่ได้ถูกแตะ"
       }
     },
     {
