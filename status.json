@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:33:03.852Z",
+  "updatedAt": "2026-12-19T12:36:48.150Z",
   "agents": [
     {
       "id": "claudy",
@@ -70,7 +70,7 @@
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
       "status": "done",
-      "task": "Reese fact-check VO2 script",
+      "task": "Reese fact-check VO-EN and VO3",
       "report": {
         "when": "22:02",
         "title": "Reese fact-check frontier weapons",
