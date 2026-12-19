@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:25:01.351Z",
+  "updatedAt": "2026-12-19T12:33:03.852Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,7 +122,7 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Rae VO-EN and VO3 scripts",
       "report": {
         "when": "08:10",
