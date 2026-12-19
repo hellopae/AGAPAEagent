@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:27:57.212Z",
+  "updatedAt": "2026-12-19T07:32:41.670Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,8 +122,8 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "done",
-      "task": "Rae social profile copy AVEGEE",
+      "status": "working",
+      "task": "Rae VO2 Yama verdict script",
       "report": {
         "when": "08:10",
         "title": "Rae names AVEGEE crew west/cyberhell",
