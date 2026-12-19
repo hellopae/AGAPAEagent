@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-19T11:25:42.808Z",
+  "updatedAt": "2026-12-19T12:14:04.128Z",
   "entries": [
+    {
+      "id": "wl-261219-dale-pnc1",
+      "datetime": "2026-12-19T12:14:04Z",
+      "displayDate": "19 ธ.ค. 2569",
+      "displayTime": "19:14",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale review merge TK1 PT2",
+      "summary": "งานนี้เสร็จแล้ว และรายงานส่งไปให้ผู้สั่งงานแล้ว การแจ้งเตือนล่าสุดเป็นแค่คำสั่ง `sleep`/`grep` ที่ผมใช้ดูความคืบหน้าของเทสต์ตอนที่ยังรันอยู่ ตอนนี้ไม่มีอะไรค้างต้องทำเพิ่ม\n\nสรุปที่ส่งไปแล้ว\n- merge PF1b เป็น commit `2881b9dc`\n- commit `b309652c` bump `CATALOG_VERSION` ด้วย suffix `-pf1b` เพื่อล้างแค"
+    },
     {
       "id": "wl-261219-toby-zgnt",
       "datetime": "2026-12-19T11:25:42Z",
