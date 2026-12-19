@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:32:06.357Z",
+  "updatedAt": "2026-12-19T18:06:24.128Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby TK3 install frame B",
       "report": {
         "when": "23:19",
