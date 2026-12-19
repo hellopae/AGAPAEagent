@@ -20,3 +20,9 @@
 
 ## เกณฑ์รับงาน
 1. ในเกมหน้าตาใกล้ mock-B (กรอบ ป้ายชื่อ ปุ่ม) 2. สเกลดีทุกขนาดจอ ชื่อยาวไม่ล้น 3. เทสต์เขียว + branch/commit + ภาพหลักฐาน
+
+## เพิ่ม 20 ธ.ค. (คุณเป้ — ส่งให้ Toby ระหว่างทำ)
+A) ซ่อน speech bubble/bark บนหัวตัวละครทุกตัวระหว่างกล่องคุยเปิด ไม่ให้ bark ใหม่โผล่ · ปิดแล้วกลับปกติ
+B) รูปครึ่งตัว ฝั่งซ้ายหันขวา ฝั่งขวาหันซ้าย — `face:'L'|'R'` ต่อไฟล์ใน manifest แล้ว scaleX(-1) เมื่อไม่ตรงฝั่ง
+   - R: yama ทุกไฟล์ · nira ทุกไฟล์ · kan-th/asia/cyberhell · plerng-th/asia/cyberhell · dam-th/cyberhell/west · boon-west · worker-th/asia/cyberhell
+   - L: taan ทุกไฟล์ · guard ทุกไฟล์ · boon-th/asia/cyberhell · dam-asia · kan-west · plerng-west · worker-west
