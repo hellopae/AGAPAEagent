@@ -15,3 +15,8 @@
 - Bio/Description ทุกช่อง (คุณเป้เคาะ 18 ธ.ค.): `เกมบริหารนรก Simulation RPG, Coming to Steam.`
 - โลโก้โปรไฟล์ + Banner ทุกช่อง (คุณเป้จะทำเอง/ยังไม่สั่ง)
 - ก่อนโพสต์สาธารณะชิ้นแรก: สลับ review-mode เป็น ship
+
+## อัปเดต 19 ธ.ค. 2569 — คุณเป้เลือกแบนเนอร์ **แบบ B**
+- ไฟล์พร้อมอัปโหลด (Output/Review/social/): `avegee-x-header-B-1500x500.png` · `avegee-yt-banner-B-2560x1440.jpg` · `avegee-fb-cover-B-1640x924.png` · `avegee-discord-banner-B-1200x480.png` · ต้นฉบับ `avegee-banner-master-B-3840x2160.png`
+- รูปโปรไฟล์: `avegee-profile-yama-400.png` / `-1024.png` (ยามา on-model ชฎาสูง PF1c)
+- ชุด A เก็บไว้เป็นสำรอง
