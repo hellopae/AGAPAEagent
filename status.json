@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:20:02.968Z",
+  "updatedAt": "2026-12-19T16:30:18.012Z",
   "agents": [
     {
       "id": "claudy",
@@ -279,7 +279,7 @@
         "ดูแล repo, build, API integrations"
       ],
       "status": "done",
-      "task": "Dale review merge VO1",
+      "task": "Dale review merge TK2",
       "report": {
         "when": "19:25",
         "title": "Dale merge PF1c crown",
