@@ -85,3 +85,4 @@
 - 19 ธ.ค. VO2 บทตัดสิน: Rae เสร็จ → Claudy ตัดกลุ่มหอส่องกรรม + Lokantara Hell → Reese FIX LIST 4 ข้อ (อังกฤษ) Claudy แก้เอง จบ · ไฟล์ Output/Rae/2026-12-19-vo2-yama-verdict-script.md · รอคุณเป้อัดใส่ input/vo2/th + en
 - 19 ธ.ค. 14:40 PT1 Codex เสร็จ (wt 20261219T073424Z-aaeae699) Claudy ตรวจผ่าน: ยามา/นิรา 2 สีหน้า สไตล์ตรงแบนเนอร์ + mock 3 ภาพ · Output/Review/talk-portrait/ · รอคุณเป้ตัดสินใจทำระบบจริง
 - 19 ธ.ค. PT1b เริ่ม: คุณเป้ให้ยามาตรงตัวเดิมในเกม (ผิวแดงเข้ม หน้าสุภาพ กอดหนังสือแนบอก) + ภาพตอนคุยสูงครึ่งจอ · ใบงาน briefs/2026-12-19-avegee-pt1b-talk-portrait-fix-codex.md
+- 19 ธ.ค. คุณเป้: โปรไฟล์ในเกม (PF1 merged 85b7aee4) + แบนเนอร์/โปรไฟล์โซเชียล SB2 ก็เป็นยามา version ใหม่ → คิว Codex ต่อจาก PT1b: **PF1b** (โปรไฟล์ 4 โซน on-model ทับไฟล์เดิม) → **SB3** (โซเชียล ใช้โปรไฟล์ PF1b) · queue-1219-pf1b-sb3.py · PF1b ต้องให้คุณเป้ OK + Dale merge
