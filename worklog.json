@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-19T16:19:55.023Z",
+  "updatedAt": "2026-12-19T16:20:02.968Z",
   "entries": [
+    {
+      "id": "wl-261219-toby-hzbs",
+      "datetime": "2026-12-19T16:20:02Z",
+      "displayDate": "19 ธ.ค. 2569",
+      "displayTime": "23:20",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby TK2 talk over team HUD",
+      "summary": "รอบเพิ่ม HUD ซ้ายล่างทำเสร็จแล้ว และผมรันตรวจจริงแล้ว ยังไม่ merge main และไม่ deploy\n\n**Commit ล่าสุด:** `f5a7fc87` บน branch `toby/tk2-over-hud` (ต่อจาก `0a559140`) อยู่ที่ `/Users/agapae/agapae-work/AVEGEE-tk2`\n\n**ผลเทสต์**\n- `node --test tests/*.test.mjs`: pass 3437, fail 0\n- `scripts/tk2-eviden"
+    },
     {
       "id": "wl-261219-toby-ht73",
       "datetime": "2026-12-19T16:19:55Z",
