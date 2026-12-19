@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:47:33.558Z",
+  "updatedAt": "2026-12-19T11:25:42.808Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,7 +305,7 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby TK1 talk portrait system",
       "report": {
         "when": "11:01",
