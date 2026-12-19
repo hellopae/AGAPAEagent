@@ -112,3 +112,4 @@
 - 19 ธ.ค. Toby TK2 รอบ 2 f5a7fc87 (3437/0) inert+หรี่ HUD ซ้ายล่างด้วย · Claudy ดูภาพผ่าน · Dale รีวิว/merge briefs/2026-12-19-avegee-tk2-merge-dale.md
 - 19 ธ.ค. Dale TK2 PASS merged main a114a792 (3437/0) · worktree tk2 ลบแล้ว · คิว Claude ว่าง: รอคุณเป้ฟังเสียง VO1 + อัด vo-en/vo3
 - 20 ธ.ค. คุณเป้อัดใหม่ท่อนแตก input/vo1/Rerec-1220.m4a (3 ก้อน) → Toby VO1b briefs/2026-12-20-avegee-vo1b-recut-toby.md · คุณเป้ขอกรอบคำพูดทองสวยขึ้น → Codex TK3 วาด 3 แบบให้เลือก briefs/2026-12-20-avegee-tk3-talk-frame-art-codex.md → เลือกแล้ว Toby เสียบ
+- 20 ธ.ค. Toby VO1b f2c89bcc (3437/0) ก้อนตรงคุณเป้ · hurt-B ไม่ต้องเร่งแล้ว · VOICE_VER=vo1b · Dale merge
