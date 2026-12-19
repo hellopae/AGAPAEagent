@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:30:18.012Z",
+  "updatedAt": "2026-12-19T16:30:49.548Z",
   "agents": [
     {
       "id": "claudy",
@@ -281,9 +281,9 @@
       "status": "done",
       "task": "Dale review merge TK2",
       "report": {
-        "when": "19:25",
-        "title": "Dale merge PF1c crown",
-        "body": "PF1c merge เสร็จและรายงานส่งไปแล้ว การแจ้งเตือนล่าสุดเป็นแค่ task พื้นหลังที่จบ ไม่มีงานค้างให้ทำเพิ่ม\n\nผลสรุป: commit 58c2dfd0 push ขึ้น main แล้ว และไม่ได้ deploy เทสต์ผ่าน 3421 ข้อ ตก 0 ข้อ เซิร์ฟเวอร์ 8942 เสิร์ฟ main ล่าสุดอยู่\n\nข้อความเรื่องบทภาษาอังกฤษ บทพูดตัวละครอื่น และรูปครึ่งตัวเป็นบริบทของ coordinator ไม่อยู่ในใบงานนี้ ผมจึงไม่ได้ทำ"
+        "when": "23:30",
+        "title": "Dale review merge TK2",
+        "body": "ผมส่งรายงานให้ผู้เรียกไปแล้ว ผลสุดท้ายคือ **PASS** ไม่มี FIX LIST\n\n- **commit main:** `a114a792` merge TK2 แล้ว และ push ขึ้น origin/main แล้ว ไม่ได้ deploy\n- **เทสต์:** `node --test tests/*.test.mjs` ผ่าน 3437 ล้ม 0\n- **8942:** เสิร์ฟ main ล่าสุด (`talk-box.js?v=20261219-tk2`)\n- **worktree:** ลบ `/Users/agapae/agapae-work/AVEGEE-tk2` และ branch `toby/tk2-over-hud` แล้ว\n\nข้อสังเกตเหมือนในรายงาน ไม่ต้องแก้อะไร\n\nBackground task ที่ค้างอยู่ (`bxne58zjw`) เป็นแค่คำสั่ง sleep ที่ผมใช้รอเทสต์ จบเรียบร้อยแล้ว ไม่มีงานเพิ่ม"
       }
     },
     {
