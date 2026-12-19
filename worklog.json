@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-19T15:59:30.891Z",
+  "updatedAt": "2026-12-19T16:19:38.918Z",
   "entries": [
+    {
+      "id": "wl-261219-toby-hgrq",
+      "datetime": "2026-12-19T16:19:38Z",
+      "displayDate": "19 ธ.ค. 2569",
+      "displayTime": "23:19",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby TK2 talk over team HUD",
+      "summary": "รอบเพิ่มนี้ทำเสร็จแล้ว แต่รายงานของรอบนี้ส่งไม่ถึงผู้เรียก เพราะระบบรับรายงานได้ฉบับเดียวและฉบับแรกส่งไปแล้ว\n\n**Commit:** `f5a7fc87` บน `toby/tk2-over-hud` (ต่อจาก `0a559140`) ที่ `/Users/agapae/agapae-work/AVEGEE-tk2` ยังไม่ merge main และไม่ deploy\n\n**element ที่ใส่ inert ตอนคุย** (หรี่ค่าเดียวกัน"
+    },
     {
       "id": "wl-261219-toby-rkng",
       "datetime": "2026-12-19T15:59:30Z",
