@@ -108,3 +108,4 @@
 - 19 ธ.ค. Toby VO1-wire เสร็จ branch toby/vo1-wire d69af7be (3432/0) · 20 mp3 312KB · ส่งไฟล์รวม 00-all-in-order.mp3 ให้คุณเป้ฟัง · Dale รีวิว/merge briefs/2026-12-19-avegee-vo1-merge-dale.md
 - 19 ธ.ค. Dale VO1 PASS merged main 87e56946 (3432/0) · hurt chance 1/3 ถูกแล้ว (sim 20-33%) · worktree Toby เก็บไว้รอคุณเป้ฟัง · คิว Claude ว่าง: รอคุณเป้ฟังเสียง + ตอบ 3 คำถาม (ชุดยามาตอนคุย outfit/zone, ซ่อนแถบทีม, banner A/B) + อัด vo-en/vo3
 - 19 ธ.ค. คุณเป้ตัดสิน: (1) รูปยามาตอนคุยตามชุดที่ผู้เล่นเลือก = คงเดิม (2) รูปคุยทับแถบทีม (ไม่ซ่อน) → ใบงาน Toby TK2 briefs/2026-12-19-avegee-tk2-talk-over-hud-toby.md (3) Banner ใช้แบบ B (Output/Review/social/*-B-*)
+- 19 ธ.ค. Toby TK2 0a559140 (3436/0): ชั้นถูกอยู่แล้ว ปัญหาจริง = HUD มองทะลุพื้นโปร่ง+กดทะลุได้ → inert+หรี่ team-hud · Claudy ผ่าน เก็บการหรี่ · สั่งเพิ่ม HUD ซ้ายล่างแบบเดียวกัน (รอบเดียว) → แล้ว Dale รีวิว/merge
