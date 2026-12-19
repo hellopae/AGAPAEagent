@@ -110,3 +110,4 @@
 - 19 ธ.ค. คุณเป้ตัดสิน: (1) รูปยามาตอนคุยตามชุดที่ผู้เล่นเลือก = คงเดิม (2) รูปคุยทับแถบทีม (ไม่ซ่อน) → ใบงาน Toby TK2 briefs/2026-12-19-avegee-tk2-talk-over-hud-toby.md (3) Banner ใช้แบบ B (Output/Review/social/*-B-*)
 - 19 ธ.ค. Toby TK2 0a559140 (3436/0): ชั้นถูกอยู่แล้ว ปัญหาจริง = HUD มองทะลุพื้นโปร่ง+กดทะลุได้ → inert+หรี่ team-hud · Claudy ผ่าน เก็บการหรี่ · สั่งเพิ่ม HUD ซ้ายล่างแบบเดียวกัน (รอบเดียว) → แล้ว Dale รีวิว/merge
 - 19 ธ.ค. Toby TK2 รอบ 2 f5a7fc87 (3437/0) inert+หรี่ HUD ซ้ายล่างด้วย · Claudy ดูภาพผ่าน · Dale รีวิว/merge briefs/2026-12-19-avegee-tk2-merge-dale.md
+- 19 ธ.ค. Dale TK2 PASS merged main a114a792 (3437/0) · worktree tk2 ลบแล้ว · คิว Claude ว่าง: รอคุณเป้ฟังเสียง VO1 + อัด vo-en/vo3
