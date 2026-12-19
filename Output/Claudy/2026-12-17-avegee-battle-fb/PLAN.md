@@ -95,3 +95,4 @@
 - 19 ธ.ค. คุณเป้ส่งเสียง VO1 (input/vo1/Yama fight.m4a 16 ประโยค แก้บท 9 ประโยค — บันทึกท้าย Output/Rae/2026-12-17-vo1-yama-script.md) · ใบงาน Toby **VO1-wire** briefs/2026-12-19-avegee-vo1-wire-toby.md คิวหลัง TK1
 - 19 ธ.ค. คุณเป้อัด fire-A ใหม่ (Fire.m4a 1.2 วิ) + VO2 หน้าสอบสวนเหลือ 4 ประโยค (Invest.m4a: ลงทัณฑ์/ประตูสวรรค์/พักคดี/ขังไว้ก่อน) → รวมในใบงาน Toby VO1-wire
 - 19 ธ.ค. คุณเป้ขอบทอังกฤษชุดใหม่ (ตรงบทไทยที่อัด 16+4) → ใบงาน Rae briefs/2026-12-19-avegee-vo-en-yama-rae.md → Reese ตรวจ · คิว Claude: Toby TK1 (กำลังทำ) → Rae VO-EN → Reese → Toby VO1-wire → Dale
+- 19 ธ.ค. คุณเป้ขอบทตัวละครอื่น (ท่าไม้ตาย + ฟัน/โดนตีใช้ร่วมกัน · หญิงต้องพากย์แยก) → ใบงาน Rae **VO3** briefs/2026-12-19-avegee-vo3-other-characters-rae.md ทำรอบเดียวกับ VO-EN → Reese ตรวจทั้งคู่
