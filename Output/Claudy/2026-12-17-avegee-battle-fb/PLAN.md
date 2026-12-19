@@ -119,3 +119,4 @@
 - 20 ธ.ค. คุณเป้เพิ่ม: ซ่อน bubble บนหัวตอนคุย + รูปหันเข้ากลาง (Claudy จัดทิศ 36 รูป) → ส่งเข้า Toby TK3 รอบเดียวกัน
 - 20 ธ.ค. Toby TK3 เสร็จ 1057fed6+97377b22 (3442/0) กรอบ B + ซ่อน bubble + flip · Claudy ดูภาพผ่าน · Dale merge briefs/2026-12-20-avegee-tk3-merge-dale.md
 - 20 ธ.ค. คุณเป้ตัดสิน: ไอคอนบนแผนที่ (📜 ❗ 💬) เก็บไว้ตอนคุย ไม่ซ่อน
+- 20 ธ.ค. Dale TK3 PASS merged main 1e36862b (3442/0) · worktree/branch tk3 ลบแล้ว · คิว Claude ว่าง: รอคุณเป้ตรวจในเกม + อัด vo-en/vo3
