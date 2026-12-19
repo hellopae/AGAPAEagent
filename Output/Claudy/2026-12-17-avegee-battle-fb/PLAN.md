@@ -115,3 +115,4 @@
 - 20 ธ.ค. Toby VO1b f2c89bcc (3437/0) ก้อนตรงคุณเป้ · hurt-B ไม่ต้องเร่งแล้ว · VOICE_VER=vo1b · Dale merge
 - 20 ธ.ค. Codex TK3 เสร็จ wt 20261219T171048Z-048048c2 commit 402410c8 · 3 แบบ A กนกคู่ / B ประจำยามแดงชาด / C นาคแกะสลัก · Claudy ตรวจผ่าน ส่งคุณเป้เลือก (Output/Review/talk-frame/)
 - 20 ธ.ค. Dale VO1b PASS merged main eef91df7 (3437/0) · รอคุณเป้เลือกกรอบ TK3 A/B/C
+- 20 ธ.ค. คุณเป้เลือกกรอบ B → Toby TK3 เสียบ briefs/2026-12-20-avegee-tk3-talk-frame-b-toby.md
