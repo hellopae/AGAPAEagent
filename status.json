@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:46:52.595Z",
+  "updatedAt": "2026-12-19T10:47:04.806Z",
   "agents": [
     {
       "id": "claudy",
@@ -281,9 +281,9 @@
       "status": "done",
       "task": "Dale merge PF1b profiles",
       "report": {
-        "when": "02:54",
-        "title": "Dale review+merge FXO1+PT1",
-        "body": "งาน FXO1 + PT1 จบแล้ว และส่งรายงานให้ผู้เรียกไปแล้ว ผลที่ส่งคือ PASS และ merge เข้า AVEGEE main ที่ `a0457ba8`\n\nการแจ้งเตือนนี้มาจากคำสั่ง `sleep` ที่ผมรอเทสต์ ไม่ใช่งานใหม่ ผมไม่ต้องทำอะไรเพิ่ม"
+        "when": "17:47",
+        "title": "Dale merge PF1b profiles",
+        "body": "The report has already gone to the caller, and nothing else is pending. That last notification only said a `sleep`/`tail` check I'd started earlier had finished. The merge, the cache-bust and the push are all done, as in my report."
       }
     },
     {
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby HY1 hypnosis TsubuNova retry",
+      "status": "working",
+      "task": "Toby TK1 talk portrait system",
       "report": {
         "when": "11:01",
         "title": "Toby FL1 balance28b flake",
