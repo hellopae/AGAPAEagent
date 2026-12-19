@@ -92,3 +92,4 @@
 - 19 ธ.ค. Dale merge PF1b → AVEGEE main 2881b9dc + cache-bust CATALOG_VERSION -pf1b b309652c (3411/0) · Toby TK1 เริ่มแล้ว
 - 19 ธ.ค. 17:43 PF1c เสร็จ (wt 20261219T103601Z-61c8ae2b commit 897d576b) Claudy ตรวจผ่าน ยอดชฎาสูงแล้ว · โปรไฟล์โซเชียลคัดลอกทับ Output/Review/social/ · รอคุณเป้ OK → Dale merge **เฉพาะ** img/hero-yama-profile.webp + art-src/yama-profile-pf1b/th-1024.png (branch ฐานก่อน PF1b ชนไฟล์ไบนารี · ไม่เอา art-src/promo/social 40MB เข้า main) + bump CATALOG_VERSION -pf1c · Codex PT2 กำลังวาด
 - 19 ธ.ค. 17:51 PT2 เสร็จ (wt 20261219T104335Z-3dfa83ee commit 89be1078) img/talk/ 10 ไฟล์ 640×960 · Claudy ตรวจผ่าน on-model ทุกตัว · ตอน merge: Toby TK1 แปลงยามา/นิราเองชื่อเดียวกัน → ใช้ของ PT2 หรือของ Toby อย่างใดอย่างหนึ่ง (ชนไบนารี)
+- 19 ธ.ค. คุณเป้ส่งเสียง VO1 (input/vo1/Yama fight.m4a 16 ประโยค แก้บท 9 ประโยค — บันทึกท้าย Output/Rae/2026-12-17-vo1-yama-script.md) · ใบงาน Toby **VO1-wire** briefs/2026-12-19-avegee-vo1-wire-toby.md คิวหลัง TK1
