@@ -99,3 +99,4 @@
 - 19 ธ.ค. คุณเป้: ไม่พากย์บทคุยบนแผนที่/ในอาคาร (บทเยอะ ไฟล์หนัก) — พากย์แค่ศึก + สอบสวน
 - 19 ธ.ค. Toby TK1 เสร็จ (toby/tk1-talk-portrait 08d99980, 3421/0) Claudy ดูภาพ: ใช้ได้ กล่องโปร่งเห็น HUD ทะลุ → แก้ตอน merge · ตัดสิน: นิรายังเปิดโต๊ะทีม · คุณเป้: เสียงตอนคุยยังไม่ต้อง · ถัดไป Dale รีวิว+merge TK1+PT2 (briefs/2026-12-19-avegee-tk1-pt2-merge-dale.md) → Rae VO-EN+VO3 → Reese → Toby VO1-wire
 - 19 ธ.ค. คุณเป้: "เพิ่มงานรูปครึ่งตัวของตัวละครต่างๆ เข้าคิว" → Codex PT3 บูรพา / PT4 ปัจฉิม / PT5 ไซเบอร์ (ยามา×2 นิรา×2 ทัณฑ์ เพลิง กานต์ บุญ ดำ ยาม คนงาน · PT3 แถมคนงานโซน 1) queue-1219-pt345.py · หลังเสร็จ: ต้องผูก worker kind → worker-<zone> ใน talk-portraits.js (งานโค้ดเล็ก รวมรอบ merge ถัดไป)
+- 19 ธ.ค. คุณเป้ OK PF1c (ชฎาโซน 1) → Dale merge เฉพาะ 2 ไฟล์ + CATALOG -pf1c (briefs/2026-12-19-avegee-pf1c-merge-dale.md) คิวต่อจาก Dale TK1+PT2 · โปรไฟล์โซเชียลใช้ไฟล์ใน Output/Review/social/ (PF1c)
