@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:19:38.918Z",
+  "updatedAt": "2026-12-19T16:19:55.023Z",
   "agents": [
     {
       "id": "claudy",
@@ -310,7 +310,7 @@
       "report": {
         "when": "23:19",
         "title": "Toby TK2 talk over team HUD",
-        "body": "รอบเพิ่มนี้ทำเสร็จแล้ว แต่รายงานของรอบนี้ส่งไม่ถึงผู้เรียก เพราะระบบรับรายงานได้ฉบับเดียวและฉบับแรกส่งไปแล้ว\n\n**Commit:** `f5a7fc87` บน `toby/tk2-over-hud` (ต่อจาก `0a559140`) ที่ `/Users/agapae/agapae-work/AVEGEE-tk2` ยังไม่ merge main และไม่ deploy\n\n**element ที่ใส่ inert ตอนคุย** (หรี่ค่าเดียวกัน คืนค่าตอน destroy)\n- รายการอยู่ใน `TALK_UNDER_HUD` ของ `src/talk-box.js` คือ `#team-hud, .hud-bottom-left, .map-controls, #town-action, .fabs`\n- ไม่ใส่ inert: แถบบน, ปุ่มพัก/ตั้งค่าขวาบน, มินิแมพ\n- ผมไม่ได้เพิ่ม quest-tracker กับ coach เพราะไม่อยู่ใต้รูปหรือกล่องคุย\n\n**ผลเทสต์**\n- `node --test tests/*.test.mjs`: pass 3437, fail 0\n- `scripts/tk2-evidence.py` ที่ 1920x1080 ผ่านทั้งหมด ในเมืองโซน 1 (ทัณฑ์, ผู้คุม, อสูรผู้ช่วย) และโซนเอเชีย\n- รอบอสูรผู้ช่วย ข้ามการคลิกกระเป๋าเพราะคนงานเดินออกจนกล่อ …"
+        "body": "รอบเพิ่ม HUD ซ้ายล่างทำเสร็จแล้ว และผมรันตรวจจริงแล้ว ยังไม่ merge main และไม่ deploy\n\n**Commit ล่าสุด:** `f5a7fc87` บน branch `toby/tk2-over-hud` (ต่อจาก `0a559140`) อยู่ที่ `/Users/agapae/agapae-work/AVEGEE-tk2`\n\n**ผลเทสต์**\n- `node --test tests/*.test.mjs`: pass 3437, fail 0\n- `scripts/tk2-evidence.py` ที่ 1920x1080 ผ่านทั้งหมด ในเมืองโซน 1 (ทัณฑ์, ผู้คุม, อสูรผู้ช่วย) และโซนเอเชีย\n- การคลิกกระเป๋าระหว่างคุยไม่เปิด dialog และหลังปิดคุยกระเป๋ากดเปิดได้ปกติ\n- รอบอสูรผู้ช่วย ข้ามการคลิกกระเป๋า เพราะคนงานเดินออกจนกล่องคุยปิดเองก่อนคลิก\n\n**element ที่ใส่ inert ตอนคุย** (หรี่ด้วย brightness .45 saturate .6 เหมือนเดิม คืนค่าตอน destroy)\n- `#team-hud` วงทีมและปุ่มจัดทีม\n- `.hud-bottom-left` การ์ดยามา วงพลัง สมุด กระเป๋า\n- `.map-controls` ปุ่มเปิดศาล/พักพิจารณาคดี\n- `#town-action` ปุ่ม action ที …"
       }
     },
     {
