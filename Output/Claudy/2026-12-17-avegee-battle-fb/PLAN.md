@@ -84,3 +84,4 @@
 - 19 ธ.ค. — คุณเป้: รูปเก่าใช้ได้ไหม ไม่ได้ก็วาดตัวอย่าง → Claudy ลองขยายรูปเก่า 512 = พิกเซลหนาสไตล์เก่าแตก ใช้ไม่ได้ → Codex PT1 วาดตัวอย่างยามา+นิรา 2 สีหน้า + mock หน้าจอ (briefs/2026-12-19-avegee-pt1-talk-portrait-sample-codex.md) ผล Output/Review/talk-portrait/
 - 19 ธ.ค. VO2 บทตัดสิน: Rae เสร็จ → Claudy ตัดกลุ่มหอส่องกรรม + Lokantara Hell → Reese FIX LIST 4 ข้อ (อังกฤษ) Claudy แก้เอง จบ · ไฟล์ Output/Rae/2026-12-19-vo2-yama-verdict-script.md · รอคุณเป้อัดใส่ input/vo2/th + en
 - 19 ธ.ค. 14:40 PT1 Codex เสร็จ (wt 20261219T073424Z-aaeae699) Claudy ตรวจผ่าน: ยามา/นิรา 2 สีหน้า สไตล์ตรงแบนเนอร์ + mock 3 ภาพ · Output/Review/talk-portrait/ · รอคุณเป้ตัดสินใจทำระบบจริง
+- 19 ธ.ค. PT1b เริ่ม: คุณเป้ให้ยามาตรงตัวเดิมในเกม (ผิวแดงเข้ม หน้าสุภาพ กอดหนังสือแนบอก) + ภาพตอนคุยสูงครึ่งจอ · ใบงาน briefs/2026-12-19-avegee-pt1b-talk-portrait-fix-codex.md
