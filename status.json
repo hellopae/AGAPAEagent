@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:09:09.824Z",
+  "updatedAt": "2026-12-20T13:26:03.815Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,12 +278,12 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale review merge FB5 C3",
       "report": {
-        "when": "19:51",
-        "title": "Dale review merge FB5 C1+C2",
-        "body": "PASS — merge และ push เสร็จ ทดสอบผ่าน ภาพครบ 4 ข้อ\n\n**main commit ใหม่:** `ecd4883517fe7a27bd3590e612d1418a421bbacc` (merge commit ของ `9f1a751b` ซึ่งมี C1 `45c51897` อยู่ข้างใต้) push origin แล้ว `git status` สะอาด\n- tree ตรงกับ `9f1a751b` ทุกไบต์ ไม่ได้ rebase และไม่ได้แตะ worktree หรือ branch `codex/*` ของ Codex\n- 8942 เสิร์ฟ main ใหม่แล้ว จาก `/Users/agapae/agapae-work/AVEGEE` (PID 45678, ตอบ 200) ก่อนหน้านี้ไม่มีอะไรฟังพอร์ต 8942 ให้กด Cmd+Shift+R\n\n**ผลรีวิว diff `1e36862b..9f1a751b`**\n- 29 ไฟล์ ไม่มีของนอกขอบเขต ไม่มี `output/`, `art-src/` หรือ `docs/` หลุดเข้า git\n- `IMAGE_REVISIONS` มี `krajok-magic-mirror` = `fb5c2` ถูกต้อง\n- cache id ใน `index.html` ปรับครบตามบันทึกของ Codex\n\n**ผลเทสต์ (fail 0)**\n- full.log ของ Codex บน commit เดียวกัน: 3455 pass / 0 fail\n- ผมไม่ได้รันชุดเต็มเอง  …"
+        "when": "20:26",
+        "title": "Dale review merge FB5 C3",
+        "body": "PASS\n\n**Merge:** FB5 C3 merge แล้ว และ push แล้ว main ใหม่คือ `f79144f3` (`ecd48835..f79144f3`) เป็น merge commit ของ `c09279c4`. `git status` สะอาด ตรงกับ origin/main. ไม่ได้แตะ worktree หรือ branch ของ Codex.\n\n**รีวิว diff `ecd48835..c09279c4`** (6 ไฟล์ C3 เท่านั้น ไม่มี `output/` หลุดเข้า git):\n- ที่กัน HP บอสขั้นต่ำ 2 อยู่ใน branch `th && zoneEvent` ของ trigger 25% เท่านั้น จึงไม่รั่วไปศึกอื่น.\n- `hitYomathatWithFlame` เรียกซ้ำไม่ได้ เพราะเช็ค `flameHit` กับ `breachFinale==='ready'`.\n- ธง `goldenBell` ตั้งเฉพาะท่า guard ของผู้ช่วย และ `grantProtection` ครั้งอื่นล้างธง. ท่ายมทัต `guardTeam` ยังใช้ `defending` เดิม ไม่กระทบ.\n- cache id ถูกต้อง (`lamp.css?v=owner-bag-v2-fb5c3`, `game.js` มี `fb5c3`).\n- ไม่มีของนอกขอบเขต.\n\n**เทสต์:** รัน full suite บนผล merge `f79144f3`: **3460 pass / 0 fa …"
       }
     },
     {

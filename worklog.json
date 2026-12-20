@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T13:07:37.473Z",
+  "updatedAt": "2026-12-20T13:26:03.815Z",
   "entries": [
+    {
+      "id": "wl-261220-dale-q33c",
+      "datetime": "2026-12-20T13:26:03Z",
+      "displayDate": "20 ธ.ค. 2569",
+      "displayTime": "20:26",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale review merge FB5 C3",
+      "summary": "PASS\n\n**Merge:** FB5 C3 merge แล้ว และ push แล้ว main ใหม่คือ `f79144f3` (`ecd48835..f79144f3`) เป็น merge commit ของ `c09279c4`. `git status` สะอาด ตรงกับ origin/main. ไม่ได้แตะ worktree หรือ branch ของ Codex.\n\n**รีวิว diff `ecd48835..c09279c4`** (6 ไฟล์ C3 เท่านั้น ไม่มี `output/` หลุดเข้า git):\n-"
+    },
     {
       "id": "wl-261220-reese-2dfl",
       "datetime": "2026-12-20T13:07:37Z",
