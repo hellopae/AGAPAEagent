@@ -28,6 +28,7 @@
 | A3 | Astra (อ่าน) | RW2 · RW3 | แผน event โอโรจิ→ซูซาโนโอะ→ดาบคุซานางิ (โซน 2) + ระบบของที่ระลึก 7 ชิ้น (ขายพ่อค้านรก / ชั้นวางศาลาน้ำชา) | briefs/2026-12-20-avegee-fb5-a3-orochi-souvenir-plan-astra.md |
 | S1 | Codex → Dale | RW3 | ของที่ระลึก 7 ชิ้น + ขายพ่อค้านรก + แท็บ "ของที่ระลึก" ในกระเป๋า (คุณเป้เปลี่ยนจากชั้นวางศาลาน้ำชา 20 ธ.ค.) | briefs/2026-12-20-avegee-fb5-s1-souvenirs-codex.md |
 | R1 | Rae → Reese | RW2 · RW3 | บทคดีโอโรจิ+ซูซาโนโอะ+คุซานางิ และข้อความของที่ระลึก TH/EN ตามแผน A3 | briefs/2026-12-20-avegee-fb5-rw23-script-rae.md |
+| B1 | Toby → Dale | BV1a BV1b BV2 BV3 BV4 | เสียงพากย์ศึก + ชื่อท่าประสานพิพากษา + anim ลูกไฟท่าไม้ตาย + พุ่งชนเพลิง + จังหวะโดนตี | briefs/2026-12-20-avegee-fb5-b1-battle-voice-anim-toby.md |
 | K1 | Codex → Dale | RW2 | event โอโรจิ คดี 9 โซน 2 + ศึก + ดาบคุซานางิ (+11%/คริ+3) + สำนวนย้อนหลังเซฟเก่า + ภาพ 30 ไฟล์ (หลัง R1) | briefs/2026-12-20-avegee-fb5-k1-orochi-kusanagi-codex.md |
 ## งานค้างเก่า (จาก PLAN 17 ธ.ค. 2026-12-17-avegee-battle-fb)
 | รหัส | สถานะ | เรื่อง |
@@ -53,3 +54,4 @@
 - 20 ธ.ค. Reese PASS บท RW2/RW3 (แก้เอง 5 จุด: ชื่ออาเมะโนะมุราคุโมะมาจาก Nihon Shoki ไม่ใช่ Kojiki, โฮซูกิ ฯลฯ · ประเจียดห้ามวาดบนพื้น) → เขียนใบงาน S1 + K1 แล้ว chain B จะหยิบเองหลัง W2
 - 20 ธ.ค. คุณเป้เลือก: ของที่ระลึกโชว์ในแท็บกระเป๋ายามา ไม่ทำชั้นวางศาลาน้ำชา → แก้ใบงาน S1 แล้ว
 - 20 ธ.ค. Dale PASS merge C3 → AVEGEE main f79144f3 · full suite 3460/0 บนผล merge · ภาพ Output/Review/fb5/c3/
+- 20 ธ.ค. 23:40 คุณเป้ส่งคลิปศึก → BV1a/b BV2 BV3 BV4 → Toby B1 (branch toby/fb5-b1) briefs/2026-12-20-avegee-fb5-b1-battle-voice-anim-toby.md

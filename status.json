@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:26:03.815Z",
+  "updatedAt": "2026-12-20T17:00:24.600Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby TK3 install frame B",
+      "status": "working",
+      "task": "Toby FB5-B1 battle voice/anim",
       "report": {
         "when": "23:19",
         "title": "Toby TK2 talk over team HUD",
