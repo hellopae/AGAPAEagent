@@ -39,4 +39,6 @@ placeholder จาก `scripts/build-*-placeholders.py` พื้นหลัง
 - ข้อความที่คุณเป้ขีดแก้บนภาพ: crop ภาพเต็มความละเอียดตรงจุดนั้นแล้วอ่าน ถอดลงใน owner-comments.md แบบตรงตัว
 - คิวหลายใบ: ใช้ chain แบบ `Output/Codex/runs/queue-1215-fb4.sh` (ต่อ worktree กันทีละ run) · ใบงานที่รอผลจากคนอื่น (เช่น Astra) ให้ทำสคริปต์ `wait-…-then-….sh` รอ chain จบ แล้วค่อยรันต่อบน worktree สุดท้าย
 - คุณเป้สั่ง "กันเครื่อง sleep" → `nohup caffeinate -ims -w <pid ของ queue/wait script> & disown` (จบเองเมื่อคิวจบ)
+- (20 ธ.ค. FB5) `Output/Codex/runs/` ถูก gitignore — ถ้าใส่สคริปต์คิวใน `git add ... && git commit` คำสั่ง add ล้มทั้งชุด commit ไม่เกิดแบบเงียบ → add เฉพาะ PLAN/owner-comments/briefs แล้วเช็ก `git log -1`
+- (20 ธ.ค. FB5) ใบงานที่ต้องรอผล Astra (เช่น W1) ใส่ต่อท้าย chain ได้เลย: ในลูปให้รอไฟล์ใบงานโผล่ (`for i in $(seq 1 180); do [ -f "$brief" ] && break; sleep 60; done`) ไม่ต้องทำสคริปต์ wait แยก · Astra ที่ `nohup … & disown` ไม่แจ้งเตือน → เปิด Bash `run_in_background` วนรอ `pgrep` ของ run นั้นจบ เพื่อให้ถูกปลุกมาเขียนใบงานต่อ
 - เทสต์เต็มชุด AVEGEE (~20 นาที) รันพร้อม Codex/Astra แล้ว `balance28b` ค้าง CPU 100% เกินชั่วโมง → ตอนเครื่องมีงานอื่น ใช้ full.log ของ Codex บน commit เดียวกัน + เทสต์เจาะจงที่ handoff ระบุแทน
