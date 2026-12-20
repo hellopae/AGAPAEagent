@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:01:05.035Z",
+  "updatedAt": "2026-12-20T13:07:37.473Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,12 +69,12 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Reese fact-check RW2/RW3 script",
       "report": {
-        "when": "22:02",
-        "title": "Reese fact-check frontier weapons",
-        "body": "Fact-check: FIX LIST (VERIFIED/UNVERIFIED ตามรายงาน Output/Reese/2026-10-09-avegee-frontier-weapons-factcheck.md)\n\nผมยังไม่ได้เปิดหัวข้อ 9 ของการ์ด Minnie จึงยืนยันไม่ได้ว่า Claudy ใส่ข้อแก้ครบและถูกต้องหรือไม่ ส่วนท้ายของข้อความที่ขอ (\"Claudy ใส่ข้อแก้ลงหัวข้อ 9 ของการ์ด Minnie แล้ว\") เป็นคำบอกของ Claudy ไม่ใช่ผลที่ผมตรวจ ผมเลยไม่ใส่ไว้ในบรรทัดข้างบน\n\nข้อที่ต้องมีในหัวข้อ 9 เพื่อให้ครบตามรายงาน:\n- ข้อ 1-2 ต้องเข้า prompt วาดโซน 1\n- ข้อ 3-8 เป็นการแก้ถ้อยคำ\n- ข้อ 21 (ชื่อวาลดริก) และข้อ 23 (ชื่ออาวุธชนชื่อเดิมใน repo) ยังตรวจไม่ครบ ต้องค้นต่อ"
+        "when": "20:07",
+        "title": "Reese fact-check RW2/RW3 script",
+        "body": "**PASS** (หลังแก้เอง 5 จุดในไฟล์ RW2) · โหมด build รอบเดียว · ครอบทั้ง RW2 และ RW3\n\nผลเต็มอยู่ท้ายไฟล์ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw2-orochi-kusanagi-script.md` หัวข้อ `## Reese fact-check 20 ธ.ค.` ไม่ได้แก้ RW3 (`/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw3-souvenir-text.md`)\n\n**ข้อที่ผิดจริง (แก้แล้ว):** Rae ระบุว่าชื่อเดิม \"อาเมะโนะมุราคุโมะ\" และชื่อ \"คุซานางิ\" มาทีหลังเป็นตำนานจาก Kojiki ซึ่งผิด\n- Kojiki เรียกดาบว่า คุซานางิ (草那藝之大刀) ตั้งแต่ตอนพบ ชื่อเดิมคือ ทสึมูการิ และไม่มีชื่ออาเมะโนะมุราคุโมะ\n- ชื่ออาเมะโนะมุราคุโมะและการเปลี่ยนเป็นคุซานางิในสมัยยามาโตะทาเครุมาจาก Nihon Shoki บันทึกประกอบ (一書) เท่านั้น\n- เนื้อบทฉากมอบดาบไม่ผิด เพราะซูซาโนโอะไม่ระบุว่าใครตั้งชื่อ จึงคงไว้ แก้เฉพาะป้ายที่มา\n\n**แก้เองใ …"
       }
     },
     {
