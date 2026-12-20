@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T12:51:09.615Z",
+  "updatedAt": "2026-12-20T13:00:46.939Z",
   "entries": [
+    {
+      "id": "wl-261220-rae-tknv",
+      "datetime": "2026-12-20T13:00:46Z",
+      "displayDate": "20 ธ.ค. 2569",
+      "displayTime": "20:00",
+      "agent": "rae",
+      "agentName": "Rae",
+      "agentImg": "avatars/Rae.png",
+      "pipeline": "design",
+      "status": "done",
+      "title": "Rae RW2/RW3 script TH/EN",
+      "summary": "เขียนครบทั้ง 2 ไฟล์แล้ว ทั้งสองฉบับเป็นร่างที่ยังไม่ผ่าน Reese\n\n**พาธ**\n- `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw2-orochi-kusanagi-script.md`\n- `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw3-souvenir-text.md`\n\n**จำนวน**\n- RW2 มี"
+    },
     {
       "id": "wl-261220-dale-h775",
       "datetime": "2026-12-20T12:51:09Z",
