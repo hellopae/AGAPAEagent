@@ -56,3 +56,4 @@
 - 20 ธ.ค. Dale PASS merge C3 → AVEGEE main f79144f3 · full suite 3460/0 บนผล merge · ภาพ Output/Review/fb5/c3/
 - 20 ธ.ค. 23:40 คุณเป้ส่งคลิปศึก → BV1a/b BV2 BV3 BV4 → Toby B1 (branch toby/fb5-b1) briefs/2026-12-20-avegee-fb5-b1-battle-voice-anim-toby.md
 - 21 ธ.ค. คุณเป้อัดเสียง: ไทย ประสานพิพากษา (→ B1 team-name) · ยามาอังกฤษ 17 · เสียงชื่อท่ายมทูต/ผู้ช่วยชาย ไทย 17 + อังกฤษ 17 → ใบงาน Toby VO2 (ต่อจาก toby/fb5-b1) briefs/2026-12-21-avegee-vo2-en-yama-helper-skill-voice-toby.md
+- 21 ธ.ค. 01:35 คิว Codex A+B จบครบ ready_for_review ทั้ง 12 (C4 4c7ddaaa · C5 071acbe5 · C6 6c4e3b7d · C7 2acec61b · C8 f4707eff · W1 16437248 · W2 7d82ffd3 · S1 4e3a3e11 · K1 7cf771f1) — รอ Claudy ตรวจหลักฐาน (S1/K1 เร็วผิดสังเกต ต้องเช็คว่าภาพครบ) · caffeinate 8 ชม.
