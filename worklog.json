@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T19:02:06.213Z",
+  "updatedAt": "2026-12-20T19:44:35.989Z",
   "entries": [
+    {
+      "id": "wl-261220-dale-8vx3",
+      "datetime": "2026-12-20T19:44:35Z",
+      "displayDate": "21 ธ.ค. 2569",
+      "displayTime": "02:44",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale FB5 merge2 C4-K1 + B1",
+      "summary": "**PASS** — merge และ push ครบทั้ง 10 งาน เทสต์เต็มผ่าน 3552 ข้อ fail 0\n\n**commit main ใหม่ (push แล้ว `f79144f3..45dfc7e1`)**\n- `b83f2afd` merge สาย Codex C4→K1 (9 commit ผ่านหมด ไม่มี conflict)\n- `45dfc7e1` merge `toby/fb5-b1` (**HEAD ปัจจุบัน**) — 8942 เสิร์ฟ main ใหม่แล้ว ตรวจพบ tag `fb5b1` ใน in"
+    },
     {
       "id": "wl-261220-toby-q8hy",
       "datetime": "2026-12-20T19:02:06Z",

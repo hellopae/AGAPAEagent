@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:03:52.686Z",
+  "updatedAt": "2026-12-20T19:44:35.989Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,12 +278,12 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale FB5 merge2 C4-K1 + B1",
       "report": {
-        "when": "20:26",
-        "title": "Dale review merge FB5 C3",
-        "body": "PASS\n\n**Merge:** FB5 C3 merge แล้ว และ push แล้ว main ใหม่คือ `f79144f3` (`ecd48835..f79144f3`) เป็น merge commit ของ `c09279c4`. `git status` สะอาด ตรงกับ origin/main. ไม่ได้แตะ worktree หรือ branch ของ Codex.\n\n**รีวิว diff `ecd48835..c09279c4`** (6 ไฟล์ C3 เท่านั้น ไม่มี `output/` หลุดเข้า git):\n- ที่กัน HP บอสขั้นต่ำ 2 อยู่ใน branch `th && zoneEvent` ของ trigger 25% เท่านั้น จึงไม่รั่วไปศึกอื่น.\n- `hitYomathatWithFlame` เรียกซ้ำไม่ได้ เพราะเช็ค `flameHit` กับ `breachFinale==='ready'`.\n- ธง `goldenBell` ตั้งเฉพาะท่า guard ของผู้ช่วย และ `grantProtection` ครั้งอื่นล้างธง. ท่ายมทัต `guardTeam` ยังใช้ `defending` เดิม ไม่กระทบ.\n- cache id ถูกต้อง (`lamp.css?v=owner-bag-v2-fb5c3`, `game.js` มี `fb5c3`).\n- ไม่มีของนอกขอบเขต.\n\n**เทสต์:** รัน full suite บนผล merge `f79144f3`: **3460 pass / 0 fa …"
+        "when": "02:44",
+        "title": "Dale FB5 merge2 C4-K1 + B1",
+        "body": "**PASS** — merge และ push ครบทั้ง 10 งาน เทสต์เต็มผ่าน 3552 ข้อ fail 0\n\n**commit main ใหม่ (push แล้ว `f79144f3..45dfc7e1`)**\n- `b83f2afd` merge สาย Codex C4→K1 (9 commit ผ่านหมด ไม่มี conflict)\n- `45dfc7e1` merge `toby/fb5-b1` (**HEAD ปัจจุบัน**) — 8942 เสิร์ฟ main ใหม่แล้ว ตรวจพบ tag `fb5b1` ใน index.html\n\n**conflict ตอน merge B1 (2 ไฟล์ แก้แล้ว)**\n- `index.html`: import map ชนกัน 3 จุด ผมเอาฝั่ง Codex เป็นฐานแล้วเติม `-fb5b1`\n- `src/ui.js` บรรทัด ~4818: รวม `castFireReady(..., g.weapons?.equipped)` ของ Codex กับ `rushOpt` ของ Toby\n\n**เทสต์**\n- รอบแรกบนผล merge fail 3 ข้อ (CB1, FB5-B1, FN1) เพราะผมใส่ `-fb5b1` ต่อท้าย `-cb1` ที่ถูกคือ `-fb5b1-cb1` แก้แล้วรันเต็มใหม่\n- รอบสุดท้าย: **3552 ผ่าน / 0 fail / 0 skip / 0 cancel** (592 วินาที) ทำหลังแก้ tag ซึ่งเป็นการแก้ครั้งสุดท้าย\n- ตรวจด้วย C …"
       }
     },
     {
