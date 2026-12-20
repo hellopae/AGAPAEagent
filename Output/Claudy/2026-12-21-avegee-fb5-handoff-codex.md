@@ -1,0 +1,41 @@
+# HANDOFF Claude → Codex: AVEGEE FB5 (สถานะ 21 ธ.ค. 2569 01:45)
+
+> คุณเป้สั่ง: ถ้า Claude weekly ใกล้หมด ให้ Codex ทำต่อจากเอกสารนี้ · Claude อัปเดตไฟล์นี้ทุกครั้งที่งานขยับ
+> แผนเต็ม + log: `Output/Claudy/2026-12-20-avegee-fb5/PLAN.md` · คำคุณเป้ตรงตัว: `Output/Claudy/2026-12-20-avegee-fb5/owner-comments.md` · ใบงาน: `Output/Claudy/briefs/2026-12-2*-avegee-fb5-*.md`
+
+## สถานะ main
+- AVEGEE main = `f79144f3` (C1+C2+C3 merge แล้ว, Dale ตรวจในเบราว์เซอร์ + เทสต์เต็ม 3460/0) · 8942 เสิร์ฟ main
+
+## ค้าง 1: Codex สาย A+B ทำเสร็จ รอตรวจ+merge (เป็นสายตรง — commit สุดท้ายมีทุกงานข้างใต้)
+| ลำดับ | งาน | commit | ใบงาน |
+|---|---|---|---|
+| C4 | แสงกระจกวิเศษ | 4c7ddaaa | c4-krajok-mirror-light |
+| C5 | ขอบขาวศัตรู | 071acbe5 | c5-enemy-white-fringe |
+| C6 | วาดคัตซีนใหม่ EV2/EV16 | 6c4e3b7d | c6-cutscene-redraw |
+| C7 | walk mask ดงต้นงิ้ว | 2acec61b | c7-ngiw-walk |
+| C8 | audit ท่าเดิน (→ walk-audit.md) | f4707eff | c8-walk-anim-audit |
+| W1 | ดาบฟ้าฟื้น | 16437248 | w1-fafuen-weapon |
+| W2 | ดาบเงาลวง + แสงพิทักษ์ | 7d82ffd3 | w2-loki-lumen-swords |
+| S1 | ของที่ระลึก 7 ชิ้น + ขาย + **แท็บในกระเป๋า** (ไม่ใช่ชั้นวางศาลาน้ำชา) | 4e3a3e11 | s1-souvenirs |
+| K1 | คดีโอโรจิ + ดาบคุซานางิ | 7cf771f1 | k1-orochi-kusanagi |
+- worktree สุดท้าย (มีครบ): `/Users/agapae/agapae-work/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/.codex-worktrees/20261220T154534Z-500856c0`
+- หลักฐานแต่ละงาน: `<worktree ของงานนั้น>/output/coordination/2026-12-20-fb5/FB5-<รหัส>/NOTES.md` (worktree แต่ละงานดูใน `Output/Codex/runs/queue-1220-fb5*.log`)
+- ⚠️ S1 (18 นาที) / K1 (36 นาที) เร็วผิดปกติ — K1 ต้องมีภาพใหม่ ~30 ไฟล์ · ตรวจว่าภาพเป็นงานวาดจริงไม่ใช่ placeholder (สี placeholder ดู skill owner-feedback-intake) ก่อน merge
+- **วิธี merge**: ตรวจหลักฐานทีละงาน → merge เป็นช่วง (เช่น C4–C8, W1–W2, S1, K1) ด้วย merge commit ของ commit ท้ายช่วง · เทสต์เต็ม `node --test --test-concurrency=6 tests/*.test.mjs` fail 0 · ตรวจเบราว์เซอร์พอร์ตชั่วคราว (ไม่ใช่ 8942) · ห้ามลบ worktree จนคุณเป้ดูในเกม
+
+## ค้าง 2: Toby (Claude) B1 — กำลังทำ
+- ใบงาน `briefs/2026-12-20-avegee-fb5-b1-battle-voice-anim-toby.md` · branch `toby/fb5-b1` (ยังไม่ merge)
+- BV1a เสียงฟัน/โดนตีได้ยินน้อย · BV1b "ประสานพิพากษา" (ไฟล์คุณเป้ `Output/Claudy/2026-12-17-avegee-battle-fb/input/vo1/ประสานพิพากษา.m4a`) · BV2 anim ลูกไฟท่าไม้ตาย · BV3 พุ่งชนเพลิงต้องชนถึงตัว · BV4 ท่าโดนตีต้องขึ้นตอน impact
+- ถ้า Claude หมดก่อน B1 เสร็จ: ดู commit บน `toby/fb5-b1` + `Output/Toby/2026-12-20-fb5-b1*.md` แล้วทำส่วนที่เหลือต่อ
+
+## ค้าง 3: VO2 (ยังไม่เริ่ม — ต่อจาก toby/fb5-b1)
+- ใบงาน `briefs/2026-12-21-avegee-vo2-en-yama-helper-skill-voice-toby.md` (ทำแทน Toby ได้ตามใบงานเดิม)
+- เสียงยามาอังกฤษ 17 + ชื่อท่ายมทูต/ผู้ช่วยชาย ไทย 17 + อังกฤษ 17 + **เปลี่ยนชื่อท่า 7 ท่า** ตามตารางคุณเป้ในใบงาน · ตัวละครหญิงคุณเป้จะทำเสียง AI ส่งมาทีหลัง (ช่องเงียบไม่ error)
+
+## ค้าง 4: งานต่อจาก C8 / ข้อสังเกต
+- ภาพท่าเดินที่ขาด (จาก walk-audit.md ของ C8) → ใบงานวาด
+- รูปกล่องคุยลุงแจว + พ่อค้าควันทอง (ยังใช้ fallback) · ฉากกานต์ในกล่องคุย ยามา/กานต์หันออกจากกัน
+- ยามาในหน้าโปรไฟล์กว้าง ~77% กรอบ (คุณเป้ยังไม่ได้สั่งเพิ่ม)
+
+## งานค้างเก่า
+O1 คุณเป้ตรวจในเกม/อัดเสียง · O2 ตัดสิน FXO1/RM1/สกินอาวุธ/LT1 · O3 IMG-CB cache ตอน deploy · O4 แพ็ก demo ทำหลังสุด
