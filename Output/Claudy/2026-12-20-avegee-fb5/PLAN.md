@@ -1,0 +1,35 @@
+# แผน FB5 — feedback AVEGEE 20 ธ.ค. 2569
+
+ฐาน: AVEGEE main `1e36862b` (3442/0) · Codex reset 100% · คุณเป้: งานส่วนใหญ่ส่ง Codex / GPT-6.3-Astra
+ต้นฉบับ: `owner-comments.md` · กติกากลางทุกใบ: `briefs/2026-12-20-avegee-fb5-common.md`
+
+## วิธีเดิน
+- **Codex สายเดียว (chain)** ทีละ run ต่อ worktree กัน: C1 → C2 → C3 → C4 → C5 → C6 → C7 → C8 → W1 · โมเดล gpt-6.3-astra (ค่า config) effort high
+  - สคริปต์ `Output/Codex/runs/queue-1220-fb5.sh` · log `queue-1220-fb5.log` · หยุดเองถ้า run ไม่ ready หรือ rate_limited
+- **Astra A1** (อ่านอย่างเดียว) รันขนานตอนนี้ → Claudy เขียนใบงาน W1 จากผล → ต่อท้ายสาย
+- **Claude**: Claudy ตรวจภาพหลักฐานทุก run · Dale รีวิว+merge ทีละช่วง (สายเป็นเส้นตรง merge commit ของขั้นที่ตรวจผ่านเข้า main ได้เลย) · ทีละ 1 งาน
+- ตรวจในเกมที่ 8942 หลัง merge
+
+| ใบงาน | เจ้าของ | รหัส | เนื้องาน | ใบงาน |
+|---|---|---|---|---|
+| C1 | Codex → Dale | MN1a · MN1b · EV1 · EV3 · EV4 · EV6 · EV8 · EV9a · EV13 · EV17 | แก้ข้อความ 8 ฉาก · ตัด popup PHANTOM ซ้ำ · ฉากภาพครึ่งตัวเดี่ยว → กล่องคุยใหม่ | briefs/2026-12-20-avegee-fb5-c1-story-text-talk-codex.md |
+| C2 | Codex → Dale | MP1a · MP1b · MP2 · MP3 · MN2a · MN2b · MN2c · MN2d | ปุ่ม + มินิแมป/ข้อความระลอกชายแดน · กรอบวางอาคาร · คนงานสร้างเอง · หน้าโปรไฟล์พลัง · แปลงไฟล์กระจกใหม่ | briefs/2026-12-20-avegee-fb5-c2-town-ui-build-codex.md |
+| C3 | Codex → Dale | EV12a · EV12b · EV15 | ลบแถบดำข้อความศึก · effect ระฆังทอง · ศึกพุ่งชนเพลิงแทรกคัตซีนยมทัต | briefs/2026-12-20-avegee-fb5-c3-battle-bar-bell-yomathat-codex.md |
+| C4 | Codex → Dale | MP4a · MP4b · MP5a · MP5b · MP5c · MP5d | กระจกวิเศษใหม่ในห้อง+มินิเกม · แสงจากประตูผ่านเลนส์ · มินิเกมเต็มจอ ไม่มียามา | briefs/2026-12-20-avegee-fb5-c4-krajok-mirror-light-codex.md |
+| C5 | Codex → Dale | MP1c | สแกน+ล้างขอบขาว sprite ศัตรูทั้งเกม | briefs/2026-12-20-avegee-fb5-c5-enemy-white-fringe-codex.md |
+| C6 | Codex (วาด) → Dale | EV2 · EV16 | หนุมานขาขาด · แขนถือดาบยมทัต | briefs/2026-12-20-avegee-fb5-c6-cutscene-redraw-codex.md |
+| C7 | Codex → Dale | NG1 | ดงต้นงิ้ว walk/layer/build/cloud | briefs/2026-12-20-avegee-fb5-c7-ngiw-walk-codex.md |
+| C8 | Codex (+วาดยมทัต) → Dale | EV11a · EV11b | ยมทัตเดินลอย · ตรวจท่าเดินทุกตัว → รายการสั่งวาด | briefs/2026-12-20-avegee-fb5-c8-walk-anim-audit-codex.md |
+| A1 | Astra (อ่าน) | EV9b · EV9c · EV10 | แผนดาบฟ้าฟื้น: ข้อมูล/สมดุล/เปลี่ยนดาบ/รายการภาพ/ลำดับจอ | briefs/2026-12-20-avegee-fb5-a1-fafuen-weapon-plan-astra.md |
+| W1 | Codex (โค้ด+วาด) → Dale | EV9b · EV9c · EV10 | ทำตามแผน A1 (เขียนใบงานหลัง A1 จบ) | (รอ A1) |
+
+## งานค้างเก่า (จาก PLAN 17 ธ.ค. 2026-12-17-avegee-battle-fb)
+| รหัส | สถานะ | เรื่อง |
+|---|---|---|
+| O1 | รอคุณเป้ | ตรวจในเกม TK3 (กรอบคุย B) + อัดเสียง vo-en / vo3 / vo2 (บท Output/Rae/) |
+| O2 | รอคุณเป้ตัดสิน | FXO1 effect เยื้องขวาล่าง · RM1 camera.reduced · อาวุธสกินตอนร่ายยังเห็นดาบประจำชุด (เกี่ยวกับ W1 ด้วย) · LT1 เล็งตำแหน่งท่าอื่น |
+| O3 | ทำตอนจะ deploy | IMG-CB ภาพ 35 ไฟล์ทับชื่อเดิมไม่มี ?v= |
+| O4 | งานสุดท้าย | DM-final แพ็ก demo (memory: demo ไว้หลังสุด) |
+
+## บันทึก
+- 20 ธ.ค. คุณเป้ส่ง FB5 (map1–5, menu1–2, e1–e17 ไม่มี e5/e7/e14) + ดงต้นงิ้ว 3 ภาพ → input/ (ignored) · ถอดข้อความครบใน owner-comments.md · แตก 8 ใบ Codex + 1 Astra
