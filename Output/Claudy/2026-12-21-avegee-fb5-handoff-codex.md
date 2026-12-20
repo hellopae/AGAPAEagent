@@ -23,12 +23,12 @@
 - ⚠️ S1 (18 นาที) / K1 (36 นาที) เร็วผิดปกติ — K1 ต้องมีภาพใหม่ ~30 ไฟล์ · ตรวจว่าภาพเป็นงานวาดจริงไม่ใช่ placeholder (สี placeholder ดู skill owner-feedback-intake) ก่อน merge
 - **วิธี merge**: ตรวจหลักฐานทีละงาน → merge เป็นช่วง (เช่น C4–C8, W1–W2, S1, K1) ด้วย merge commit ของ commit ท้ายช่วง · เทสต์เต็ม `node --test --test-concurrency=6 tests/*.test.mjs` fail 0 · ตรวจเบราว์เซอร์พอร์ตชั่วคราว (ไม่ใช่ 8942) · ห้ามลบ worktree จนคุณเป้ดูในเกม
 
-## ค้าง 2: Toby (Claude) B1 — กำลังทำ
+## ค้าง 2: Toby B1 — เสร็จแล้ว (toby/fb5-b1 d8a14918+47cbe756 · 3470/0) · Dale กำลัง merge รวมกับสาย Codex ตามใบงาน briefs/2026-12-21-avegee-fb5-merge2-dale.md (ถ้า Claude หมดกลางทาง Codex ทำใบงานนั้นต่อ · รายงาน Output/Dale/2026-12-21-fb5-merge2.md)
 - ใบงาน `briefs/2026-12-20-avegee-fb5-b1-battle-voice-anim-toby.md` · branch `toby/fb5-b1` (ยังไม่ merge)
 - BV1a เสียงฟัน/โดนตีได้ยินน้อย · BV1b "ประสานพิพากษา" (ไฟล์คุณเป้ `Output/Claudy/2026-12-17-avegee-battle-fb/input/vo1/ประสานพิพากษา.m4a`) · BV2 anim ลูกไฟท่าไม้ตาย · BV3 พุ่งชนเพลิงต้องชนถึงตัว · BV4 ท่าโดนตีต้องขึ้นตอน impact
 - ถ้า Claude หมดก่อน B1 เสร็จ: ดู commit บน `toby/fb5-b1` + `Output/Toby/2026-12-20-fb5-b1*.md` แล้วทำส่วนที่เหลือต่อ
 
-## ค้าง 3: VO2 (ยังไม่เริ่ม — ต่อจาก toby/fb5-b1)
+## ค้าง 3: VO2 — Codex กำลังทำ (เริ่ม 21 ธ.ค. ~02:00 บน worktree ต่อจาก toby/fb5-b1 · log Output/Codex/runs/vo2-launch.log) → เสร็จแล้วต้อง merge ตามหลัง merge2
 - ใบงาน `briefs/2026-12-21-avegee-vo2-en-yama-helper-skill-voice-toby.md` (ทำแทน Toby ได้ตามใบงานเดิม)
 - เสียงยามาอังกฤษ 17 + ชื่อท่ายมทูต/ผู้ช่วยชาย ไทย 17 + อังกฤษ 17 + **เปลี่ยนชื่อท่า 7 ท่า** ตามตารางคุณเป้ในใบงาน · ตัวละครหญิงคุณเป้จะทำเสียง AI ส่งมาทีหลัง (ช่องเงียบไม่ error)
 
