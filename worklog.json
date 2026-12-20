@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T13:26:03.815Z",
+  "updatedAt": "2026-12-20T19:02:06.213Z",
   "entries": [
+    {
+      "id": "wl-261220-toby-q8hy",
+      "datetime": "2026-12-20T19:02:06Z",
+      "displayDate": "21 ธ.ค. 2569",
+      "displayTime": "02:02",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby FB5-B1 battle voice/anim",
+      "summary": "สรุป FB5-B1 (ทำบน branch toby/fb5-b1, worktree /Users/agapae/agapae-work/.toby-worktrees/fb5-b1, ต่อจาก main f79144f3). ยังไม่ merge/push main, ไม่แตะ worktree Codex, worktree สะอาด.\n\nCOMMITS\n- d8a14918  BV1a/BV1b: เสียงยามา + team-name\n- 47cbe756  BV1a/BV2/BV3/BV4: จังหวะแอนิเมชัน + พุ่งชนเพลิง + c"
+    },
     {
       "id": "wl-261220-dale-q33c",
       "datetime": "2026-12-20T13:26:03Z",

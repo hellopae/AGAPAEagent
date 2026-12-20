@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:00:24.600Z",
+  "updatedAt": "2026-12-20T19:02:06.213Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby FB5-B1 battle voice/anim",
       "report": {
-        "when": "23:19",
-        "title": "Toby TK2 talk over team HUD",
-        "body": "รอบเพิ่ม HUD ซ้ายล่างทำเสร็จแล้ว และผมรันตรวจจริงแล้ว ยังไม่ merge main และไม่ deploy\n\n**Commit ล่าสุด:** `f5a7fc87` บน branch `toby/tk2-over-hud` (ต่อจาก `0a559140`) อยู่ที่ `/Users/agapae/agapae-work/AVEGEE-tk2`\n\n**ผลเทสต์**\n- `node --test tests/*.test.mjs`: pass 3437, fail 0\n- `scripts/tk2-evidence.py` ที่ 1920x1080 ผ่านทั้งหมด ในเมืองโซน 1 (ทัณฑ์, ผู้คุม, อสูรผู้ช่วย) และโซนเอเชีย\n- การคลิกกระเป๋าระหว่างคุยไม่เปิด dialog และหลังปิดคุยกระเป๋ากดเปิดได้ปกติ\n- รอบอสูรผู้ช่วย ข้ามการคลิกกระเป๋า เพราะคนงานเดินออกจนกล่องคุยปิดเองก่อนคลิก\n\n**element ที่ใส่ inert ตอนคุย** (หรี่ด้วย brightness .45 saturate .6 เหมือนเดิม คืนค่าตอน destroy)\n- `#team-hud` วงทีมและปุ่มจัดทีม\n- `.hud-bottom-left` การ์ดยามา วงพลัง สมุด กระเป๋า\n- `.map-controls` ปุ่มเปิดศาล/พักพิจารณาคดี\n- `#town-action` ปุ่ม action ที …"
+        "when": "02:02",
+        "title": "Toby FB5-B1 battle voice/anim",
+        "body": "สรุป FB5-B1 (ทำบน branch toby/fb5-b1, worktree /Users/agapae/agapae-work/.toby-worktrees/fb5-b1, ต่อจาก main f79144f3). ยังไม่ merge/push main, ไม่แตะ worktree Codex, worktree สะอาด.\n\nCOMMITS\n- d8a14918  BV1a/BV1b: เสียงยามา + team-name\n- 47cbe756  BV1a/BV2/BV3/BV4: จังหวะแอนิเมชัน + พุ่งชนเพลิง + cache tag (-fb5b1 ก่อน -cb1 ครบ 7 จุด)\n\nผลรายรหัส (แก้แล้วทุกข้อ)\n- BV1a (เสียงฟัน/โดนตีของยามาไม่ครบ): แก้แล้ว. attack และ hurt โอกาสเล่น 1/3 -> 70%, cooldown 4 วิ -> 1.8 วิ. เพิ่มจุดเรียกเสียงฟันให้ฟันธรรมดานอกเส้นทางพุ่งชน (เดิมเงียบ). ในเบราว์เซอร์จริง ฟัน 8 จาก 9 ครั้งมีเสียง, โดนตีมีเสียง. (ก่อนแก้เทียบ main: ฟัน 4 จาก 9)\n- BV1b (พูดชื่อท่า \"ประสานพิพากษา\"): แก้แล้ว ตามที่ปรับใหม่. คุณเป้อัดมาแล้ว จึงตัด ประสานพิพากษา.m4a (2.03 วิ) เป็น audio/voice/yama-th-team-name-A.mp3 (1.69 วิ, mp3 mono …"
       }
     },
     {
