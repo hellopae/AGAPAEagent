@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:16:57.294Z",
+  "updatedAt": "2026-12-20T12:51:09.615Z",
   "agents": [
     {
       "id": "claudy",
@@ -279,11 +279,11 @@
         "ดูแล repo, build, API integrations"
       ],
       "status": "done",
-      "task": "Dale review merge TK3",
+      "task": "Dale review merge FB5 C1+C2",
       "report": {
-        "when": "01:16",
-        "title": "Dale review merge TK3",
-        "body": "งานนี้จบแล้ว และส่งรายงานให้ Claudy ไปแล้วในรอบก่อน\n\n- **ผลรีวิว:** PASS\n- **commit บน main:** `1e36862b`\n- **ผลเทสต์:** 3442 ผ่าน และ 0 ล้ม\n\ntask พื้นหลังที่เพิ่งจบเป็นแค่ `sleep` ที่ค้างอยู่ ไม่มีผลกับงาน\n\nเรื่องไอคอนบนแผนที่ (📜 ❗ 💬) ที่คุณเป้ให้เก็บไว้ ไม่กระทบกับ merge นี้ TK3b ซ่อนแค่บทพูดบนหัวตัวละครใน `scene.js` ส่วนหมุด 📜 อยู่ชั้น HTML ใน `ui.js` ซึ่งไม่ได้ถูกแตะ"
+        "when": "19:51",
+        "title": "Dale review merge FB5 C1+C2",
+        "body": "PASS — merge และ push เสร็จ ทดสอบผ่าน ภาพครบ 4 ข้อ\n\n**main commit ใหม่:** `ecd4883517fe7a27bd3590e612d1418a421bbacc` (merge commit ของ `9f1a751b` ซึ่งมี C1 `45c51897` อยู่ข้างใต้) push origin แล้ว `git status` สะอาด\n- tree ตรงกับ `9f1a751b` ทุกไบต์ ไม่ได้ rebase และไม่ได้แตะ worktree หรือ branch `codex/*` ของ Codex\n- 8942 เสิร์ฟ main ใหม่แล้ว จาก `/Users/agapae/agapae-work/AVEGEE` (PID 45678, ตอบ 200) ก่อนหน้านี้ไม่มีอะไรฟังพอร์ต 8942 ให้กด Cmd+Shift+R\n\n**ผลรีวิว diff `1e36862b..9f1a751b`**\n- 29 ไฟล์ ไม่มีของนอกขอบเขต ไม่มี `output/`, `art-src/` หรือ `docs/` หลุดเข้า git\n- `IMAGE_REVISIONS` มี `krajok-magic-mirror` = `fb5c2` ถูกต้อง\n- cache id ใน `index.html` ปรับครบตามบันทึกของ Codex\n\n**ผลเทสต์ (fail 0)**\n- full.log ของ Codex บน commit เดียวกัน: 3455 pass / 0 fail\n- ผมไม่ได้รันชุดเต็มเอง  …"
       }
     },
     {
