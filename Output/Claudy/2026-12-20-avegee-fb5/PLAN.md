@@ -58,3 +58,4 @@
 - 21 ธ.ค. คุณเป้อัดเสียง: ไทย ประสานพิพากษา (→ B1 team-name) · ยามาอังกฤษ 17 · เสียงชื่อท่ายมทูต/ผู้ช่วยชาย ไทย 17 + อังกฤษ 17 → ใบงาน Toby VO2 (ต่อจาก toby/fb5-b1) briefs/2026-12-21-avegee-vo2-en-yama-helper-skill-voice-toby.md
 - 21 ธ.ค. 01:35 คิว Codex A+B จบครบ ready_for_review ทั้ง 12 (C4 4c7ddaaa · C5 071acbe5 · C6 6c4e3b7d · C7 2acec61b · C8 f4707eff · W1 16437248 · W2 7d82ffd3 · S1 4e3a3e11 · K1 7cf771f1) — รอ Claudy ตรวจหลักฐาน (S1/K1 เร็วผิดสังเกต ต้องเช็คว่าภาพครบ) · caffeinate 8 ชม.
 - 21 ธ.ค. Toby B1 เสร็จ (toby/fb5-b1 47cbe756, 3470/0, BV1a–BV4 ครบ, team-name ไทยใส่แล้ว) · VO2 ย้ายให้ Codex (ประหยัด Claude weekly 18%) · Dale merge2 = สาย Codex C4–K1 + B1
+- 21 ธ.ค. Dale PASS merge2 → main 45dfc7e1 (b83f2afd สาย Codex C4–K1 + B1) · เทสต์เต็ม 3552/0 · ภาพ Output/Review/fb5/merge2/ · Claudy ดู K1 flow ผ่าน · K1 HP บอสจริง 475 (Codex ปรับจาก 380) · A4 (ท่าเดิน/กล่องคุยที่ขาด) คิวหลัง VO2
