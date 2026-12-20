@@ -26,7 +26,7 @@
 | A2 | Astra (อ่าน) → คุณเป้เลือก | RW1 | เสนอของพิเศษให้ยามาจาก event ศัตรูโซน 2–4 (ใช้โมเดลข้อมูลเดียวกับ A1) · รัน A2 ต่อจาก A1 · ทำจริงหลังคุณเป้เลือก | briefs/2026-12-20-avegee-fb5-a2-event-rewards-plan-astra.md |
 | W2 | Codex (โค้ด+วาด) → Dale | RW1 | ดาบเงาลวง (โลกิ) + ดาบแสงพิทักษ์ (ลูเมน-01) ตาม A2 · กระบองหงอคงตัดออก | briefs/2026-12-20-avegee-fb5-w2-loki-lumen-swords-codex.md |
 | A3 | Astra (อ่าน) | RW2 · RW3 | แผน event โอโรจิ→ซูซาโนโอะ→ดาบคุซานางิ (โซน 2) + ระบบของที่ระลึก 7 ชิ้น (ขายพ่อค้านรก / ชั้นวางศาลาน้ำชา) | briefs/2026-12-20-avegee-fb5-a3-orochi-souvenir-plan-astra.md |
-| S1 | Codex → Dale | RW3 | ของที่ระลึก 7 ชิ้น + ขาย + ชั้นวาง (เขียนใบงานหลัง A3 · บทโดย Rae) | briefs/2026-12-20-avegee-fb5-s1-souvenirs-codex.md |
+| S1 | Codex → Dale | RW3 | ของที่ระลึก 7 ชิ้น + ขายพ่อค้านรก + แท็บ "ของที่ระลึก" ในกระเป๋า (คุณเป้เปลี่ยนจากชั้นวางศาลาน้ำชา 20 ธ.ค.) | briefs/2026-12-20-avegee-fb5-s1-souvenirs-codex.md |
 | R1 | Rae → Reese | RW2 · RW3 | บทคดีโอโรจิ+ซูซาโนโอะ+คุซานางิ และข้อความของที่ระลึก TH/EN ตามแผน A3 | briefs/2026-12-20-avegee-fb5-rw23-script-rae.md |
 | K1 | Codex → Dale | RW2 | event โอโรจิ คดี 9 โซน 2 + ศึก + ดาบคุซานางิ (+11%/คริ+3) + สำนวนย้อนหลังเซฟเก่า + ภาพ 30 ไฟล์ (หลัง R1) | briefs/2026-12-20-avegee-fb5-k1-orochi-kusanagi-codex.md |
 ## งานค้างเก่า (จาก PLAN 17 ธ.ค. 2026-12-17-avegee-battle-fb)
@@ -51,3 +51,5 @@
 - 20 ธ.ค. Rae R1 เสร็จ (Output/Rae/2026-12-20-rw2-orochi-kusanagi-script.md 12 ส่วน + rw3-souvenir-text.md 7 ชิ้น) → Reese fact-check briefs/2026-12-20-avegee-fb5-rw23-factcheck-reese.md
 - 20 ธ.ค. C3 ready c09279c4 · Claudy ตรวจภาพผ่าน: ข้อความบนศึกไม่มีแถบดำ (เหลือเงาอักษร) · แสงทองคุ้มกาย = โดมตอนร่าย + ไอคอนโล่เหนือหัวระหว่างมีผล + หายเมื่อหมด · EV15 หน้า3→ยามาพุ่งชนไฟ ยมทัตเหลือ 73/373→29 → หน้า4–5 → รางวัลเดิม · รอ Reese จบแล้ว Dale merge C3(+C4 ถ้าเสร็จ)
 - 20 ธ.ค. Reese PASS บท RW2/RW3 (แก้เอง 5 จุด: ชื่ออาเมะโนะมุราคุโมะมาจาก Nihon Shoki ไม่ใช่ Kojiki, โฮซูกิ ฯลฯ · ประเจียดห้ามวาดบนพื้น) → เขียนใบงาน S1 + K1 แล้ว chain B จะหยิบเองหลัง W2
+- 20 ธ.ค. คุณเป้เลือก: ของที่ระลึกโชว์ในแท็บกระเป๋ายามา ไม่ทำชั้นวางศาลาน้ำชา → แก้ใบงาน S1 แล้ว
+- 20 ธ.ค. Dale PASS merge C3 → AVEGEE main f79144f3 · full suite 3460/0 บนผล merge · ภาพ Output/Review/fb5/c3/
