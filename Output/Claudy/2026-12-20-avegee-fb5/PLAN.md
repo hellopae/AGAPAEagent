@@ -21,7 +21,7 @@
 | C7 | Codex → Dale | NG1 | ดงต้นงิ้ว walk/layer/build/cloud | briefs/2026-12-20-avegee-fb5-c7-ngiw-walk-codex.md |
 | C8 | Codex (+วาดยมทัต) → Dale | EV11a · EV11b | ยมทัตเดินลอย · ตรวจท่าเดินทุกตัว → รายการสั่งวาด | briefs/2026-12-20-avegee-fb5-c8-walk-anim-audit-codex.md |
 | A1 | Astra (อ่าน) | EV9b · EV9c · EV10 | แผนดาบฟ้าฟื้น: ข้อมูล/สมดุล/เปลี่ยนดาบ/รายการภาพ/ลำดับจอ | briefs/2026-12-20-avegee-fb5-a1-fafuen-weapon-plan-astra.md |
-| W1 | Codex (โค้ด+วาด) → Dale | EV9b · EV9c · EV10 | ทำตามแผน A1 (เขียนใบงานหลัง A1 จบ) | (รอ A1) |
+| W1 | Codex (โค้ด+วาด) → Dale | EV9b · EV9c · EV10 | ตามแผน A1: fafuen +10% / crit +3pt · มอบทั้ง 2 คำตัดสิน + เซฟเก่าย้อนหลัง · popup ดูอาวุธ · ภาพทางเลือก B (ฟัน+ยืน+เจ็บ+ร่าย 4 ชุด) | briefs/2026-12-20-avegee-fb5-w1-fafuen-weapon-codex.md |
 
 | A2 | Astra (อ่าน) → คุณเป้เลือก | RW1 | เสนอของพิเศษให้ยามาจาก event ศัตรูโซน 2–4 (ใช้โมเดลข้อมูลเดียวกับ A1) · รัน A2 ต่อจาก A1 · ทำจริงหลังคุณเป้เลือก | briefs/2026-12-20-avegee-fb5-a2-event-rewards-plan-astra.md |
 ## งานค้างเก่า (จาก PLAN 17 ธ.ค. 2026-12-17-avegee-battle-fb)
@@ -35,3 +35,4 @@
 ## บันทึก
 - 20 ธ.ค. คุณเป้ส่ง FB5 (map1–5, menu1–2, e1–e17 ไม่มี e5/e7/e14) + ดงต้นงิ้ว 3 ภาพ → input/ (ignored) · ถอดข้อความครบใน owner-comments.md · แตก 8 ใบ Codex + 1 Astra
 - 20 ธ.ค. คุณเป้เพิ่ม RW1: event ศัตรูโซนอื่นให้ของพิเศษยามาได้ → Astra A2 เสนอ (รันหลัง A1) → คุณเป้เลือก → ใบงาน Codex
+- 20 ธ.ค. Astra A1 เสร็จ (Output/Astra/runs/20261220T110747Z-5539efe7/report.md) → Claudy ตัดสินตามข้อเสนอ เขียนใบงาน W1 (ต่อท้ายสายเอง) · Astra A2 เริ่ม

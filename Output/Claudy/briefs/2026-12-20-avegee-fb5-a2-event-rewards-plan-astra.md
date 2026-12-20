@@ -8,7 +8,7 @@ repo: `/Users/agapae/agapae-work/AVEGEE` main `1e36862b` · ห้ามแก�
 บริบท: ต่อจากเรื่องดาบฟ้าฟื้น — ใน event โซน 1 ขุนแผน (แพ้แล้วยอมรับยามา) มอบดาบฟ้าฟื้น + กุมารทองให้ยามา · คุณเป้อยากให้ event ศัตรูของโซนอื่นมีของพิเศษให้ยามาแบบเดียวกัน
 
 ## อ่านประกอบ
-- แผนดาบฟ้าฟื้น (A1) ของ Astra: `{A1_RESULT}` — **ใช้โมเดลข้อมูลอาวุธ/ของรางวัลจาก event แบบเดียวกับ A1** อย่าคิดระบบใหม่ซ้อน
+- แผนดาบฟ้าฟื้น (A1) ของ Astra: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Astra/runs/20261220T110747Z-5539efe7/report.md` (สรุป: fafuen แยก `source` จาก `zone`, crit +3pt atk +10%, มอบย้อนหลังเซฟเก่า, ภาพทางเลือก B) — **ใช้โมเดลข้อมูลอาวุธ/ของรางวัลจาก event แบบเดียวกับ A1** อย่าคิดระบบใหม่ซ้อน
 - event โซน 1 ที่มีรางวัลอยู่แล้ว: `src/z1-wanthong.js` (กุมารทอง + ฟ้าฟื้น), `src/z1-events.js` (นางสีดา/หนุมาน → ตะเกียง + เรียกหนุมาน)
 - event โซน 2–4: `src/z2-events.js`, `src/z2b-*.js` (cerberus guanyin harbor ryujin wukong), `src/z3*.js` (eirlin severin kin ฯลฯ), `src/z4*.js` (colosseum poles cases ฯลฯ), `src/west-events.js`, `src/final-event.js`
 - ระบบที่มีอยู่: อาวุธ `src/weapons.js` + `WEAPONS` ใน `src/data.js` · ผู้ช่วยเรียกจากตะเกียง (SUMMONERS) · ของวิเศษบนแท่นหอส่องกรรม (กระจก/ตะเกียง/นาฬิกา) · พลัง/ท่าของยามา
