@@ -26,7 +26,7 @@
 | A2 | Astra (อ่าน) → คุณเป้เลือก | RW1 | เสนอของพิเศษให้ยามาจาก event ศัตรูโซน 2–4 (ใช้โมเดลข้อมูลเดียวกับ A1) · รัน A2 ต่อจาก A1 · ทำจริงหลังคุณเป้เลือก | briefs/2026-12-20-avegee-fb5-a2-event-rewards-plan-astra.md |
 | W2 | Codex (โค้ด+วาด) → Dale | RW1 | ดาบเงาลวง (โลกิ) + ดาบแสงพิทักษ์ (ลูเมน-01) ตาม A2 · กระบองหงอคงตัดออก | briefs/2026-12-20-avegee-fb5-w2-loki-lumen-swords-codex.md |
 | A3 | Astra (อ่าน) | RW2 · RW3 | แผน event โอโรจิ→ซูซาโนโอะ→ดาบคุซานางิ (โซน 2) + ระบบของที่ระลึก 7 ชิ้น (ขายพ่อค้านรก / ชั้นวางศาลาน้ำชา) | briefs/2026-12-20-avegee-fb5-a3-orochi-souvenir-plan-astra.md |
-| S1 | Codex → Dale | RW3 | ของที่ระลึก 7 ชิ้น + ขาย + ชั้นวาง (เขียนใบงานหลัง A3 · บทโดย Rae) | (รอ A3) |
+| S1 | Codex → Dale | RW3 | ของที่ระลึก 7 ชิ้น + ขาย + ชั้นวาง (เขียนใบงานหลัง A3 · บทโดย Rae) | briefs/2026-12-20-avegee-fb5-s1-souvenirs-codex.md |
 | R1 | Rae → Reese | RW2 · RW3 | บทคดีโอโรจิ+ซูซาโนโอะ+คุซานางิ และข้อความของที่ระลึก TH/EN ตามแผน A3 | briefs/2026-12-20-avegee-fb5-rw23-script-rae.md |
 | K1 | Codex → Dale | RW2 | event โอโรจิ คดี 9 โซน 2 + ศึก + ดาบคุซานางิ (+11%/คริ+3) + สำนวนย้อนหลังเซฟเก่า + ภาพ 30 ไฟล์ (หลัง R1) | briefs/2026-12-20-avegee-fb5-k1-orochi-kusanagi-codex.md |
 ## งานค้างเก่า (จาก PLAN 17 ธ.ค. 2026-12-17-avegee-battle-fb)
