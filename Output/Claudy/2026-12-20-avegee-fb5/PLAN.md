@@ -60,3 +60,4 @@
 - 21 ธ.ค. Toby B1 เสร็จ (toby/fb5-b1 47cbe756, 3470/0, BV1a–BV4 ครบ, team-name ไทยใส่แล้ว) · VO2 ย้ายให้ Codex (ประหยัด Claude weekly 18%) · Dale merge2 = สาย Codex C4–K1 + B1
 - 21 ธ.ค. Dale PASS merge2 → main 45dfc7e1 (b83f2afd สาย Codex C4–K1 + B1) · เทสต์เต็ม 3552/0 · ภาพ Output/Review/fb5/merge2/ · Claudy ดู K1 flow ผ่าน · K1 HP บอสจริง 475 (Codex ปรับจาก 380) · A4 (ท่าเดิน/กล่องคุยที่ขาด) คิวหลัง VO2
 - 21 ธ.ค. 13:10 Codex VO2 (3264191b) + A4 (d622ed33) ready ตั้งแต่เช้า → Dale merge3 · คำถามคุณเป้: ชื่อท่าลูแปง (จอ 'หน้ากากพลิกจังหวะ' vs เสียง 'หน้ากากพิฆาต') · ชื่ออังกฤษท่ายมทูต 6 ตัวบนจอ
+- 21 ธ.ค. คุณเป้ตอบ: ลูแปง → หน้ากากพิฆาต/Killer Mask · ยมทูต 6 ท่ามีชื่ออังกฤษ → ใบงาน Codex N1 รันเองเมื่อ merge3 ขึ้น main (wait-merge3-then-n1.sh)
