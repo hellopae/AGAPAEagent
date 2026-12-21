@@ -9,3 +9,4 @@
 - ก่อนหน้า (FB5) ยังวิ่ง: Codex N1 → VC1 · Toby SF1
 ## log
 - 21 ธ.ค. รับคอมเมนต์ FB6 · ใบงาน D1–D4 · คิวตั้งแล้ว
+- 21 ธ.ค. 23:20 VC1 + D4 D1 D2 D3 ready ทั้งหมด (คิวจบ 17:10) → Codex M1 รวม 5 branch + เทสต์เต็ม (m1-launch.log) แล้ว Claude fast-forward main

@@ -42,7 +42,7 @@
 - รูปกล่องคุยลุงแจว + พ่อค้าควันทอง (ยังใช้ fallback) · ฉากกานต์ในกล่องคุย ยามา/กานต์หันออกจากกัน
 - ยามาในหน้าโปรไฟล์กว้าง ~77% กรอบ (คุณเป้ยังไม่ได้สั่งเพิ่ม)
 
-## FB6 (21 ธ.ค. คอมเมนต์ใหม่) — Codex D4→D1→D2→D3 คิว queue-1221-fb6.sh รันเองหลัง VC1 · แผน Output/Claudy/2026-12-21-avegee-fb6/PLAN.md · ทุกใบจบที่ ready_for_review ต้องมีคนรีวิว+merge (Dale หรือ Codex app ถ้า Claude หมด)
+## FB6 — VC1+D1–D4 เสร็จ ready · M1 Codex กำลังรวม (briefs/2026-12-21-avegee-fb6-m1-integrate-codex.md) → ตรวจ NOTES M1 แล้ว fast-forward main + push · (เดิม:) — Codex D4→D1→D2→D3 คิว queue-1221-fb6.sh รันเองหลัง VC1 · แผน Output/Claudy/2026-12-21-avegee-fb6/PLAN.md · ทุกใบจบที่ ready_for_review ต้องมีคนรีวิว+merge (Dale หรือ Codex app ถ้า Claude หมด)
 
 ## งานค้างเก่า
 O1 คุณเป้ตรวจในเกม/อัดเสียง · O2 ตัดสิน FXO1/RM1/สกินอาวุธ/LT1 · O3 IMG-CB cache ตอน deploy · O4 แพ็ก demo ทำหลังสุด
