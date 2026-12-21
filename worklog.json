@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-21T07:03:22.199Z",
+  "updatedAt": "2026-12-21T09:06:08.521Z",
   "entries": [
+    {
+      "id": "wl-261221-toby-vocq",
+      "datetime": "2026-12-21T09:06:08Z",
+      "displayDate": "21 ธ.ค. 2569",
+      "displayTime": "16:06",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Toby FB5-SF1 voice + monster SFX",
+      "summary": "## FB5-SF1 / SF2 — เสร็จ รอ Claudy ตรวจ (ไม่ merge main)\n\nBranch `toby/fb5-sf1` · worktree `/Users/agapae/agapae-work/toby-fb5-sf1` · ฐาน main `397483f6` · ไม่แตะ worktree Codex\nCommit: `b281fbcc` (ไฟล์เสียง 20 ไฟล์ + CREDITS + สคริปต์ตัด) และ `d50e6755` (โค้ด + เทสต์ + cache bump)\n\n### 1) SF1 — สาเ"
+    },
     {
       "id": "wl-261221-dale-hsgo",
       "datetime": "2026-12-21T07:03:22Z",

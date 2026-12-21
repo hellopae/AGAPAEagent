@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:03:31.888Z",
+  "updatedAt": "2026-12-21T09:06:08.521Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Toby FB5-SF1 voice + monster SFX",
       "report": {
-        "when": "02:02",
-        "title": "Toby FB5-B1 battle voice/anim",
-        "body": "สรุป FB5-B1 (ทำบน branch toby/fb5-b1, worktree /Users/agapae/agapae-work/.toby-worktrees/fb5-b1, ต่อจาก main f79144f3). ยังไม่ merge/push main, ไม่แตะ worktree Codex, worktree สะอาด.\n\nCOMMITS\n- d8a14918  BV1a/BV1b: เสียงยามา + team-name\n- 47cbe756  BV1a/BV2/BV3/BV4: จังหวะแอนิเมชัน + พุ่งชนเพลิง + cache tag (-fb5b1 ก่อน -cb1 ครบ 7 จุด)\n\nผลรายรหัส (แก้แล้วทุกข้อ)\n- BV1a (เสียงฟัน/โดนตีของยามาไม่ครบ): แก้แล้ว. attack และ hurt โอกาสเล่น 1/3 -> 70%, cooldown 4 วิ -> 1.8 วิ. เพิ่มจุดเรียกเสียงฟันให้ฟันธรรมดานอกเส้นทางพุ่งชน (เดิมเงียบ). ในเบราว์เซอร์จริง ฟัน 8 จาก 9 ครั้งมีเสียง, โดนตีมีเสียง. (ก่อนแก้เทียบ main: ฟัน 4 จาก 9)\n- BV1b (พูดชื่อท่า \"ประสานพิพากษา\"): แก้แล้ว ตามที่ปรับใหม่. คุณเป้อัดมาแล้ว จึงตัด ประสานพิพากษา.m4a (2.03 วิ) เป็น audio/voice/yama-th-team-name-A.mp3 (1.69 วิ, mp3 mono …"
+        "when": "16:06",
+        "title": "Toby FB5-SF1 voice + monster SFX",
+        "body": "## FB5-SF1 / SF2 — เสร็จ รอ Claudy ตรวจ (ไม่ merge main)\n\nBranch `toby/fb5-sf1` · worktree `/Users/agapae/agapae-work/toby-fb5-sf1` · ฐาน main `397483f6` · ไม่แตะ worktree Codex\nCommit: `b281fbcc` (ไฟล์เสียง 20 ไฟล์ + CREDITS + สคริปต์ตัด) และ `d50e6755` (โค้ด + เทสต์ + cache bump)\n\n### 1) SF1 — สาเหตุ: ยังยืนยันของเครื่องคุณเป้ไม่ได้ แต่เจอและแก้บั๊กตัวหนึ่งที่วัดได้จริง\n- ผมเล่นศึกชายแดนด้วยปุ่มจริง (WASD ไปหาปีศาจ, ปุ่ม \"เริ่มต่อสู้\", ปุ่มโจมตี, คลิกปีศาจ, ไม่ใส่แฟลกปิด autoplay) ใน Playwright Chromium, Google Chrome และ Brave บน Mac เครื่องนี้ ผ่าน `python3 -m http.server` แบบเดียวกับ 8942\n- เสียงยามาเล่นได้ทุกเบราว์เซอร์ `play()` resolve ทุกครั้ง ไม่มี reject ไม่มี request พัง ดังนั้นผมจำลองอาการ \"ไม่ขึ้นเลย\" ไม่ได้\n- สิ่งที่วัดได้ตอน B1 (chance .7): ยามาโดนตีได้เสียงเจ็บแค่ประมาณ 55% …"
       }
     },
     {
