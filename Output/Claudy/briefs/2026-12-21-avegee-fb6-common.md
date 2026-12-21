@@ -1,0 +1,9 @@
+# FB6 กติกากลาง (Codex ทุกใบ)
+- repo `/Users/agapae/agapae-work/AVEGEE` · ฐาน = main ล่าสุดตอนเริ่ม · โหมด both: Codex เขียนบน branch ของ run แล้วหยุด (Claude/Dale รีวิว merge)
+- คำคุณเป้ตรงตัว: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/../owner-comments.md` (อ่านข้อที่ใบงานระบุ)
+- ภาพคุณเป้ (เต็มความละเอียด): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/map/`, `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/menu/`, `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/event/`, `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/v2.png` · วิดีโอ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/v1.mov`, `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/v2.mov` + เฟรม 1/วิ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/frames-v1/`, `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-21-avegee-fb6/input/frames-v2/`
+- **"แก้ไขข้อความตามรูป"** = คุณเป้ขีดฆ่า/เขียนแทรกบนภาพ: ครอปภาพเต็มความละเอียดอ่านทุกจุด **ถอดข้อความใหม่ลง NOTES.md แบบตรงตัว (เก่า → ใหม่) ก่อนแก้** · จุดที่อ่านไม่ออกให้ระบุว่าไม่แน่ใจ ห้ามเดา
+- ภาพใหม่ webp · IMAGE_REVISIONS + cache bump ตามเทสต์ `cb1-cache-bump` · ยามา SD ตรงตัวเดิม (เด็กเรียบร้อย ผิวแดงเข้ม กอดหนังสือ)
+- เทสต์ใหม่ `tests/fb6-<รหัสใบงาน>.test.mjs` + เทสต์เต็ม `node --test --test-concurrency=6 tests/*.test.mjs` fail 0
+- หลักฐาน: `output/coordination/2026-12-21-fb6/<รหัสใบงาน>/NOTES.md` + ภาพก่อน/หลังทุกข้อ (ไม่ commit โฟลเดอร์ output/)
+- ห้ามเปลี่ยนค่าสมดุลศึกเว้นใบงานสั่ง
