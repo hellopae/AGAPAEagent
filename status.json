@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:03:22.199Z",
+  "updatedAt": "2026-12-21T07:03:31.888Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Toby FB5-B1 battle voice/anim",
+      "status": "working",
+      "task": "Toby FB5-SF1 voice + monster SFX",
       "report": {
         "when": "02:02",
         "title": "Toby FB5-B1 battle voice/anim",
