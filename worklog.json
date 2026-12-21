@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T19:44:35.989Z",
+  "updatedAt": "2026-12-21T07:03:22.199Z",
   "entries": [
+    {
+      "id": "wl-261221-dale-hsgo",
+      "datetime": "2026-12-21T07:03:22Z",
+      "displayDate": "21 ธ.ค. 2569",
+      "displayTime": "14:03",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale FB5 merge3 VO2 + A4",
+      "summary": "**PASS** ใบงาน FB5 merge3 (VO2 + A4) merge และ push เข้า AVEGEE main ครบ ทั้งสองชุด\n\n**commit main ใหม่ (ฐานเดิม `45dfc7e1` → ตอนนี้ `397483f6` push แล้ว):**\n- `949dfe7f` merge A4 (`d622ed33`) ไม่มี conflict\n- `7c0e4788` merge VO2 (`3264191b`) มี conflict ที่ index.html (cache tag) แก้แล้ว\n- `397483"
+    },
     {
       "id": "wl-261220-dale-8vx3",
       "datetime": "2026-12-20T19:44:35Z",

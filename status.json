@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:10:34.472Z",
+  "updatedAt": "2026-12-21T07:03:22.199Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,12 +278,12 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale FB5 merge3 VO2 + A4",
       "report": {
-        "when": "02:44",
-        "title": "Dale FB5 merge2 C4-K1 + B1",
-        "body": "**PASS** — merge และ push ครบทั้ง 10 งาน เทสต์เต็มผ่าน 3552 ข้อ fail 0\n\n**commit main ใหม่ (push แล้ว `f79144f3..45dfc7e1`)**\n- `b83f2afd` merge สาย Codex C4→K1 (9 commit ผ่านหมด ไม่มี conflict)\n- `45dfc7e1` merge `toby/fb5-b1` (**HEAD ปัจจุบัน**) — 8942 เสิร์ฟ main ใหม่แล้ว ตรวจพบ tag `fb5b1` ใน index.html\n\n**conflict ตอน merge B1 (2 ไฟล์ แก้แล้ว)**\n- `index.html`: import map ชนกัน 3 จุด ผมเอาฝั่ง Codex เป็นฐานแล้วเติม `-fb5b1`\n- `src/ui.js` บรรทัด ~4818: รวม `castFireReady(..., g.weapons?.equipped)` ของ Codex กับ `rushOpt` ของ Toby\n\n**เทสต์**\n- รอบแรกบนผล merge fail 3 ข้อ (CB1, FB5-B1, FN1) เพราะผมใส่ `-fb5b1` ต่อท้าย `-cb1` ที่ถูกคือ `-fb5b1-cb1` แก้แล้วรันเต็มใหม่\n- รอบสุดท้าย: **3552 ผ่าน / 0 fail / 0 skip / 0 cancel** (592 วินาที) ทำหลังแก้ tag ซึ่งเป็นการแก้ครั้งสุดท้าย\n- ตรวจด้วย C …"
+        "when": "14:03",
+        "title": "Dale FB5 merge3 VO2 + A4",
+        "body": "**PASS** ใบงาน FB5 merge3 (VO2 + A4) merge และ push เข้า AVEGEE main ครบ ทั้งสองชุด\n\n**commit main ใหม่ (ฐานเดิม `45dfc7e1` → ตอนนี้ `397483f6` push แล้ว):**\n- `949dfe7f` merge A4 (`d622ed33`) ไม่มี conflict\n- `7c0e4788` merge VO2 (`3264191b`) มี conflict ที่ index.html (cache tag) แก้แล้ว\n- `397483f6` แก้ลำดับ tag, ถอดโฟลเดอร์หลักฐาน VO2 ออกจาก git และใส่ .gitignore\n\n**เทสต์:** `node --test --test-concurrency=6 tests/*.test.mjs` บนผล merge ได้ 3561 จาก 3561 fail 0\n- รอบแรก fail 1 ข้อ คือ `tw2-enemy-walk-vertical` ผมวาง `-vo2` ไว้ก่อน `-cb1` ในแท็ก ui.js ซึ่งผิดรูปแบบที่เทสต์ต้องการ ย้ายไปตำแหน่งเดียวกับกิ่ง VO2 (หลัง `fb3t7`) แล้วรันเต็มใหม่ผ่านหมด\n- หลังจากนั้นผมเปลี่ยนแค่ `.gitignore` กับถอดไฟล์หลักฐานออกจาก git ไม่ได้รันเต็มซ้ำ\n- ผมเริ่มรันเทสต์ชุดที่เกี่ยวกับ gitignore/ls-files เพิ่ม  …"
       }
     },
     {
