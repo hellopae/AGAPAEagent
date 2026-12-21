@@ -32,6 +32,8 @@
 - ใบงาน `briefs/2026-12-21-avegee-vo2-en-yama-helper-skill-voice-toby.md` (ทำแทน Toby ได้ตามใบงานเดิม)
 - เสียงยามาอังกฤษ 17 + ชื่อท่ายมทูต/ผู้ช่วยชาย ไทย 17 + อังกฤษ 17 + **เปลี่ยนชื่อท่า 7 ท่า** ตามตารางคุณเป้ในใบงาน · ตัวละครหญิงคุณเป้จะทำเสียง AI ส่งมาทีหลัง (ช่องเงียบไม่ error)
 
+## ค้าง 3b: N1 ชื่อท่าบนจอ (ลูแปง Killer Mask + ยมทูต 6 ท่าชื่ออังกฤษ) — briefs/2026-12-21-avegee-fb5-n1-skill-names-codex.md รันเองหลัง merge3 (Dale merge VO2+A4 ตาม briefs/2026-12-21-avegee-fb5-merge3-dale.md)
+
 ## ค้าง 4: A4 วาดท่าเดิน/รูปกล่องคุยที่ขาด — ใบงาน briefs/2026-12-21-avegee-fb5-a4-walk-talk-art-codex.md · ตั้งคิวรันเองหลัง VO2 จบ (Output/Codex/runs/wait-vo2-then-a4.sh, log a4-launch.log) · เดิม:
 - ภาพท่าเดินที่ขาด (จาก walk-audit.md ของ C8) → ใบงานวาด
 - รูปกล่องคุยลุงแจว + พ่อค้าควันทอง (ยังใช้ fallback) · ฉากกานต์ในกล่องคุย ยามา/กานต์หันออกจากกัน
