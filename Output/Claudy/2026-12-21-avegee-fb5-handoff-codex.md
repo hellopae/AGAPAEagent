@@ -4,7 +4,7 @@
 > แผนเต็ม + log: `Output/Claudy/2026-12-20-avegee-fb5/PLAN.md` · คำคุณเป้ตรงตัว: `Output/Claudy/2026-12-20-avegee-fb5/owner-comments.md` · ใบงาน: `Output/Claudy/briefs/2026-12-2*-avegee-fb5-*.md`
 
 ## สถานะ main
-- AVEGEE main = `397483f6` (+ A4 + VO2 merge3 Dale 3561/0) · ก่อนหน้า `45dfc7e1` (C1–C8, W1, W2, S1, K1, B1 merge ครบแล้ว · Dale เทสต์เต็ม 3552/0 · รายงาน Output/Dale/2026-12-21-fb5-merge2.md) · 8942 เสิร์ฟ main
+- AVEGEE main = `6e22faf2` (+ SF1 เสียงยามา/ปีศาจ) · ก่อนหน้า `397483f6` (+ A4 + VO2 merge3 Dale 3561/0) · ก่อนหน้า `45dfc7e1` (C1–C8, W1, W2, S1, K1, B1 merge ครบแล้ว · Dale เทสต์เต็ม 3552/0 · รายงาน Output/Dale/2026-12-21-fb5-merge2.md) · 8942 เสิร์ฟ main
 
 ## ~~ค้าง 1~~ เสร็จ: merge แล้ว (b83f2afd + 45dfc7e1) — ตารางด้านล่างเก็บไว้อ้างอิง (เป็นสายตรง — commit สุดท้ายมีทุกงานข้างใต้)
 | ลำดับ | งาน | commit | ใบงาน |
@@ -35,7 +35,7 @@
 ## ค้าง 3b: N1 ชื่อท่าบนจอ (ลูแปง Killer Mask + ยมทูต 6 ท่าชื่ออังกฤษ) — briefs/2026-12-21-avegee-fb5-n1-skill-names-codex.md รันเองหลัง merge3 (Dale merge VO2+A4 ตาม briefs/2026-12-21-avegee-fb5-merge3-dale.md)
 
 ## ค้าง 3c: VC1 คัตซีนตัดสิน 8 ภาพ — briefs/2026-12-21-avegee-fb5-vc1-verdict-cutscene-codex.md รันเองหลัง N1
-## ค้าง 3d: SF1 (Toby) เสียงยามาฟัน/โดนตีที่คุณเป้ยังไม่ได้ยิน + เสียงปีศาจ CC0 — briefs/2026-12-21-avegee-fb5-sf1-yama-voice-monster-sfx-toby.md (เริ่มหลัง Dale merge3 · ถ้า Claude หมด Codex ทำแทนได้ แต่ดาวน์โหลดเสียงต้องมีเน็ต)
+## ~~ค้าง 3d~~ เสร็จ merge แล้ว: SF1 (Toby) เสียงยามาฟัน/โดนตีที่คุณเป้ยังไม่ได้ยิน + เสียงปีศาจ CC0 — briefs/2026-12-21-avegee-fb5-sf1-yama-voice-monster-sfx-toby.md (เริ่มหลัง Dale merge3 · ถ้า Claude หมด Codex ทำแทนได้ แต่ดาวน์โหลดเสียงต้องมีเน็ต)
 
 ## ค้าง 4: A4 วาดท่าเดิน/รูปกล่องคุยที่ขาด — ใบงาน briefs/2026-12-21-avegee-fb5-a4-walk-talk-art-codex.md · ตั้งคิวรันเองหลัง VO2 จบ (Output/Codex/runs/wait-vo2-then-a4.sh, log a4-launch.log) · เดิม:
 - ภาพท่าเดินที่ขาด (จาก walk-audit.md ของ C8) → ใบงานวาด

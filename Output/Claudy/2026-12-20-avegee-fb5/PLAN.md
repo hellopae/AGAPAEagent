@@ -64,3 +64,4 @@
 - 21 ธ.ค. บ่าย คุณเป้: ยังไม่ได้ยินเสียงยามาฟัน/โดนตี (SF1) + ปีศาจไม่มีเสียง (SF2 เลือก CC0) → ใบงาน Toby SF1 (เริ่มหลัง Dale merge3)
 - 21 ธ.ค. คุณเป้: คัตซีนตัดสิน 2 แบบ × 4 โซน (พิพากษา=ลงทัณฑ์+สวรรค์ · พักคดี+ขัง) เสียงยามาเล่นในคัตซีน → ใบงาน Codex VC1 รันเองหลัง N1 (wait-n1-then-vc1.sh)
 - 21 ธ.ค. Dale PASS merge3 → main 397483f6 (A4 949dfe7f + VO2 7c0e4788) 3561/0 · ภาพ Output/Review/fb5/merge3/ · Toby SF1 เริ่ม · N1 ควรเริ่มเอง (wait-merge3-then-n1)
+- 21 ธ.ค. Toby SF1 เสร็จ (b281fbcc+d50e6755, 3572/0) → Claudy merge เองด้วย Bash → main 6e22faf2 (tree = SF1 tip) · สาเหตุเครื่องคุณเป้ยังไม่ยืนยัน: แก้ช่องเสียงค้างเมื่อไฟล์ error + chance .9 + console.warn [voice] · เสียงปีศาจ CC0 20 ไฟล์ (audio/sfx/CREDITS.md)
