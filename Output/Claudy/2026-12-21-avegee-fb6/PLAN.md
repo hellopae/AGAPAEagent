@@ -10,3 +10,4 @@
 ## log
 - 21 ธ.ค. รับคอมเมนต์ FB6 · ใบงาน D1–D4 · คิวตั้งแล้ว
 - 21 ธ.ค. 23:20 VC1 + D4 D1 D2 D3 ready ทั้งหมด (คิวจบ 17:10) → Codex M1 รวม 5 branch + เทสต์เต็ม (m1-launch.log) แล้ว Claude fast-forward main
+- 22 ธ.ค. คุณเป้: เพิ่มคิว PROMO-01 (ภาพหน้าจอ 6 ชุด + capsule + ร่างข้อความหน้าร้าน) และ Trailer V8 หลังแก้ตามคอมเมนต์ครบ → queue-1222-promo-trailer.sh รอ M1 ขึ้น main แล้ว PROMO-01 → TV8
