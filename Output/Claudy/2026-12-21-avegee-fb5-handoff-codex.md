@@ -44,7 +44,8 @@
 
 ## FB6 — VC1+D1–D4 เสร็จ ready · M1 Codex กำลังรวม (briefs/2026-12-21-avegee-fb6-m1-integrate-codex.md) → ตรวจ NOTES M1 แล้ว fast-forward main + push · (เดิม:) — Codex D4→D1→D2→D3 คิว queue-1221-fb6.sh รันเองหลัง VC1 · แผน Output/Claudy/2026-12-21-avegee-fb6/PLAN.md · ทุกใบจบที่ ready_for_review ต้องมีคนรีวิว+merge (Dale หรือ Codex app ถ้า Claude หมด)
 
-## ต่อจาก FB6: PROMO-01 (briefs/2026-12-22-avegee-promo01-steam-store-assets-codex.md) → Trailer V8 (briefs/2026-12-22-avegee-trailer-v8-codex.md) · คิว queue-1222-promo-trailer.sh รอ M1 ขึ้น main · ร่างข้อความหน้าร้านต้องผ่าน Reese ก่อนใช้
+## 22 ธ.ค.: PROMO-01 เสร็จ (worktree 20261221T173129Z-a733bf71, ของอยู่ Output/Review/2026-12-22-promo01/) · TV8 เสร็จแต่ 720p+EN มีไทย → TV8-R กำลังทำ (log Output/Codex/runs/tv8r-launch.log) · ค้าง: Reese fact-check store-text.md
+## (เดิม) ต่อจาก FB6: PROMO-01 (briefs/2026-12-22-avegee-promo01-steam-store-assets-codex.md) → Trailer V8 (briefs/2026-12-22-avegee-trailer-v8-codex.md) · คิว queue-1222-promo-trailer.sh รอ M1 ขึ้น main · ร่างข้อความหน้าร้านต้องผ่าน Reese ก่อนใช้
 
 ## งานค้างเก่า
 O1 คุณเป้ตรวจในเกม/อัดเสียง · O2 ตัดสิน FXO1/RM1/สกินอาวุธ/LT1 · O3 IMG-CB cache ตอน deploy · O4 แพ็ก demo ทำหลังสุด
