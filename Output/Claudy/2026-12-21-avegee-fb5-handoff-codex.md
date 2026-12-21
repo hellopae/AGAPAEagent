@@ -4,7 +4,7 @@
 > แผนเต็ม + log: `Output/Claudy/2026-12-20-avegee-fb5/PLAN.md` · คำคุณเป้ตรงตัว: `Output/Claudy/2026-12-20-avegee-fb5/owner-comments.md` · ใบงาน: `Output/Claudy/briefs/2026-12-2*-avegee-fb5-*.md`
 
 ## สถานะ main
-- AVEGEE main = `5ba92941` (+ SF1 เสียงยามา/ปีศาจ + N1 ชื่อท่า, 3574/0) · ก่อนหน้า `397483f6` (+ A4 + VO2 merge3 Dale 3561/0) · ก่อนหน้า `45dfc7e1` (C1–C8, W1, W2, S1, K1, B1 merge ครบแล้ว · Dale เทสต์เต็ม 3552/0 · รายงาน Output/Dale/2026-12-21-fb5-merge2.md) · 8942 เสิร์ฟ main
+- AVEGEE main = `c2cef46a` (+ FB6 M1: VC1 D4 D1 D2 D3, 3634/0) · ก่อนหน้า `397483f6` (+ A4 + VO2 merge3 Dale 3561/0) · ก่อนหน้า `45dfc7e1` (C1–C8, W1, W2, S1, K1, B1 merge ครบแล้ว · Dale เทสต์เต็ม 3552/0 · รายงาน Output/Dale/2026-12-21-fb5-merge2.md) · 8942 เสิร์ฟ main
 
 ## ~~ค้าง 1~~ เสร็จ: merge แล้ว (b83f2afd + 45dfc7e1) — ตารางด้านล่างเก็บไว้อ้างอิง (เป็นสายตรง — commit สุดท้ายมีทุกงานข้างใต้)
 | ลำดับ | งาน | commit | ใบงาน |
