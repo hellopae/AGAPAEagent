@@ -23,5 +23,7 @@ Codes: ZA1 ZA3 ZA4 ZA5 · ZB2 ZB6a ZB6b · EV5
 7. **ZB6a** (z2-6, right side) the small tall house right of the stairs is much too small. Enlarge it so its door fits Yama as the neighbouring houses do (the owner drew the wanted outline: roof top at 1225,430 and base ~1140-1345 at y 650 in the 1600-px picture, i.e. about 2.3x). Redraw at that size, do not upscale; walk floor, base, cover, shadow and light updated.
 8. **ZB6b** (z2-6, left) the zone 2 canteen is too saturated and golden beside the other buildings. Draw it again with ImageGen in the materials and tones of the other zone 2 houses (dark grey-green tiles, weathered brown wood, muted lanterns), same place, same size, same open kitchen, so it reads as one town. Compare in one picture beside two neighbours.
 
+9. **Left over from EF2** the cutouts of the zone 2 gate court and the zone 1-2 towns still carry strips of floor above the rail edge: fix all 14 reachable ones (and the unreachable ones if cheap) from the survey `/Users/agapae/agapae-work/.claude-worktrees/.codex-worktrees/20261222T192303Z-c7e1b54a/output/coordination/2026-12-22-blockout/EF2/others.md`, same method as EF2.
+
 ## Accept
 Tests per item, before/after pictures for each, list of all closed floor pockets with pixel counts (total walk floor of the 11 rooms must not fall by more than 3 %).
