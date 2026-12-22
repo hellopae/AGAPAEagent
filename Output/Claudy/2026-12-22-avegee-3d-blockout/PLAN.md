@@ -68,3 +68,9 @@
 - รวมใน `claude/town-center` commit `c72d60b2` (เงาร่างขึ้นเร็วขึ้นเมื่อโดนบังเกินครึ่ง + เสียงหญิง 30 ไฟล์ VO4) · เสิร์ฟ 8942 `?blockout=1` · เทสต์เต็มกำลังรัน · ยังไม่ merge main
 - ภาพ 18, 19 ใน Output/Review/2026-12-22-3d-blockout
 - LT2 แสงทั้งเมือง: Codex run `20261222T093757Z-bd4cd45a`
+
+## 22 ธ.ค. — LT2 แสงชัดทั้งเมืองโซน 1
+- Codex `b7d4ad6f` + Claudy แก้ 2 จุด: (1) แผ่นความมืดจาก multiply เต็มจอ → source-over ม่วงเข้ม .3 (ภาพแทบเท่าเดิม) เพราะทำเฟรมตกบน Retina 15/200 → 3–5/200 เฟรมที่ลาน krata (ปิดแสง 0/200) (2) แสงสีจาก lighter → screen, GLOW .17 → .22 ลายในประตูสวรรค์ไม่ขาวโพลน
+- รวมใน `claude/town-center` commit `b0fbae6f` · 8942 `?blockout=1` (มีแสง) เทียบ `?blockout=1&light=0` · ภาพ 20, 21 · เทสต์เต็มกำลังรัน
+- ปรับความแรงที่ `DUSK` (alpha) และ `GLOW` ใน `src/route-blockout/town-light.js`
+- รอคุณเป้ลอง → โอเคแล้วเปิดเป็นค่าเริ่มต้น + merge main → ทำโซน 2
