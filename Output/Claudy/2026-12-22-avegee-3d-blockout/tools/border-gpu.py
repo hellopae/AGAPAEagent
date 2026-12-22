@@ -1,5 +1,6 @@
 """Real-Chromium check of a border route on port 8942.
   border-gpu.py photo out.jpg [route]   contact sheet: old | new at SPOTS
+  border-gpu.py time route light        light off vs on
   border-gpu.py time [route]            frame times on the real GPU, old vs new, DPR 2
 """
 import re,sys,json,io,time
@@ -47,7 +48,7 @@ else:
         b=p.chromium.launch(channel='chromium',args=['--use-angle=metal','--ignore-gpu-blocklist'])
         for name,x,y,keys in SPOTS[route+' walk']:
             real=route.split()[0]
-            for tag,q in (('old','?blockout=0'),('new','?blockout=1')):
+            for tag,q in ((('dark','?blockout=1&light=0'),('light','?blockout=1')) if 'light' in sys.argv else (('old','?blockout=0'),('new','?blockout=1'))):
                 pg=page(b,q,2);pg.evaluate(MOUNT,[real,x,y]);pg.wait_for_function("document.querySelector('.dungeon-load')?.hidden",timeout=20000);pg.wait_for_timeout(1500)
                 for kk in keys:pg.keyboard.down(kk)
                 r=pg.evaluate("""()=>new Promise(d=>{const o=[];let l=performance.now();const f=n=>{o.push(n-l);l=n;if(o.length<240)requestAnimationFrame(f);else{const s=o.slice(10).sort((a,b)=>a-b);d({frame:+s[s.length>>1].toFixed(1),dropped:s.filter(v=>v>25).length,of:s.length,max:+s.at(-1).toFixed(0),at:[G.zoneTravel.active.position.x*1672|0,G.zoneTravel.active.position.y*941|0]})}};requestAnimationFrame(f)})""")
