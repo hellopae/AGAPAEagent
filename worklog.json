@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-21T09:06:08.521Z",
+  "updatedAt": "2026-12-22T19:08:41.704Z",
   "entries": [
+    {
+      "id": "wl-261222-toby-uezs",
+      "datetime": "2026-12-22T19:08:41Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "02:08",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Town tree, light beam, cleared window",
+      "summary": "RR2 เสร็จทั้ง 4 รหัส commit แล้ว ยังไม่ merge ไม่ push · เทสต์ทั้งชุด 3796/3796 ผ่าน (ฐานก่อนแก้ 3790/3790)\n\n**Branch** `claude/rr2-town-beam-window` ที่ `/Users/agapae/agapae-work/.toby-worktrees/rr2` แตกจาก `42c84d43`\n- `4dac7464` R1+R4 · `00327464` R10b · `47537d37` R11 · `b25817ca` cache id\n\n**แ"
+    },
     {
       "id": "wl-261221-toby-vocq",
       "datetime": "2026-12-21T09:06:08Z",

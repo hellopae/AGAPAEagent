@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:06:08.521Z",
+  "updatedAt": "2026-12-22T19:08:41.704Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,11 +306,11 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "done",
-      "task": "Toby FB5-SF1 voice + monster SFX",
+      "task": "Town tree, light beam, cleared window",
       "report": {
-        "when": "16:06",
-        "title": "Toby FB5-SF1 voice + monster SFX",
-        "body": "## FB5-SF1 / SF2 — เสร็จ รอ Claudy ตรวจ (ไม่ merge main)\n\nBranch `toby/fb5-sf1` · worktree `/Users/agapae/agapae-work/toby-fb5-sf1` · ฐาน main `397483f6` · ไม่แตะ worktree Codex\nCommit: `b281fbcc` (ไฟล์เสียง 20 ไฟล์ + CREDITS + สคริปต์ตัด) และ `d50e6755` (โค้ด + เทสต์ + cache bump)\n\n### 1) SF1 — สาเหตุ: ยังยืนยันของเครื่องคุณเป้ไม่ได้ แต่เจอและแก้บั๊กตัวหนึ่งที่วัดได้จริง\n- ผมเล่นศึกชายแดนด้วยปุ่มจริง (WASD ไปหาปีศาจ, ปุ่ม \"เริ่มต่อสู้\", ปุ่มโจมตี, คลิกปีศาจ, ไม่ใส่แฟลกปิด autoplay) ใน Playwright Chromium, Google Chrome และ Brave บน Mac เครื่องนี้ ผ่าน `python3 -m http.server` แบบเดียวกับ 8942\n- เสียงยามาเล่นได้ทุกเบราว์เซอร์ `play()` resolve ทุกครั้ง ไม่มี reject ไม่มี request พัง ดังนั้นผมจำลองอาการ \"ไม่ขึ้นเลย\" ไม่ได้\n- สิ่งที่วัดได้ตอน B1 (chance .7): ยามาโดนตีได้เสียงเจ็บแค่ประมาณ 55% …"
+        "when": "02:08",
+        "title": "Town tree, light beam, cleared window",
+        "body": "RR2 เสร็จทั้ง 4 รหัส commit แล้ว ยังไม่ merge ไม่ push · เทสต์ทั้งชุด 3796/3796 ผ่าน (ฐานก่อนแก้ 3790/3790)\n\n**Branch** `claude/rr2-town-beam-window` ที่ `/Users/agapae/agapae-work/.toby-worktrees/rr2` แตกจาก `42c84d43`\n- `4dac7464` R1+R4 · `00327464` R10b · `47537d37` R11 · `b25817ca` cache id\n\n**แต่ละรหัส** (ดูภาพจาก Chromium GPU จริงแล้ว)\n- **R1** ใช้ทาง \"ต้นไม้จางเหลือ 0.45\" ไม่วาดยามาทับ เพราะต้นไม้ที่บังเป็นสไปรต์แยก จางแล้วเห็นพื้นและยามาชัด ไม่ได้ใช้ทางเงาร่าง 0.3 · มีสองเกณฑ์เปิด/ปิดกันกะพริบ · อาคารเหมือนเดิม\n- **R4** เอา `red-tree-west-tree-03` ออกเฉพาะโครงใหม่ ไม่ได้วาดติดในภาพพื้น ไม่มีตัวชนหรือเงาอบ · `?blockout=0` ยังมีต้นนี้ · ต้นอื่นอยู่ครบ\n- **R10b** ลำแสงวาดบน canvas ใหม่ `src/mirror-beam-fx.js` ไม่ใช้ filter · เวลาวาด JS เฉลี่ย 0.17 ms สูงสุด 0.4 ms, 60.3 fps (ซ่อนลำแสง …"
       }
     },
     {
