@@ -12,6 +12,8 @@ Codes: ZB5 ZB7b EV7 EV3b EV3c EV3d
 - Add tests for each code; change an old test only when it encodes the behaviour the owner just changed, and list those. No merge to main.
 - You cannot open a browser: Claudy checks in Chromium. Put before/after pictures and `handoff.md` (Thai, per code: cause → fix → check) in the worktree's `output/fb6/` (not committed).
 
+- Cache tags: put a new tag right after the first two parts of a tag (e.g. `v=20261110-gfx-NEW-...`, `v=20261222-b23-bp2b-NEW-...`), never first and never last. Run every test that reads `index.html` before handing over. Save pictures as lossy WebP of a size like their neighbours.
+
 ## Work
 1. **ZB5** z2-5: inside every room of every zone Yama's profile is the same round one with the green HP ring as in town (zone 1 rooms already are, see z1-1.jpg). Remove the square version.
 2. **EV3b** e3: on borders and zone gates the profile is the same round one; the book and bag have no brown square behind them and glow on hover/focus as in zone 1; pause and settings too.
