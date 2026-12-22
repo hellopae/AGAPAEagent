@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:07:14.873Z",
+  "updatedAt": "2026-12-22T22:07:43.722Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FB6-T1 travel bugs and scenes",
+      "status": "working",
+      "task": "FB6-T2 battle screen fixes",
       "report": {
         "when": "05:07",
         "title": "FB6-T1 travel bugs and scenes",
