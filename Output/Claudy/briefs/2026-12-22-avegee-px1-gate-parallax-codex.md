@@ -24,3 +24,10 @@
 5. เวลาวาดและหน่วยความจำภาพ DPR 1/2 ก่อน/หลัง
 6. import map/เลขเวอร์ชันครบ เทสต์ที่อ้าง `frontier` หรือ `index.html` ผ่าน พร้อมรายชื่อ
 7. หลักฐาน + `NOTES.md` ที่ `output/coordination/2026-12-22-blockout/PX1/`: **เวลาจริงที่ใช้แยกตามขั้น** (โครงเพิ่ม / ระบบวาด / ภาพเติม / แก้จุดคลิก) เพื่อประเมินแผนที่อื่น และจุดที่ยังยืด/โหว่ตามจริง
+
+## จาก Claudy ก่อนส่ง
+ฐาน 63adf864 · อ่าน:
+- `/Users/agapae/agapae-work/.claude-worktrees/.codex-worktrees/20261222T060318Z-09e654d8/output/coordination/2026-12-22-blockout/BP3/NOTES.md`
+- `/Users/agapae/agapae-work/.claude-worktrees/.codex-worktrees/.codex-worktrees/20261222T063312Z-6a324b97/output/coordination/2026-12-22-blockout/LT1/NOTES.md` (มี `capture.py` / `walk.py` ใช้ซ้ำได้ เสิร์ฟพอร์ต 8894 · พอร์ต 8942 เป็นของคุณเป้ ห้ามใช้/ห้ามปิด)
+แสงมี 2 ระดับ: `?light=1` อ่อน และ `?light=2` ชัด (Claudy เพิ่มหลัง NOTES เขียน: ชั้นหรี่สีม่วง + ช่องสว่างรอบไฟ + ลำแสงประตู และรวมชิ้นภาพแยกลงพื้นที่แคชไว้ ดู `src/route-blockout/courtyard-light.js`, `litGround` ใน `src/frontier.js`) → 2B ต้องใช้ได้กับ `?blockout=1&depth=1` เดี่ยวๆ และคู่กับ `&light=2` · ถ่ายหลักฐานทั้งสองแบบ
+ห้าม revert งานแสง · โฟลเดอร์หลักฐานถูก ignore แล้ว
