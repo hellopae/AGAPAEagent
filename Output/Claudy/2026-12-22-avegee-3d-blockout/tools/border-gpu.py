@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image,ImageDraw
 R=Path('/Users/agapae/agapae-work/.claude-worktrees/town-center')
 I=(R/'index.html').read_text()
-HTML='<!doctype html><html><head>'+re.search(r'<script type="importmap">.*?</script>',I,re.S)[0]+''.join(re.findall(r'<style.*?</style>|<link[^>]*stylesheet[^>]*>',I,re.S))+'</head><body style="margin:0"><div id="host" style="position:fixed;inset:0"></div></body></html>'
+HTML='<!doctype html><html><head>'+re.search(r'<script type="importmap">.*?</script>',I,re.S)[0]+''.join(re.findall(r'<style.*?</style>|<link[^>]*stylesheet[^>]*>',I,re.S))+'<style>#host,#host .dungeon-view{height:100vh!important;max-height:100vh;min-height:0;box-sizing:border-box}#host .dungeon-stage{height:calc(100vh - 2px)!important;min-height:0;max-height:none}</style></head><body style="margin:0"><div id="host" style="position:fixed;inset:0"></div></body></html>'
 MOUNT="""async([route,x,y])=>{
  const v=await import('./src/dungeon-view.js'),z=await import('./src/zone-travel.js'),art=await import('./src/art.js');
  const [zone,to]=route.split(':');art.bindZone(()=>zone);await v.prepareDungeonRoute?.(route);
