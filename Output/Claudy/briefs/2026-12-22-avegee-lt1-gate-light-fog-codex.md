@@ -24,3 +24,7 @@
 4. เวลาวาดก่อน/หลังที่จุดหนักสุด DPR 1/2 (เป้า: เพิ่มไม่เกิน 1.5 ms ต่อเฟรมบน GPU จริง Claudy วัดซ้ำ)
 5. import map/เลขเวอร์ชันครบ และเทสต์ที่อ้าง `frontier` หรือ `index.html` ผ่านทั้งหมด พร้อมรายชื่อ
 6. หลักฐาน + `NOTES.md` ที่ `output/coordination/2026-12-22-blockout/LT1/`: ค่าที่ปรับได้ (ความแรงแสง ความหนาหมอก) และงานต่อแผนที่ถ้าขยาย
+
+## จาก Claudy ก่อนส่ง
+BP3 ตรวจภาพ + ความเร็วบน GPU จริงแล้วผ่าน (เทสต์เต็มกำลังรัน) · ฐาน f2a23324 · อ่าน `/Users/agapae/agapae-work/.claude-worktrees/.codex-worktrees/20261222T060318Z-09e654d8/output/coordination/2026-12-22-blockout/BP3/NOTES.md` (มี `capture.py` ใช้ซ้ำได้ เสิร์ฟพอร์ต 8894) · โฟลเดอร์หลักฐานถูก ignore แล้ว ไม่ต้องแก้ `.gitignore`
+ค่า GPU จริงของ BP3 ที่จุดฝูงบุก: DPR 1 1.6 ms, DPR 2 1.1 ms ต่อเฟรม
