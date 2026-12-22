@@ -32,7 +32,7 @@ def shots(job):
             pg.evaluate(MOUNT,[route,*s[1:]]);pg.wait_for_function("document.querySelector('.dungeon-load')?.hidden",timeout=20000);pg.wait_for_timeout(700);o.append(Image.open(io.BytesIO(pg.screenshot(clip=dict(x=240,y=90,width=480,height=300)))).convert('RGB'))
         b.close();return o
 if sys.argv[1]=='photo':
-    route=sys.argv[3] if len(sys.argv)>3 else 'asia:west';s=SPOTS[route];n=len(s)
+    route=sys.argv[3] if len(sys.argv)>3 else 'asia:west';s=SPOTS[route];route=route.split()[0];n=len(s)
     # Two browsers at most: the simple server on 8942 refuses connections beyond that.
     with ThreadPoolExecutor(2) as ex:old,new=ex.map(shots,[(q,s,route) for q in ('?blockout=0','?blockout=1')])
     W,H=480,300;im=Image.new('RGB',(W*4+10,H*((n+1)//2)))
@@ -46,8 +46,9 @@ else:
     with sync_playwright() as p:
         b=p.chromium.launch(channel='chromium',args=['--use-angle=metal','--ignore-gpu-blocklist'])
         for name,x,y,keys in SPOTS[route+' walk']:
+            real=route.split()[0]
             for tag,q in (('old','?blockout=0'),('new','?blockout=1')):
-                pg=page(b,q,2);pg.evaluate(MOUNT,[route,x,y]);pg.wait_for_function("document.querySelector('.dungeon-load')?.hidden",timeout=20000);pg.wait_for_timeout(1500)
+                pg=page(b,q,2);pg.evaluate(MOUNT,[real,x,y]);pg.wait_for_function("document.querySelector('.dungeon-load')?.hidden",timeout=20000);pg.wait_for_timeout(1500)
                 for kk in keys:pg.keyboard.down(kk)
                 r=pg.evaluate("""()=>new Promise(d=>{const o=[];let l=performance.now();const f=n=>{o.push(n-l);l=n;if(o.length<240)requestAnimationFrame(f);else{const s=o.slice(10).sort((a,b)=>a-b);d({frame:+s[s.length>>1].toFixed(1),dropped:s.filter(v=>v>25).length,of:s.length,max:+s.at(-1).toFixed(0),at:[G.zoneTravel.active.position.x*1672|0,G.zoneTravel.active.position.y*941|0]})}};requestAnimationFrame(f)})""")
                 print(name,tag,json.dumps(r),flush=True);pg.close()
