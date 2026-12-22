@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-22T19:08:41.704Z",
+  "updatedAt": "2026-12-22T22:07:14.873Z",
   "entries": [
+    {
+      "id": "wl-261222-toby-81bu",
+      "datetime": "2026-12-22T22:07:14Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "05:07",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB6-T1 travel bugs and scenes",
+      "summary": "FB6-T1 เสร็จและ push แล้ว ยังไม่ merge เข้า town-center หรือ main: branch `claude/fb6-t1-travel` หัว `e26aef4e` รวม town-center ล่าสุด (e60a964f, C1–C3) ไว้แล้ว\nworktree: /Users/agapae/agapae-work/.toby-worktrees/fb6-t1\n\nผลตรวจบน e26aef4e: เทสต์ทั้งชุด 3842/3842 ผ่าน · `scripts/verify-fb6-t1-travel."
+    },
     {
       "id": "wl-261222-toby-uezs",
       "datetime": "2026-12-22T19:08:41Z",

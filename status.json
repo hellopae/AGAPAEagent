@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:53:09.490Z",
+  "updatedAt": "2026-12-22T22:07:14.873Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "FB6-T1 travel bugs and scenes",
       "report": {
-        "when": "02:08",
-        "title": "Town tree, light beam, cleared window",
-        "body": "RR2 เสร็จทั้ง 4 รหัส commit แล้ว ยังไม่ merge ไม่ push · เทสต์ทั้งชุด 3796/3796 ผ่าน (ฐานก่อนแก้ 3790/3790)\n\n**Branch** `claude/rr2-town-beam-window` ที่ `/Users/agapae/agapae-work/.toby-worktrees/rr2` แตกจาก `42c84d43`\n- `4dac7464` R1+R4 · `00327464` R10b · `47537d37` R11 · `b25817ca` cache id\n\n**แต่ละรหัส** (ดูภาพจาก Chromium GPU จริงแล้ว)\n- **R1** ใช้ทาง \"ต้นไม้จางเหลือ 0.45\" ไม่วาดยามาทับ เพราะต้นไม้ที่บังเป็นสไปรต์แยก จางแล้วเห็นพื้นและยามาชัด ไม่ได้ใช้ทางเงาร่าง 0.3 · มีสองเกณฑ์เปิด/ปิดกันกะพริบ · อาคารเหมือนเดิม\n- **R4** เอา `red-tree-west-tree-03` ออกเฉพาะโครงใหม่ ไม่ได้วาดติดในภาพพื้น ไม่มีตัวชนหรือเงาอบ · `?blockout=0` ยังมีต้นนี้ · ต้นอื่นอยู่ครบ\n- **R10b** ลำแสงวาดบน canvas ใหม่ `src/mirror-beam-fx.js` ไม่ใช้ filter · เวลาวาด JS เฉลี่ย 0.17 ms สูงสุด 0.4 ms, 60.3 fps (ซ่อนลำแสง …"
+        "when": "05:07",
+        "title": "FB6-T1 travel bugs and scenes",
+        "body": "FB6-T1 เสร็จและ push แล้ว ยังไม่ merge เข้า town-center หรือ main: branch `claude/fb6-t1-travel` หัว `e26aef4e` รวม town-center ล่าสุด (e60a964f, C1–C3) ไว้แล้ว\nworktree: /Users/agapae/agapae-work/.toby-worktrees/fb6-t1\n\nผลตรวจบน e26aef4e: เทสต์ทั้งชุด 3842/3842 ผ่าน · `scripts/verify-fb6-t1-travel.py` (Chromium 390x844, หน่วงภาพ .webp 1.5 วินาที) 7/7 ผ่าน คือประตู 1→2, 2→3, 3→4 ถึงโซนถัดไปจากการเดินครั้งเดียว, ฉากถ้ำและสังเวียน 3-4, เดินกลับ 2→1 และ 3→2\n\nข้อที่ควรบอกคุณเป้\n- หน้า preloading เดิมของเกมไม่มีภาพประกอบ มีแค่ชื่อเกม แถบความคืบหน้า จำนวนไฟล์ และข้อความ ใบงานเขียนว่า \"with art\" ผมใช้หน้าเดิม ไม่ได้ออกแบบใหม่\n- EV32 ไม่ได้ทำซ้ำอาการตรงๆ สาเหตุสรุปจากโค้ด\n\nรายข้อ (สาเหตุ → แก้ → ตรวจ)\n- EV31: ทำซ้ำได้บนโค้ดเดิม (ยังอยู่โซน 1) สาเหตุคือ `startMapJourney` ยอมข้ามเฉพาะตอนหน้าต่างชายแ …"
       }
     },
     {
