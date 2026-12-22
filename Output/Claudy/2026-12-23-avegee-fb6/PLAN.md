@@ -9,7 +9,7 @@ Claude (Toby) 1 งาน + Codex 1 งานพร้อมกัน · ฐา�
 | 3 | T2 ฉากต่อสู้ | Toby | BA1 BA2 BA3 BA4 BA5 BA7 EV10 EV13 EV20 EV25 | ต่อจาก T1 |
 | 4 | C2 ภาพวาด + ท่าพุ่งชน | Codex | EV26 BA6 ZB7a | รวมแล้ว 04:40 (Claudy ขยายไฟตอนชน) |
 | 5 | T3 เนื้อเรื่องชายแดน 1–2 และกวนอู | Toby | EV8 EV9a EV9b EV14a EV14b EV15 EV17 EV18 EV21 EV22 EV23 EV24 EV27 EV28 EV29 EV30 EV34 ZB4a ZB4b | ต่อจาก T2 |
-| 6 | C3 วงกลม profile + แถบทีม | Codex | ZB5 ZB7b EV7 EV3b EV3c EV3d | กำลังทำ |
+| 6 | C3 วงกลม profile + แถบทีม | Codex | ZB5 ZB7b EV7 EV3b EV3c EV3d | รวมแล้ว 05:10 · Codex ว่างจึงเริ่ม ZG3 (ประตูโซน 3) ก่อนคิว |
 | 7 | ห้องโซน 1 เป็นค่าปกติ + merge main | Dale/Claudy | ZA9 | หลัง C1 ผ่าน |
 | 8 | ห้องโซน 2 → ZG3 ประตูโซน 3 → โซน 3–4 → BL1/BL2 แสงฉากต่อสู้/สอบสวน → framerate แผนที่ → Trailer | — | (คิวเดิม) | รอ |
 
