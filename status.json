@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:36:23.782Z",
+  "updatedAt": "2026-12-23T22:45:21.686Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FX2 moving water in all scenes",
+      "status": "working",
+      "task": "BL2 court light pilot",
       "report": {
         "when": "05:36",
         "title": "FX2 moving water in all scenes",
