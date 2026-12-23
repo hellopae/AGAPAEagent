@@ -1,12 +1,12 @@
 # ใบงาน Codex LTZ3 (2A): แสงชัดทั้งเมืองโซน 3 (`west`)
 
-งบเวลา ≤ 75 นาที · ฐาน = HEAD ของ worktree ที่ได้รับ (branch `claude/town-center` commit `@@BASE@@`: โครง 3D ครบทั้งเมืองโซน 3) · เขียนบน branch ของ run แล้วหยุด ห้าม merge/push main · ใกล้หมดเวลาให้ส่งส่วนที่เสร็จและบอกว่าอะไรค้าง
+งบเวลา ≤ 75 นาที · ฐาน = HEAD ของ worktree ที่ได้รับ (branch `claude/town-center` commit `5628e780`: โครง 3D ครบทั้งเมืองโซน 3) · เขียนบน branch ของ run แล้วหยุด ห้าม merge/push main · ใกล้หมดเวลาให้ส่งส่วนที่เสร็จและบอกว่าอะไรค้าง
 
 ## บริบท
 คุณเป้เลือกแสงแบบ **"ชัด"** ใช้ระบบเดิม `src/route-blockout/town-light.js` + ข้อมูลต่อโซนแบบ `town-light-asia.js` (เพิ่ม `town-light-west.js` ลงใน `profiles`) **ไม่คัดลอกเป็นชุดที่สอง** · ผลของ `th` และ `asia` เท่าเดิมทุกค่า
 - ค่าที่ Claudy ปรับแล้วสำหรับหิมะ: `src/route-blockout/courtyard-west.js` (ลานประตูโซน 3) และ `west` ใน `route-light.js` · เมืองให้ความรู้สึกเดียวกัน แต่พื้นเมืองถูกหรี่ใน `town-grade.js` แล้ว และมีหมอก `addZ3FogLayers` อยู่ก่อน จึงต้องหาค่าม่านที่พอดีจากภาพ
-- ภาพอ้างอิงความชัด: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-22-3d-blockout/` ไฟล์ขึ้นต้น 20, 21 (เมืองโซน 1) และ 46 (ลานประตูโซน 3) · ก่อนใส่แสง: `52-zone3-town-centre.jpg`
-- รายการแหล่งแสงที่วัดแล้ว + ตัวเก็บภาพ: `@@TZ3B@@/output/coordination/2026-12-23-blockout/TZ3b/` (`NOTES.md` รายการจุดแสง)
+- ภาพอ้างอิงความชัด: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-22-3d-blockout/` ไฟล์ขึ้นต้น 20, 21 (เมืองโซน 1) และ 46 (ลานประตูโซน 3) · ก่อนใส่แสง: `52-zone3-town-centre.jpg`, `53-zone3-town-outer.jpg`
+- รายการแหล่งแสงที่วัดแล้ว + ตัวเก็บภาพ: `/Users/agapae/agapae-work/.claude-worktrees/.codex-worktrees/20261223T021114Z-e2a6234c/output/coordination/2026-12-23-blockout/TZ3b/` (`lights.md`, `lightstudy.webp`)
 
 ## งาน (เฉพาะเมือง `west` เปิดเมื่อ `?blockout=1` และไม่มี `light=0`)
 1. ม่านโพล้เพล้น้ำเงินเข้มคลุมพื้น อาคาร ต้นไม้ ตัวละครไปด้วยกัน เปิดสว่างรอบแหล่งแสง · ป้าย บทพูด วงเลือก ปุ่ม ไม่มืด
