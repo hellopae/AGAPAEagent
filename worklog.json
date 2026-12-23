@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T14:04:35.978Z",
+  "updatedAt": "2026-12-23T15:27:44.981Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-e4pi",
+      "datetime": "2026-12-23T15:27:44Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "22:27",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB8-T2 talk scenes everywhere",
+      "summary": "FB8-T2 เสร็จตามขอบเขตหลัก มีข้อยกเว้นและข้อที่ยังไม่ได้ตรวจตามด้านล่าง\n\n- commit สุดท้าย: `9375236d` บน `claude/fb8-t2` (push แล้ว ยังไม่ merge) รวม 5 commit: a706b635, db28ee39, 2d457d14, c5b8ad67, 9375236d\n- เทสต์เต็มบน commit สุดท้าย: 4139/4139 ผ่าน\n- ดูในเกมจริง: 1792 px, 390 px (ไทย และรอบอังกฤ"
+    },
     {
       "id": "wl-261223-toby-f762",
       "datetime": "2026-12-23T14:04:35Z",
