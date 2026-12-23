@@ -15,6 +15,9 @@
 - พลังสะกดจิต / Hypnosis
 - พลังฟื้นฟู / Restoration
 - กระบองพิทักษ์ / Guardian Club (กุมภัณฑ์)
+- ง้าวมังกรพิทักษ์ / Guardian Dragon Blade (กวนอู) — ชื่อใหม่ คุณเป้ตกลง 23 ธ.ค.
+- ตะเกียงล่าอสูร / Demon Hunter's Lantern (แวน เฮลซิง) — ชื่อใหม่
+- โล่พลังงานพิทักษ์ / Guardian Energy Shield (WATSON-03) — ชื่อใหม่
 - ทวารบาลยืนรับแค้น / Gatekeeper's Stand * (กุมภัณฑ์)
 
 ## 3. บอส
