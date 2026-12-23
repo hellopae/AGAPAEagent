@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T00:05:55.549Z",
+  "updatedAt": "2026-12-23T01:52:03.680Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-95cx",
+      "datetime": "2026-12-23T01:52:03Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "08:52",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB6-T3 border story and Guan Yu",
+      "summary": "FB6-T3 is finished and pushed, not merged. Branch `claude/fb6-t3-story`, head cc79d18c, base fe62ed77, worktree `/Users/agapae/agapae-work/.toby-worktrees/fb6-t3`.\n\n**Per code (cause -> change, check, commit)**\n\n| Code | Change | Checked by | Commit |\n|---|---|---|---|\n| EV8 | Court-like arena page "
+    },
     {
       "id": "wl-261223-toby-gnoe",
       "datetime": "2026-12-23T00:05:55Z",

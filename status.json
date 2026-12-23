@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:14:47.437Z",
+  "updatedAt": "2026-12-23T01:52:03.680Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "FB6-T3 border story and Guan Yu",
       "report": {
-        "when": "07:05",
-        "title": "FB6-T2 battle screen fixes",
-        "body": "The test-wait command has finished. It only polled for the full-suite result that is already in the delivered report (3855 pass, 0 fail), so nothing changes and no further action is needed."
+        "when": "08:52",
+        "title": "FB6-T3 border story and Guan Yu",
+        "body": "FB6-T3 is finished and pushed, not merged. Branch `claude/fb6-t3-story`, head cc79d18c, base fe62ed77, worktree `/Users/agapae/agapae-work/.toby-worktrees/fb6-t3`.\n\n**Per code (cause -> change, check, commit)**\n\n| Code | Change | Checked by | Commit |\n|---|---|---|---|\n| EV8 | Court-like arena page with a reward box -> the T1 talk scene over the live, paused border road where Yama stands; new lines; \"ไว้คราวหน้า\"/\"เริ่มประลอง\" | browser play-through | a1a761bd, ff3914ee, 4a01e54e (English name plate) |\n| EV9a | Removed `restBeforeWaves`; wave 5 runs straight into 6 on every border; progress still saved silently | play-through, tests | a936b7ce |\n| EV9b | Border 1-2 merchant moved onto the road before the turn; talking opens his shop | walked to him in browser | 40f3c90e |\n| EV14a | New lin …"
       }
     },
     {
