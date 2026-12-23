@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:05:51.201Z",
+  "updatedAt": "2026-12-23T00:05:55.549Z",
   "agents": [
     {
       "id": "claudy",
@@ -310,7 +310,7 @@
       "report": {
         "when": "07:05",
         "title": "FB6-T2 battle screen fixes",
-        "body": "FB6-T2 is built, pushed on `claude/fb6-t2-battle` (head 1bc0410e, not merged). Full suite on that head: 3855 pass, 0 fail. One target is not met: BA2's \"at most 2% late frames in attacks\".\n\nWorktree: `/Users/agapae/agapae-work/.toby-worktrees/fb6-t2`\nThai note: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-23-avegee-fb6-t2-battle.md` (not committed by me)\nScreenshots: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-23-avegee-fb6-t2-shots/`\n\n**Per code (cause; fix; check; commit)**\n- BA2: large pictures scanned on the main thread, sheets decoded at the blow, sounds started during a stalled frame, arena shown before ready. Scan a small copy, decode ahead, book sounds on the audio clock, reveal when ready. Timed in the real game (table bel …"
+        "body": "The test-wait command has finished. It only polled for the full-suite result that is already in the delivered report (3855 pass, 0 fail), so nothing changes and no further action is needed."
       }
     },
     {
