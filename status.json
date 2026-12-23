@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:43:12.809Z",
+  "updatedAt": "2026-12-23T23:51:35.063Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "BL2 court light pilot",
+      "status": "working",
+      "task": "PF6 framerate whole game",
       "report": {
         "when": "06:43",
         "title": "BL2 court light pilot",
