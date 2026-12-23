@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:08:01.883Z",
+  "updatedAt": "2026-12-23T08:14:35.643Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FB7-T2 walk back into gate court",
+      "status": "working",
+      "task": "TA4 guard names, monkey reactions",
       "report": {
         "when": "14:08",
         "title": "FB7-T2 walk back into gate court",
