@@ -4,7 +4,7 @@
 
 ## บริบท
 TZ4a ทำส่วนกลาง (x 1240–2580) แล้ว งานนี้ใช้ระบบเดิมทำส่วนที่เหลือ **ห้ามสร้างระบบที่สอง** และห้ามใช้พิกัดโซนอื่นแทนการวัดจากภาพ
-- วิธีทำต่อ + ตัวเก็บภาพ + ตัวตรวจ: `@@TZ4A@@` (`NOTES.md` และสคริปต์) · ตัวตรวจที่ตรึงช่วง x และจำนวนอาคารต้องขยายให้ครบทั้งเมือง
+- วิธีทำต่อ + ตัวเก็บภาพ + ตัวตรวจ: `/Users/agapae/agapae-work/.claude-worktrees/.codex-worktrees/20261223T094312Z-4a14a333/output/coordination/2026-12-23-zone4/TZ4a/` (`NOTES.md` และสคริปต์) · ตัวตรวจที่ตรึงช่วง x และจำนวนอาคารต้องขยายให้ครบทั้งเมือง
 - ภาพพื้น 1 px = 1 หน่วย: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-22-avegee-3d-blockout/input/town-zone4-ground.jpg`
 - ภาพหลัง TZ4a (เขียว = พื้นเดินตอนนี้): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-22-avegee-3d-blockout/input/town-zone4-after-tz4a.jpg`
 - จุดที่ตัวละครทับของด้านหน้า (เหลือง): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-22-avegee-3d-blockout/input/town-zone4-front-objects.jpg` · ตัวช่วยหา ไม่ใช่รายการครบ
