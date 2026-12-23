@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T21:58:22.141Z",
+  "updatedAt": "2026-12-23T22:02:19.218Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-hjv7",
+      "datetime": "2026-12-23T22:02:19Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "05:02",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FX2 moving water in all scenes",
+      "summary": "กำลังวัดทุกห้องอีกรอบในโหมดกราฟิกสูง (เครื่อง Mac ใช้โหมดประสิทธิภาพเป็นค่าเริ่มต้น รอบก่อนจึงยังไม่ครอบคลุมโหมดสูง) จะทำต่อเมื่อจบ"
+    },
     {
       "id": "wl-261223-toby-cgxq",
       "datetime": "2026-12-23T21:58:22Z",
