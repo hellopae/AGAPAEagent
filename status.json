@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:39:29.646Z",
+  "updatedAt": "2026-12-23T17:41:57.577Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FB8-T3 Kuroha fight and fixes",
+      "status": "working",
+      "task": "FB9-T4 people stand in talk scenes",
       "report": {
         "when": "00:39",
         "title": "FB8-T3 Kuroha fight and fixes",
