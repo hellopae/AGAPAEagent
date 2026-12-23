@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T01:52:03.680Z",
+  "updatedAt": "2026-12-23T02:49:08.308Z",
   "entries": [
+    {
+      "id": "wl-261223-dale-ajth",
+      "datetime": "2026-12-23T02:49:08Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "09:49",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Dale reviews before merge to main",
+      "summary": "## ผลรีวิว AVEGEE ZA9: FIX LIST\n\nตรวจ `main` 7eab249c ถึง `5e17886e` (99 commits, 545 ไฟล์, merge-tree ไม่มีข้อขัดแย้ง) · แก้ข้อ 1–2 ก่อนรวม (เล็กทั้งคู่) ข้อ 3–4 แก้ทีหลังได้ · ในรายการที่ทดสอบไม่พบเซฟเสีย ของหาย รางวัลซ้ำ หรือเกมค้าง\n\n**1. [ก่อนรวม] ฉากชายแดนยังโผล่หลังหน้าต่างในเมือง**\n- ที่: `sr"
+    },
     {
       "id": "wl-261223-toby-95cx",
       "datetime": "2026-12-23T01:52:03Z",

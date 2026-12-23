@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:11:47.955Z",
+  "updatedAt": "2026-12-23T02:49:08.308Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,12 +278,12 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Dale reviews before merge to main",
       "report": {
-        "when": "14:03",
-        "title": "Dale FB5 merge3 VO2 + A4",
-        "body": "**PASS** ใบงาน FB5 merge3 (VO2 + A4) merge และ push เข้า AVEGEE main ครบ ทั้งสองชุด\n\n**commit main ใหม่ (ฐานเดิม `45dfc7e1` → ตอนนี้ `397483f6` push แล้ว):**\n- `949dfe7f` merge A4 (`d622ed33`) ไม่มี conflict\n- `7c0e4788` merge VO2 (`3264191b`) มี conflict ที่ index.html (cache tag) แก้แล้ว\n- `397483f6` แก้ลำดับ tag, ถอดโฟลเดอร์หลักฐาน VO2 ออกจาก git และใส่ .gitignore\n\n**เทสต์:** `node --test --test-concurrency=6 tests/*.test.mjs` บนผล merge ได้ 3561 จาก 3561 fail 0\n- รอบแรก fail 1 ข้อ คือ `tw2-enemy-walk-vertical` ผมวาง `-vo2` ไว้ก่อน `-cb1` ในแท็ก ui.js ซึ่งผิดรูปแบบที่เทสต์ต้องการ ย้ายไปตำแหน่งเดียวกับกิ่ง VO2 (หลัง `fb3t7`) แล้วรันเต็มใหม่ผ่านหมด\n- หลังจากนั้นผมเปลี่ยนแค่ `.gitignore` กับถอดไฟล์หลักฐานออกจาก git ไม่ได้รันเต็มซ้ำ\n- ผมเริ่มรันเทสต์ชุดที่เกี่ยวกับ gitignore/ls-files เพิ่ม  …"
+        "when": "09:49",
+        "title": "Dale reviews before merge to main",
+        "body": "## ผลรีวิว AVEGEE ZA9: FIX LIST\n\nตรวจ `main` 7eab249c ถึง `5e17886e` (99 commits, 545 ไฟล์, merge-tree ไม่มีข้อขัดแย้ง) · แก้ข้อ 1–2 ก่อนรวม (เล็กทั้งคู่) ข้อ 3–4 แก้ทีหลังได้ · ในรายการที่ทดสอบไม่พบเซฟเสีย ของหาย รางวัลซ้ำ หรือเกมค้าง\n\n**1. [ก่อนรวม] ฉากชายแดนยังโผล่หลังหน้าต่างในเมือง**\n- ที่: `src/ui.js:7162` (close listener ของ `openDungeon`), ตัวแปร `:9146-9147`, ใช้ที่ `:9190`\n- อาการ: `borderRoad` ค้าง `true` หลังกลับเมือง รางวัลในเมืองมีถนนลาวาเป็นพื้นหลัง และภาพพื้นหลังเดิมถูกซ่อน\n- ทำให้เกิด: เริ่มทางชายแดน 1→2, กด Esc กลับเมือง, ให้รางวัลเด้ง (ยืนยันในเบราว์เซอร์) · กรณีแพ้ศึกบนถนนแล้วฟื้นในเมือง น่าจะเป็นด้วย (อ่านจากโค้ด)\n- วิธีแก้: ใน listener หลังเช็ค generation เพิ่ม `if (!d.open) borderRoad = false;` (ลองกับไฟล์ที่เสิร์ฟแล้ว ทาง Esc หาย)\n\n**2. [ก่อนรวม] console มี `ERR_FIL …"
       }
     },
     {
