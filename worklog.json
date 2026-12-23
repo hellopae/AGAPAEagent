@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T17:39:29.646Z",
+  "updatedAt": "2026-12-23T20:05:56.417Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-bvwi",
+      "datetime": "2026-12-23T20:05:56Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "03:05",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB9-T4 people stand in talk scenes",
+      "summary": "FB9-T4 ทำครบตามลำดับในใบงานแล้ว · branch `claude/fb9-t4` commit `246dc838` push แล้ว ยังไม่ merge · พอร์ต 8951 ปิดแล้ว ไม่ได้แตะ 8942\n\n**ที่ได้**\n- SA3: PHANTOM-404 เป็นเงาดำขอบม่วงก่อนเปิดโปง หลังเปิดโปงเป็นรูปจริง\n- SA1, SA2, SA5: ยามาและคนที่พูดยืนในฉากหลังฉากคุย บนแท่นตัดสิน ศาล ลานต่อสู้ ท่าเรื"
+    },
     {
       "id": "wl-261223-toby-3jzi",
       "datetime": "2026-12-23T17:39:29Z",
