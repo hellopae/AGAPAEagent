@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:42:07.829Z",
+  "updatedAt": "2026-12-23T09:42:23.643Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,8 +69,8 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "done",
-      "task": "Reese fact-check RW2/RW3 script",
+      "status": "working",
+      "task": "Fact-check guard histories",
       "report": {
         "when": "20:07",
         "title": "Reese fact-check RW2/RW3 script",
