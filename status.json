@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:49:08.308Z",
+  "updatedAt": "2026-12-23T04:58:48.853Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FB6-T3 border story and Guan Yu",
+      "status": "working",
+      "task": "FB7-T1 border gates and fire",
       "report": {
         "when": "08:52",
         "title": "FB6-T3 border story and Guan Yu",
