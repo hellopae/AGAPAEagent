@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T20:05:56.417Z",
+  "updatedAt": "2026-12-23T21:34:00.969Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-h5hl",
+      "datetime": "2026-12-23T21:34:00Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "04:34",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FX2 moving water in all scenes",
+      "summary": "กำลังวัดเฟรมช้าของห้องทุกห้องอยู่ (ทีละห้อง เพื่อไม่ให้ตัวเลขเพี้ยน) จะทำต่อเมื่อคำสั่งเบื้องหลังจบ"
+    },
     {
       "id": "wl-261223-toby-bvwi",
       "datetime": "2026-12-23T20:05:56Z",
