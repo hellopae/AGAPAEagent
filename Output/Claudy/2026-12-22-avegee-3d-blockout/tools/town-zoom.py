@@ -14,7 +14,7 @@ with sync_playwright() as p:
         pg=b.new_page(viewport={'width':1440,'height':900});pg.on('pageerror',lambda e:print('ERR',str(e)[:200]));pg.route('**/index.html*',html);pg.goto('http://127.0.0.1:'+PORT+'/index.html?blockout=1')
         pg.evaluate("""async([zone,X,Y])=>{
  const game=await import('./src/game.js'),data=await import('./src/data.js'),art=await import('./src/art.js'),scene=await import('./src/scene.js'),w=await import('./src/walk.js?v=k1d'),F=await import('./src/route-blockout/town-floor.js');
- const g=game.createGame();g.zone=zone;await F.prepareTown(zone);g.save=()=>true;g.onChange=()=>{};data.syncSceneZone(zone);w.resetWalk();art.bindZone(()=>g.zone);
+ const g=game.createGame();g.zone=zone;await F.prepareTown(zone,true);g.save=()=>true;g.onChange=()=>{};data.syncSceneZone(zone);w.resetWalk();art.bindZone(()=>g.zone);
  g.stations=data.STATIONS.map(def=>({def,slots:[],build:0,fire:0}));g.paused=true;g.syncBlocks(true);
  const cx=cv.getContext('2d'),W=1440,H=900,z=1.6;
  for(let i=0;i<90;i++){scene.setMapViewport(cv,{width:W,height:H,sx:z,sy:z,tx:W/2-X*z,ty:H/2-Y*z});Object.assign(g.player,{x:X,y:Y,face:1,tx:null,ty:null});scene.render(cx,g,i*16,null,null);await new Promise(r=>setTimeout(r,30));}}""",[zone,X,Y])
