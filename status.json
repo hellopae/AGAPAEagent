@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:42:23.643Z",
+  "updatedAt": "2026-12-23T09:45:30.269Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,12 +69,12 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Fact-check guard histories",
       "report": {
-        "when": "20:07",
-        "title": "Reese fact-check RW2/RW3 script",
-        "body": "**PASS** (หลังแก้เอง 5 จุดในไฟล์ RW2) · โหมด build รอบเดียว · ครอบทั้ง RW2 และ RW3\n\nผลเต็มอยู่ท้ายไฟล์ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw2-orochi-kusanagi-script.md` หัวข้อ `## Reese fact-check 20 ธ.ค.` ไม่ได้แก้ RW3 (`/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw3-souvenir-text.md`)\n\n**ข้อที่ผิดจริง (แก้แล้ว):** Rae ระบุว่าชื่อเดิม \"อาเมะโนะมุราคุโมะ\" และชื่อ \"คุซานางิ\" มาทีหลังเป็นตำนานจาก Kojiki ซึ่งผิด\n- Kojiki เรียกดาบว่า คุซานางิ (草那藝之大刀) ตั้งแต่ตอนพบ ชื่อเดิมคือ ทสึมูการิ และไม่มีชื่ออาเมะโนะมุราคุโมะ\n- ชื่ออาเมะโนะมุราคุโมะและการเปลี่ยนเป็นคุซานางิในสมัยยามาโตะทาเครุมาจาก Nihon Shoki บันทึกประกอบ (一書) เท่านั้น\n- เนื้อบทฉากมอบดาบไม่ผิด เพราะซูซาโนโอะไม่ระบุว่าใครตั้งชื่อ จึงคงไว้ แก้เฉพาะป้ายที่มา\n\n**แก้เองใ …"
+        "when": "16:45",
+        "title": "Fact-check guard histories",
+        "body": "FIX LIST\n\npath บทอยู่ใต้ `~/agapae-work/.claude-worktrees/town-center/src/` (อ่านอย่างเดียว ไม่ได้แก้อะไร)\n\n1. **A2 แวน เฮลซิง เผยเรื่องก่อนเวลา**\n   - ประโยค: ตั้งแต่ \"เขาเคยเชื่อว่ารู้ทันทุกเสียงกล่อม...\" จนจบการ์ด เป็นเหตุการณ์หลังชนะ (`z3c-frontier.js:155-166`)\n   - หลักฐาน: `game.js:3704-3705` ใส่เขาเข้า roster ตั้งแต่เริ่มศึก และ `history-unlock.js:58` เปิดการ์ดทันที แพ้แล้วถูกถอด (`game.js:6083-6085`) แต่การ์ดที่บันทึกว่าเปิดแล้วไม่ปิดกลับ\n   - แก้ (แนะนำ คงข้อความเดิมได้ ให้ Dale ทำพร้อมเทสต์) ที่ `history-unlock.js:58`:\n     `for (const z of HISTORY_ZONES) if (seen[`met:guard@${z}`] || (roster[`${z}:guard`] && !roster[`${z}:guard`].breachGuest)) open.add(`guard@${z}`);`\n   - ถ้าไม่แก้โค้ด ใช้ข้อความนี้แทนทั้งการ์ด (`z3c-frontier.js:80, 82, 88`)\n     - TH: \"แวน เฮลซิงเป็นหมอที่ตามว …"
       }
     },
     {

@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T09:42:07.829Z",
+  "updatedAt": "2026-12-23T09:45:30.269Z",
   "entries": [
+    {
+      "id": "wl-261223-reese-600t",
+      "datetime": "2026-12-23T09:45:30Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "16:45",
+      "agent": "reese",
+      "agentName": "Reese",
+      "agentImg": "avatars/Reese.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "Fact-check guard histories",
+      "summary": "FIX LIST\n\npath บทอยู่ใต้ `~/agapae-work/.claude-worktrees/town-center/src/` (อ่านอย่างเดียว ไม่ได้แก้อะไร)\n\n1. **A2 แวน เฮลซิง เผยเรื่องก่อนเวลา**\n   - ประโยค: ตั้งแต่ \"เขาเคยเชื่อว่ารู้ทันทุกเสียงกล่อม...\" จนจบการ์ด เป็นเหตุการณ์หลังชนะ (`z3c-frontier.js:155-166`)\n   - หลักฐาน: `game.js:3704-3705` "
+    },
     {
       "id": "wl-261223-rae-1nti",
       "datetime": "2026-12-23T09:42:07Z",
