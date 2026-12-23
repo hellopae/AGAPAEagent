@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:05:55.549Z",
+  "updatedAt": "2026-12-23T00:14:47.437Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FB6-T2 battle screen fixes",
+      "status": "working",
+      "task": "FB6-T3 border story and Guan Yu",
       "report": {
         "when": "07:05",
         "title": "FB6-T2 battle screen fixes",
