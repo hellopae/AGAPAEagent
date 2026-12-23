@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T21:34:00.969Z",
+  "updatedAt": "2026-12-23T21:35:51.647Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-jiw0",
+      "datetime": "2026-12-23T21:35:51Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "04:35",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FX2 moving water in all scenes",
+      "summary": "กำลังวัดห้องทุกห้องใหม่อยู่ (รอบแรกส่งชื่อห้องผิดรูปแบบ จึงได้ผลแค่บางห้อง) จะทำต่อเมื่อจบ"
+    },
     {
       "id": "wl-261223-toby-h5hl",
       "datetime": "2026-12-23T21:34:00Z",
