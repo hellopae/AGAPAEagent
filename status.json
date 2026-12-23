@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:52:03.680Z",
+  "updatedAt": "2026-12-23T02:11:47.955Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,8 +278,8 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "done",
-      "task": "Dale FB5 merge3 VO2 + A4",
+      "status": "working",
+      "task": "Dale reviews before merge to main",
       "report": {
         "when": "14:03",
         "title": "Dale FB5 merge3 VO2 + A4",
