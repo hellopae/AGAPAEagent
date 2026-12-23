@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:05:56.417Z",
+  "updatedAt": "2026-12-23T20:10:26.372Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FB9-T4 people stand in talk scenes",
+      "status": "working",
+      "task": "FX2 moving water in all scenes",
       "report": {
         "when": "03:05",
         "title": "FB9-T4 people stand in talk scenes",
