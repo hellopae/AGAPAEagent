@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T08:54:41.156Z",
+  "updatedAt": "2026-12-23T09:42:07.829Z",
   "entries": [
+    {
+      "id": "wl-261223-rae-1nti",
+      "datetime": "2026-12-23T09:42:07Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "16:42",
+      "agent": "rae",
+      "agentName": "Rae",
+      "agentImg": "avatars/Rae.png",
+      "pipeline": "design",
+      "status": "done",
+      "title": "GH1 guard histories rewrite",
+      "summary": "เสร็จแล้วครับ ไฟล์อยู่ที่ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-23-avegee-guard-history.md` (มีบรรทัดหลักฐานของการ์ดแต่ละประโยค) ไม่ได้แก้ไฟล์ใน repo เกม\n\n## ส่วน A (ใส่ใน `CHARACTER_HISTORY` ของ `e1-content.js`)\n\n**`guard@asia` · กวนอู / Guan Yu**\nกวนอูเฝ้าประตูบู"
+    },
     {
       "id": "wl-261223-toby-cnb9",
       "datetime": "2026-12-23T08:54:41Z",

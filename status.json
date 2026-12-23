@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:54:41.156Z",
+  "updatedAt": "2026-12-23T09:42:07.829Z",
   "agents": [
     {
       "id": "claudy",
@@ -123,11 +123,11 @@
         "ส่งต่อให้ Vera"
       ],
       "status": "done",
-      "task": "Rae RW2/RW3 script TH/EN",
+      "task": "GH1 guard histories rewrite",
       "report": {
-        "when": "20:00",
-        "title": "Rae RW2/RW3 script TH/EN",
-        "body": "เขียนครบทั้ง 2 ไฟล์แล้ว ทั้งสองฉบับเป็นร่างที่ยังไม่ผ่าน Reese\n\n**พาธ**\n- `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw2-orochi-kusanagi-script.md`\n- `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-20-rw3-souvenir-text.md`\n\n**จำนวน**\n- RW2 มี 12 ส่วน\n  - ครบฉาก 1–8 และฉากแพ้ ตามโครง A3 ทั้งไทยและอังกฤษ\n  - ข้อมูลคดีเต็ม: ลักษณะ หลักฐานที่เห็น 2 ข้อ หลักฐานซ่อน 3 ข้อ บุญ 2 ข้อ คำให้การ 4 ข้อ ข้อความจากกระจก และผลคำตัดสิน\n  - ฉากเผยร่าง 2 หน้า มีหน้าแรกสองเวอร์ชันตามผลตัดสิน (ตรงกรรม / คลาดเคลื่อน)\n  - ข้อความในศึก: เปิดศึก ครึ่งเลือด และท่าพิเศษ 3 ท่า (ชื่อ คำเตือน คำใช้ท่า คำอธิบาย)\n  - ฉากปลดปล่อยวิญญาณ ฉากซูซาโนโอะลงมา ฉากมอบดาบ\n  - หน้าต่าง \"ได้รับดาบคุซานางิ\" แถวอาวุธ บันทึกสมุด และสำนวนย้อนหลังสำหรับเซฟเก่า\n- RW3 ครบ 7 ชิ้น แต่ …"
+        "when": "16:42",
+        "title": "GH1 guard histories rewrite",
+        "body": "เสร็จแล้วครับ ไฟล์อยู่ที่ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-23-avegee-guard-history.md` (มีบรรทัดหลักฐานของการ์ดแต่ละประโยค) ไม่ได้แก้ไฟล์ใน repo เกม\n\n## ส่วน A (ใส่ใน `CHARACTER_HISTORY` ของ `e1-content.js`)\n\n**`guard@asia` · กวนอู / Guan Yu**\nกวนอูเฝ้าประตูบูรพาและถือหน้าที่มาก่อนความเกรงใจ แม้ยมทัตเอ่ยปากขอทางก็ยังไม่ให้ผ่าน ต่อเมื่อฟันสุดแรงแล้วเห็นว่าท่านไม่มีเจตนาร้าย เขาจึงลดง้าวยอมรับ และรับปากว่าเรียกเมื่อใดก็จะมา เขาไม่ออมมือเมื่อสู้ แต่ไม่ฟันผู้ที่ล้ม\n\nGuan Yu keeps the eastern gate and puts duty before courtesy. Even when Yomathat asked for passage, he would not give it. Only after striking with all his strength and finding no ill intent in you did he lower his glaive, accept you and promise to come whenever you call. He does not hold back …"
       }
     },
     {
