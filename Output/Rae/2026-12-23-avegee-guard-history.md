@@ -46,7 +46,7 @@ Van Helsing is a physician who has followed Valdric for almost two hundred years
 
 **title:** WATSON-03
 **text:**
-WATSON-03 คือหุ่นผิวเงินเทาที่ก้าวออกมาช่วยท่านในศึกโทรจัน-9 เมื่อ HOME-67 เรียกผู้เฝ้าด่าน เขาพกแผ่นบันทึกไว้ที่แขน ตอบตามตัวอักษร และจำได้ทุกบรรทัด หลังศึกเขารับหน้าที่เฝ้านรกเครือข่ายในนามของท่าน โดยไม่ขอให้ท่านเชื่อก่อนเห็นหลักฐาน ขอเพียงให้เรียกเมื่อต้องการพยานที่ไม่ลืม
+WATSON-03 คือหุ่นผิวเงินเทาที่ก้าวออกมาช่วยท่านในศึกโทรจัน-9 เมื่อ HOME-67 เรียกผู้เฝ้าด่าน เขาพกแผ่นบันทึกไว้ที่แขน ตอบตามตัวอักษร และจำได้ทุกบรรทัด หลังศึกเขารับหน้าที่เฝ้านรกเครือข่ายในนามของท่าน โดยไม่ขอให้ท่านเชื่อเขาก่อนเห็นหลักฐาน ขอเพียงให้เรียกเมื่อต้องการพยานที่ไม่ลืม
 
 **title (EN):** WATSON-03
 **text (EN):**
@@ -95,8 +95,8 @@ WATSON-03 is a grey-silver robot who stepped out to help you against Trojan-9 wh
 - EN: "That physician who keeps the western gate. I hear he believes nothing without proof, not even himself." · "I too judge with my own eyes. The difference is that he carries a lantern and I carry a glaive."
 
 **`xz-mer-guard`** (พ่อค้า)
-- TH: "ผู้เฝ้าประตูสี่โซน ข้าขายของลำบากทุกคน ยักษ์ไม่ยอมนั่งดูของ ท่านกวนอูข้าไม่กล้าโก่งราคา ท่านหมอพลิกดูของข้าทุกชิ้น ส่วนเจ้าหุ่นจดราคาข้าไว้ทุกครั้ง ข้าเลยขึ้นราคาไม่ได้เลย"
-- EN: "Four zones, four gatekeepers, and not one easy sale. The giant will not sit down to look. With Lord Guan Yu I would not dare pad a price. The doctor turns every item over. And the machine writes my prices down each time, so I can never raise them."
+- TH: "ผู้เฝ้าด่านสี่โซน ข้าขายของลำบากทุกคน ยักษ์ไม่ยอมนั่งดูของ ท่านกวนอูข้าไม่กล้าโก่งราคา ท่านหมอพลิกดูของข้าทุกชิ้น ส่วนเจ้าหุ่นจดราคาข้าไว้ทุกครั้ง ข้าเลยขึ้นราคาไม่ได้เลย"
+- EN: "Four zones, four Gate Guards, and not one easy sale. The giant will not sit down to look. With Lord Guan Yu I would not dare pad a price. The doctor turns every item over. And the machine writes my prices down each time, so I can never raise them."
 
 ### B2. เควสต์ "ประตูสองบาน" (`kinGuard`)
 
