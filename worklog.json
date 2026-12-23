@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T22:36:23.782Z",
+  "updatedAt": "2026-12-23T23:43:12.809Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-3auj",
+      "datetime": "2026-12-23T23:43:12Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "06:43",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "BL2 court light pilot",
+      "summary": "BL2 เสร็จและ push แล้ว: branch `claude/bl2`, commit `632f061d` + `ef595ec9` (ฐาน `02eb7a58`) ยังไม่ merge\nWorktree: `/Users/agapae/agapae-work/.toby-worktrees/bl2`\nโน้ต (ยังไม่ commit ใน repo หลัก): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-24-avegee-bl2.md`\nภาพ/คลิป:"
+    },
     {
       "id": "wl-261223-toby-pdgm",
       "datetime": "2026-12-23T22:36:23Z",
