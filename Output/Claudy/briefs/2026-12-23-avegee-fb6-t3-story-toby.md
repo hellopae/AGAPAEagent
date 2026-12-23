@@ -24,5 +24,7 @@ Codes: EV8 EV9a EV9b EV14a EV14b EV15 EV17 EV18 EV21 EV22 EV23 EV24 EV27 EV28 EV
 6. **EV21** meeting Guan Yu becomes the big talk scene over border 1-2 at the gate, Guan Yu on the right facing left, with the new text, button "เข้าไปพบ".
 7. **ZB4b** "ถัดไป" in the talk box: glow on hover/focus like the other buttons of zone 1, no brown square.
 
+8. **Left over from T2** (small): the helping Yomathat's move card and the old-style zone boss ultimate cards have recordings that nothing calls - play them like the other cut-ins, with the same waiting rules (`playSkillVoice`, `VOICE_RULES`).
+
 ## Accept
 Automated play from arriving at Tanthasura to entering zone 2 with no page left out or repeated, order checked; screenshots of each changed page.
