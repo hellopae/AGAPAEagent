@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T05:58:35.030Z",
+  "updatedAt": "2026-12-23T07:08:01.883Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-jhlo",
+      "datetime": "2026-12-23T07:08:01Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "14:08",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB7-T2 walk back into gate court",
+      "summary": "FB7-T2 เสร็จแล้ว เดินย้อนกลับเจอลานประตูก่อนแล้ว push branch แล้ว ยังไม่ merge\n\n**หัว commit**\n`claude/fb7-t2` หัว `e9ff95db` (ฐาน `2d05c83e`) · worktree `/Users/agapae/agapae-work/.toby-worktrees/fb7-t2`\n- `0482eb1a` ตัวฟีเจอร์และเทสต์\n- `e9ff95db` สคริปต์เล่นจริง\n\n**สิ่งที่เปลี่ยน**\n- เดินย้อน 2→1"
+    },
     {
       "id": "wl-261223-toby-26fr",
       "datetime": "2026-12-23T05:58:35Z",
