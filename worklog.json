@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T15:27:44.981Z",
+  "updatedAt": "2026-12-23T17:25:18.476Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-lb7y",
+      "datetime": "2026-12-23T17:25:18Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "00:25",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB8-T3 Kuroha fight and fixes",
+      "summary": "กำลังรันเทสต์เต็มอยู่ เมื่อจบจะตรวจรูปนิราในหน้าศึกกับหนังสือ แล้วส่งรายงานครับ"
+    },
     {
       "id": "wl-261223-toby-e4pi",
       "datetime": "2026-12-23T15:27:44Z",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:31:55.186Z",
+  "updatedAt": "2026-12-23T17:25:18.476Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "FB8-T3 Kuroha fight and fixes",
       "report": {
-        "when": "22:27",
-        "title": "FB8-T2 talk scenes everywhere",
-        "body": "FB8-T2 เสร็จตามขอบเขตหลัก มีข้อยกเว้นและข้อที่ยังไม่ได้ตรวจตามด้านล่าง\n\n- commit สุดท้าย: `9375236d` บน `claude/fb8-t2` (push แล้ว ยังไม่ merge) รวม 5 commit: a706b635, db28ee39, 2d457d14, c5b8ad67, 9375236d\n- เทสต์เต็มบน commit สุดท้าย: 4139/4139 ผ่าน\n- ดูในเกมจริง: 1792 px, 390 px (ไทย และรอบอังกฤษ), 360 px กล่องไม่ล้น ภาพ 51 ภาพที่ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-23-fb8/t2-*.jpg`\n- รายงาน (มีตาราง ตัวละคร x โซน x ไฟล์ x ความละเอียด และรายชื่อเทสต์เดิมที่แก้): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-23-avegee-fb8-t2.md` (ยังไม่ commit ใน repo หลัก)\n- เซิร์ฟเวอร์ 8951/8952 ที่เปิดเองปิดแล้ว ไม่ได้แตะ `img/crew-combat-v1`, `src/route-blockout`, `src/town-*`\n\nตารางนับ ก่อน → หลัง (ใช้ฉากคุยรูปใหญ่)\n\n| แหล่ง | โซน  …"
+        "when": "00:25",
+        "title": "FB8-T3 Kuroha fight and fixes",
+        "body": "กำลังรันเทสต์เต็มอยู่ เมื่อจบจะตรวจรูปนิราในหน้าศึกกับหนังสือ แล้วส่งรายงานครับ"
       }
     },
     {
