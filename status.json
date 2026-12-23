@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:58:48.853Z",
+  "updatedAt": "2026-12-23T05:58:35.030Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "FB7-T1 border gates and fire",
       "report": {
-        "when": "08:52",
-        "title": "FB6-T3 border story and Guan Yu",
-        "body": "FB6-T3 is finished and pushed, not merged. Branch `claude/fb6-t3-story`, head cc79d18c, base fe62ed77, worktree `/Users/agapae/agapae-work/.toby-worktrees/fb6-t3`.\n\n**Per code (cause -> change, check, commit)**\n\n| Code | Change | Checked by | Commit |\n|---|---|---|---|\n| EV8 | Court-like arena page with a reward box -> the T1 talk scene over the live, paused border road where Yama stands; new lines; \"ไว้คราวหน้า\"/\"เริ่มประลอง\" | browser play-through | a1a761bd, ff3914ee, 4a01e54e (English name plate) |\n| EV9a | Removed `restBeforeWaves`; wave 5 runs straight into 6 on every border; progress still saved silently | play-through, tests | a936b7ce |\n| EV9b | Border 1-2 merchant moved onto the road before the turn; talking opens his shop | walked to him in browser | 40f3c90e |\n| EV14a | New lin …"
+        "when": "12:58",
+        "title": "FB7-T1 border gates and fire",
+        "body": "FB7-T1 เสร็จครบ GU1–GU6 · branch `claude/fb7-t1` หัว `fd3b9aaf` push แล้ว ยังไม่ merge · worktree `/Users/agapae/agapae-work/.toby-worktrees/fb7-t1`\n\n| ข้อ | ทำอะไร | commit |\n|---|---|---|\n| GU1 | ชื่อผู้เฝ้าด่านขึ้นถูกทุกโซน ไทย/อังกฤษ สาเหตุจริง: ตัวละคร Guard ไม่มีแถวในตาราง CREW จึงไม่มี `name` ปุ่มคุยเลยขึ้น \"คุยกับ undefined\" (จำลองได้ก่อนแก้) | 42c5b768, 1534acf5 |\n| GU2 | ไฟพิกเซลบนอาคารเสียหาย: เปลวตามเงาอาคาร ควัน สะเก็ดไฟ แสงพื้น หรี่ลงตอนซ่อม | 8ab97299 |\n| GU3 | ฉากคุยกับผู้ดูแลโซน ฉากหลังเป็นลานประตูที่เดินออกมา | b2da90a0 |\n| GU4 | ออกจากประตูแล้วเริ่มที่ต้นทางเสมอ ความคืบหน้าไม่หาย ตัดทางลัด EV32 | b09349e6 |\n| GU5 | เข้าประตูปลายทางแล้วโผล่ลานประตู (โซน 2–3 ทางซ้าย โซน 4 บันไดล่าง) หน้าต่างต้อนรับเล่นก่อน | 6ce54d36 |\n| GU6 | ผู้เฝ้าลาน: กุมภัณฑ์ (ตั้งแต่ event ปีศาจบุก)  …"
       }
     },
     {

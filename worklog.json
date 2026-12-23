@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T02:49:08.308Z",
+  "updatedAt": "2026-12-23T05:58:35.030Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-26fr",
+      "datetime": "2026-12-23T05:58:35Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "12:58",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB7-T1 border gates and fire",
+      "summary": "FB7-T1 เสร็จครบ GU1–GU6 · branch `claude/fb7-t1` หัว `fd3b9aaf` push แล้ว ยังไม่ merge · worktree `/Users/agapae/agapae-work/.toby-worktrees/fb7-t1`\n\n| ข้อ | ทำอะไร | commit |\n|---|---|---|\n| GU1 | ชื่อผู้เฝ้าด่านขึ้นถูกทุกโซน ไทย/อังกฤษ สาเหตุจริง: ตัวละคร Guard ไม่มีแถวในตาราง CREW จึงไม่มี `name`"
+    },
     {
       "id": "wl-261223-dale-ajth",
       "datetime": "2026-12-23T02:49:08Z",
