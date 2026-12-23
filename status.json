@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:33:46.441Z",
+  "updatedAt": "2026-12-23T17:39:29.646Z",
   "agents": [
     {
       "id": "claudy",
@@ -308,9 +308,9 @@
       "status": "done",
       "task": "FB8-T3 Kuroha fight and fixes",
       "report": {
-        "when": "00:33",
+        "when": "00:39",
         "title": "FB8-T3 Kuroha fight and fixes",
-        "body": "รอผลเทสต์เต็มรอบสองอยู่ครับ จบแล้วจะส่งรายงาน"
+        "body": "FB8-T3 ทำครบทุกข้อในใบงาน commit และ push แล้ว ยังไม่ merge\n\n- commit สุดท้าย: `7fba2931` บน `claude/fb8-t3` (worktree `~/agapae-work/.toby-worktrees/fb8-t3`)\n- เทสต์เต็มบน commit นี้: 4171/4171 ผ่าน (รอบแรกตก 6 ข้อ แก้แล้วรันใหม่)\n- รายงาน: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-23-avegee-fb8-t3.md` (ใน repo หลักยังแก้ค้าง ไม่ได้ commit)\n- ภาพ: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-23-fb8/t3-*`\n\n| ข้อ | สถานะ | commit |\n|---|---|---|\n| 8 (T2a–T2e จุดแก้จาก T2) | เสร็จ | 8fdb4005, 433a5a18, 82732b5c, a46d0f4b |\n| 1 EV1 คุโรฮะลงมาในศึก | เสร็จ | 228ac168 |\n| 2 EV2 วิญญาณทยอยมา | เสร็จ | cfa345e8 |\n| 3 MP2 สะพานแดง | เสร็จ (สะพาน B C E ไม่เห็นความต่างในจุดที่ลอง) | f5273edd |\n| 4 MP3 ลิงเฒ่า | เสร็จ | c166f2f1 |\n| 5 MN1 …"
       }
     },
     {
