@@ -8,7 +8,7 @@ R=Path('/Users/agapae/agapae-work/.claude-worktrees/town-center')
 def html(r):
     head=re.search(r'<script type="importmap">.*?</script>',(R/'index.html').read_text(),re.S)[0]
     r.fulfill(body='<!doctype html><html>'+head+'<body style="margin:0"><canvas id="cv" style="width:100vw;height:100vh;display:block"></canvas></body></html>',content_type='text/html')
-SPOTS={'asia':((2,'lava',[620,420]),(2,'centre',[1916,600]),(2,'east',[3250,420])),'west':((2,'centre',[1916,900]),(2,'west',[620,640]),(2,'east',[3250,560])),'cyberhell':((2,'court',[1860,700]),(2,'bridge',[1925,1200]),(2,'gate',[1860,1560]))}
+SPOTS={'asia':((2,'lava',[620,420]),(2,'centre',[1916,600]),(2,'east',[3250,420])),'west':((2,'centre',[1916,900]),(2,'west',[620,640]),(2,'east',[3250,560])),'cyberhell':((2,'court',[1860,700]),(2,'bridge',[1925,1200]),(2,'gate',[1860,1560]),(2,'west',[880,640]),(2,'east',[3220,1560]))}
 with sync_playwright() as p:
     b=p.chromium.launch(channel='chromium',args=['--use-angle=metal','--ignore-gpu-blocklist'])
     for dpr,name,XY in SPOTS.get(Z,SPOTS['asia']):
