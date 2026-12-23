@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T09:45:30.269Z",
+  "updatedAt": "2026-12-23T14:04:35.978Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-f762",
+      "datetime": "2026-12-23T14:04:35Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "21:04",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB8-T1 court freeze and battle fixes",
+      "summary": "FB8-T1 (Toby): A แก้จบ, D แก้แล้ว (ยกเว้นหัวขาดซึ่งต้องแก้ที่ไฟล์ภาพ), B ดีขึ้นแต่ไม่ถึงเป้า, C ไม่ใช่บั๊กโค้ด (ยังไม่มีไฟล์เสียง) · branch claude/fb8-t1 push แล้วที่ 81dd681a ยังไม่ merge · เทสต์ทั้งชุด 4119/4119 ผ่าน\n\n**Commit**\n- A `4b83b10b` · B `fe60aae9` · D `0cba5272` · `81dd681a` ปรับให้เทสต"
+    },
     {
       "id": "wl-261223-reese-600t",
       "datetime": "2026-12-23T09:45:30Z",
