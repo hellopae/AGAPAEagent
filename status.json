@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:07:43.722Z",
+  "updatedAt": "2026-12-23T00:05:51.201Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "FB6-T2 battle screen fixes",
       "report": {
-        "when": "05:07",
-        "title": "FB6-T1 travel bugs and scenes",
-        "body": "FB6-T1 เสร็จและ push แล้ว ยังไม่ merge เข้า town-center หรือ main: branch `claude/fb6-t1-travel` หัว `e26aef4e` รวม town-center ล่าสุด (e60a964f, C1–C3) ไว้แล้ว\nworktree: /Users/agapae/agapae-work/.toby-worktrees/fb6-t1\n\nผลตรวจบน e26aef4e: เทสต์ทั้งชุด 3842/3842 ผ่าน · `scripts/verify-fb6-t1-travel.py` (Chromium 390x844, หน่วงภาพ .webp 1.5 วินาที) 7/7 ผ่าน คือประตู 1→2, 2→3, 3→4 ถึงโซนถัดไปจากการเดินครั้งเดียว, ฉากถ้ำและสังเวียน 3-4, เดินกลับ 2→1 และ 3→2\n\nข้อที่ควรบอกคุณเป้\n- หน้า preloading เดิมของเกมไม่มีภาพประกอบ มีแค่ชื่อเกม แถบความคืบหน้า จำนวนไฟล์ และข้อความ ใบงานเขียนว่า \"with art\" ผมใช้หน้าเดิม ไม่ได้ออกแบบใหม่\n- EV32 ไม่ได้ทำซ้ำอาการตรงๆ สาเหตุสรุปจากโค้ด\n\nรายข้อ (สาเหตุ → แก้ → ตรวจ)\n- EV31: ทำซ้ำได้บนโค้ดเดิม (ยังอยู่โซน 1) สาเหตุคือ `startMapJourney` ยอมข้ามเฉพาะตอนหน้าต่างชายแ …"
+        "when": "07:05",
+        "title": "FB6-T2 battle screen fixes",
+        "body": "FB6-T2 is built, pushed on `claude/fb6-t2-battle` (head 1bc0410e, not merged). Full suite on that head: 3855 pass, 0 fail. One target is not met: BA2's \"at most 2% late frames in attacks\".\n\nWorktree: `/Users/agapae/agapae-work/.toby-worktrees/fb6-t2`\nThai note: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-23-avegee-fb6-t2-battle.md` (not committed by me)\nScreenshots: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-23-avegee-fb6-t2-shots/`\n\n**Per code (cause; fix; check; commit)**\n- BA2: large pictures scanned on the main thread, sheets decoded at the blow, sounds started during a stalled frame, arena shown before ready. Scan a small copy, decode ahead, book sounds on the audio clock, reveal when ready. Timed in the real game (table bel …"
       }
     },
     {

@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-22T22:07:14.873Z",
+  "updatedAt": "2026-12-23T00:05:51.201Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-gkbm",
+      "datetime": "2026-12-23T00:05:51Z",
+      "displayDate": "23 ธ.ค. 2569",
+      "displayTime": "07:05",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB6-T2 battle screen fixes",
+      "summary": "FB6-T2 is built, pushed on `claude/fb6-t2-battle` (head 1bc0410e, not merged). Full suite on that head: 3855 pass, 0 fail. One target is not met: BA2's \"at most 2% late frames in attacks\".\n\nWorktree: `/Users/agapae/agapae-work/.toby-worktrees/fb6-t2`\nThai note: `/Users/agapae/Documents/Work PAE/Clau"
+    },
     {
       "id": "wl-261222-toby-81bu",
       "datetime": "2026-12-22T22:07:14Z",
