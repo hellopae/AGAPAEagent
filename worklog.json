@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T22:02:19.218Z",
+  "updatedAt": "2026-12-23T22:36:23.782Z",
   "entries": [
+    {
+      "id": "wl-261223-toby-pdgm",
+      "datetime": "2026-12-23T22:36:23Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "05:36",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FX2 moving water in all scenes",
+      "summary": "FX2 เสร็จตามใบงาน: branch `claude/fx2` หัว `79bf1c2a` push แล้ว ยังไม่ merge ไม่ได้แตะ main และ 8942 · worktree สะอาด เซิร์ฟเวอร์ 8951 ของผมปิดแล้ว\n\n**เกณฑ์รับงาน**\n1. น้ำ/ลาวาไหลในห้องทุกโซน เรือนน้ำชา โรงครัว ศาลาพัก 3 หลัง และฉากศึก/สอบสวน 5 ภาพ รวม 51 ฉาก (เพิ่มใหม่ 48) เปิดเป็นค่าเริ่มต้น ปิดด้"
+    },
     {
       "id": "wl-261223-toby-hjv7",
       "datetime": "2026-12-23T22:02:19Z",
