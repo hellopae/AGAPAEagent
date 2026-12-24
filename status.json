@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:27:51.279Z",
+  "updatedAt": "2026-12-24T17:48:27.462Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "PX1 pixelfx three-move trial",
+      "status": "working",
+      "task": "PX2 gold sword arc for Yama",
       "report": {
         "when": "00:27",
         "title": "PX1 pixelfx three-move trial",
