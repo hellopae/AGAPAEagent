@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:51:35.063Z",
+  "updatedAt": "2026-12-24T04:58:08.548Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "PF6 framerate whole game",
       "report": {
-        "when": "06:43",
-        "title": "BL2 court light pilot",
-        "body": "BL2 เสร็จและ push แล้ว: branch `claude/bl2`, commit `632f061d` + `ef595ec9` (ฐาน `02eb7a58`) ยังไม่ merge\nWorktree: `/Users/agapae/agapae-work/.toby-worktrees/bl2`\nโน้ต (ยังไม่ commit ใน repo หลัก): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-24-avegee-bl2.md`\nภาพ/คลิป: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-24-bl2/`\n\n**ตามเกณฑ์รับงาน**\n1. ภาพปิด/เปิด: 4 จังหวะ (วิญญาณพูด ยามาถาม กานต์พูด เผยความจริง) ทั้ง 1440x900 และ 390x844\n2. คลิป `speaker-light-on-1440.mp4` 7.5 วินาที\n3. เฟรม >20 ms ต่อ 145, เฉลี่ย 3 รอบ ปิด→เปิด: ตอนคนพูดและที่โต๊ะ 0→0 ช่วงเปิดข้อเท็จจริง dsf1 สูง 3.0→3.0, ประสิทธิภาพ 2.7→2.3, dsf2 สูง 3.0→2.7, ประสิทธิภาพ 1.7→3.0 ผ่านเกณฑ์ +3 (วัดก่อนแก้ลูกแก้ว/ผู้เฝ้า โค้ดแสงไม่ได้แก้หลังจากนั้น)\n4. เทสต์ใหม่ 14 ข้อ …"
+        "when": "11:58",
+        "title": "PF6 framerate whole game",
+        "body": "PF6: branch `claude/pf6` push แล้ว (HEAD `8fa2aa72`, merge `19a169cf` แล้ว, worktree สะอาด) ยังไม่ merge\nPerformance ผ่านเป้าเกือบทุกจุด · High ยังไม่ผ่าน\n\nก่อน → หลัง (เฟรมช้า >20 ms ต่อ 145):\n- Performance เดิน: เมืองโซน 3 กลาง 27→1 · โซน 4 ลาน/สะพาน/ประตู 65/63/37→1/2/0 · ปากทาง 1–2 43→1 · สะพานสูง 3–4 67→1 · ลานกระทะโซน 1 96→0 · โรงอาหารโซน 1 139→0\n- Performance ที่เหลือ: เมืองอื่น 0–3 · ห้อง 44 ห้อง ≤3 · ลานประตู 3,3,3,4 · ปากทาง 3–4 = 4 (สองจุดที่ได้ 4 เกินเป้า 3; ลานโซน 4 สลับโค้ดเก่า/ใหม่ได้ 4 เท่ากัน)\n- Performance โจมตี 0–4 (เป้า ≤6) · สอบสวน 4 โซน: นิ่ง 0, ตอนกด ≤5\n- High: เมืองยัง 9–85 (ก่อน 10–140) · ห้อง tea/โรงอาหารโซน 3–4 33–61 · ปากทาง 1–2 = 126 · สะพาน 3–4 = 108 ที่ load 15 (รอบ load ต่ำกว่าได้ 1) · เมืองคอขวดที่ fill-rate ของ GPU มีข้อเสนอในรายงาน ยังไม่ได้ทำ\n\nสอบสวนโซน  …"
       }
     },
     {

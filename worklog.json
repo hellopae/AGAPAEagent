@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T23:43:12.809Z",
+  "updatedAt": "2026-12-24T04:58:08.548Z",
   "entries": [
+    {
+      "id": "wl-261224-toby-caw5",
+      "datetime": "2026-12-24T04:58:08Z",
+      "displayDate": "24 ธ.ค. 2569",
+      "displayTime": "11:58",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "PF6 framerate whole game",
+      "summary": "PF6: branch `claude/pf6` push แล้ว (HEAD `8fa2aa72`, merge `19a169cf` แล้ว, worktree สะอาด) ยังไม่ merge\nPerformance ผ่านเป้าเกือบทุกจุด · High ยังไม่ผ่าน\n\nก่อน → หลัง (เฟรมช้า >20 ms ต่อ 145):\n- Performance เดิน: เมืองโซน 3 กลาง 27→1 · โซน 4 ลาน/สะพาน/ประตู 65/63/37→1/2/0 · ปากทาง 1–2 43→1 · สะพานส"
+    },
     {
       "id": "wl-261223-toby-3auj",
       "datetime": "2026-12-23T23:43:12Z",
