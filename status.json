@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:06:53.759Z",
+  "updatedAt": "2026-12-24T21:48:09.517Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Reshoot and cut trailer V9.1",
       "report": {
-        "when": "04:06",
-        "title": "TF1 game fixes before trailer reshoot",
-        "body": "TF1 เสร็จ 7 ข้อ โดยข้อ 6 ผมไม่ได้เปลี่ยนบท (ต้องให้คุณเป้ตัดสิน)\n\n- **ที่อยู่งาน:** `/Users/agapae/agapae-work/.toby-worktrees/tf1` branch `claude/tf1-trailer-fixes`\n- **commit สุดท้าย:** `7014a715` ฐานคือ VO8 + merge PX2 (`375e466d`) เก็บ tag ทั้งสองฝั่ง worktree สะอาด ไม่ push ไม่ merge เข้า branch อื่น\n- **เทสต์เต็มหลัง commit สุดท้าย:** `node --test tests/*.test.mjs` ได้ 4397 ผ่าน 4397 ล้ม 0 ข้าม 0\n- **หลัง merge:** วงดาบทำงานในศึกจริง ไฟล์เสียงใหม่โหลดในเบราว์เซอร์ครบ 148 ไฟล์ ในศึกมีเสียง `?v=vo8` เล่นจริง ไม่พบ 404\n\nภาพทั้งหมดอยู่ใน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-game-fixes/` (\"ก่อน\" = สถานะ `375e466d`)\n\n| ข้อ | ผล | ภาพ |\n|---|---|---|\n| 1 เกมลูกไฟ | ยามานิ่งทั้งรอบ เทียบทุกเฟรมโดยซ่อนชั้นลูกไฟ พิกเซลเปลี่ยน 0 (ก่อนแก้ 12–56%) …"
+        "when": "04:48",
+        "title": "Reshoot and cut trailer V9.1",
+        "body": "TV9.1 เรนเดอร์แล้ว ตรวจจากเฟรมและเสียงที่ถอดจาก mp4 ตัวสุดท้ายแล้ว ยังไม่ได้เปิดเล่นต่อเนื่องแบบดูคลิปจริง ยังไม่ได้ฟังด้วยหู และยังไม่ผ่าน Chris\n\nไฟล์\n- คลิป: /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-1/AVEGEE-V9-1-TH.mp4 (1920x1080 60fps, 172.05 วิ)\n- ภาพรวม: /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-1/AVEGEE-V9-1-TH-contact.jpg\n- TC7 ต้น/กลาง/ท้าย: /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-1/tc7/all-11-shots.jpg\n- รายงาน (ตารางการ์ด, TC7, รหัส→เวลา, วิธีรัน): /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-25-avegee-trailer-v9-1.md\n\nตามเกณฑ์รับงาน\n1. คลิปและ contact sheet ครบ\n2. การ์ด 18 จังหวะมีเสียงทุกจังหวะ ต่างจากการ์ดไ …"
       }
     },
     {

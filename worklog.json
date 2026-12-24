@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T21:06:10.180Z",
+  "updatedAt": "2026-12-24T21:48:09.517Z",
   "entries": [
+    {
+      "id": "wl-261224-toby-f6wd",
+      "datetime": "2026-12-24T21:48:09Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "04:48",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Reshoot and cut trailer V9.1",
+      "summary": "TV9.1 เรนเดอร์แล้ว ตรวจจากเฟรมและเสียงที่ถอดจาก mp4 ตัวสุดท้ายแล้ว ยังไม่ได้เปิดเล่นต่อเนื่องแบบดูคลิปจริง ยังไม่ได้ฟังด้วยหู และยังไม่ผ่าน Chris\n\nไฟล์\n- คลิป: /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-1/AVEGEE-V9-1-TH.mp4 (1920x1080 60fps, 172.05 วิ)\n-"
+    },
     {
       "id": "wl-261224-toby-x6yt",
       "datetime": "2026-12-24T21:06:10Z",
