@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:06:10.180Z",
+  "updatedAt": "2026-12-24T21:06:53.759Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "TF1 game fixes before trailer reshoot",
+      "status": "working",
+      "task": "Reshoot and cut trailer V9.1",
       "report": {
         "when": "04:06",
         "title": "TF1 game fixes before trailer reshoot",
