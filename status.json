@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:53:21.522Z",
+  "updatedAt": "2026-12-24T16:19:40.695Z",
   "agents": [
     {
       "id": "claudy",
@@ -70,11 +70,11 @@
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
       "status": "done",
-      "task": "Fact-check guard histories",
+      "task": "Read three gameslash articles and sources",
       "report": {
-        "when": "16:45",
-        "title": "Fact-check guard histories",
-        "body": "FIX LIST\n\npath บทอยู่ใต้ `~/agapae-work/.claude-worktrees/town-center/src/` (อ่านอย่างเดียว ไม่ได้แก้อะไร)\n\n1. **A2 แวน เฮลซิง เผยเรื่องก่อนเวลา**\n   - ประโยค: ตั้งแต่ \"เขาเคยเชื่อว่ารู้ทันทุกเสียงกล่อม...\" จนจบการ์ด เป็นเหตุการณ์หลังชนะ (`z3c-frontier.js:155-166`)\n   - หลักฐาน: `game.js:3704-3705` ใส่เขาเข้า roster ตั้งแต่เริ่มศึก และ `history-unlock.js:58` เปิดการ์ดทันที แพ้แล้วถูกถอด (`game.js:6083-6085`) แต่การ์ดที่บันทึกว่าเปิดแล้วไม่ปิดกลับ\n   - แก้ (แนะนำ คงข้อความเดิมได้ ให้ Dale ทำพร้อมเทสต์) ที่ `history-unlock.js:58`:\n     `for (const z of HISTORY_ZONES) if (seen[`met:guard@${z}`] || (roster[`${z}:guard`] && !roster[`${z}:guard`].breachGuest)) open.add(`guard@${z}`);`\n   - ถ้าไม่แก้โค้ด ใช้ข้อความนี้แทนทั้งการ์ด (`z3c-frontier.js:80, 82, 88`)\n     - TH: \"แวน เฮลซิงเป็นหมอที่ตามว …"
+        "when": "23:19",
+        "title": "Read three gameslash articles and sources",
+        "body": "**รายงานเต็ม:** `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Reese/2026-12-24-avegee-gameslash-sprite-vfx-tools.md`\n\nอ่านอย่างเดียว ไม่ได้ติดตั้งหรือรันอะไร ตัวเลขระดับโค้ดมาจากการสรุปของเครื่องมือดึงเว็บ และบางไฟล์ถูกตัด ให้เปิดต้นทางยืนยันก่อนลอกไปเขียน ไม่ได้เปิดโค้ด AVEGEE จึงไม่รู้ว่าข้อไหนมีอยู่แล้ว\n\n## สรุปรายเครื่องมือ (อ่านจาก repo)\n\n| เครื่องมือ | ดาว | ต้องใช้ | ภาพ/API |\n|---|---|---|---|\n| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | 7,076 | Python 3.10+, ffmpeg, Blender (บางโหมด) | สร้างภาพผ่าน API หรือ Codex/Grok/agy; ท่าจากวิดีโอใช้ Codex ไม่ได้ |\n| [pixelfx](https://github.com/patch-gg/pixelfx) | 13,972 (10 commit) | JS / Node 18+ ไม่มี dependency | ไม่ใช้ image gen |\n| [beanfx](https://github.com/baenv/beanfx) | 89 | Rust | ไม่ใช้ …"
       }
     },
     {
