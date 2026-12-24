@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:58:38.657Z",
+  "updatedAt": "2026-12-24T18:59:09.500Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "PX2 gold sword arc for Yama",
+      "status": "working",
+      "task": "VO8 new voice recordings into AVEGEE",
       "report": {
         "when": "01:58",
         "title": "PX2 gold sword arc for Yama",
