@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T17:10:39.350Z",
+  "updatedAt": "2026-12-24T17:27:51.279Z",
   "entries": [
+    {
+      "id": "wl-261224-toby-4fsg",
+      "datetime": "2026-12-24T17:27:51Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "00:27",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "PX1 pixelfx three-move trial",
+      "summary": "PX1 เสร็จแล้ว: มี A และ B ครบ 3 ท่า รันและถ่ายจากเกมจริง พร้อมให้คุณเป้ดู ยังไม่เข้าเกม (ไม่ merge ไม่ push)\n\n**คำตอบต่อคำถาม \"โอเคไหม\":** ใส่ในเกมได้ แต่ไม่ได้ดีกว่าของเดิมอย่างชัดเจน B เข้ากับภาพกว่า A ทุกท่า ถ้าจะใช้แนะนำเฉพาะฟันดาบ B\n\n| ท่า | อันดับ (ความเห็นของผม) | เหตุผลสั้น |\n|---|---|---|\n|"
+    },
     {
       "id": "wl-261224-toby-ibjq",
       "datetime": "2026-12-24T17:10:39Z",
