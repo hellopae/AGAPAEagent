@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T21:48:09.517Z",
+  "updatedAt": "2026-12-24T23:50:04.990Z",
   "entries": [
+    {
+      "id": "wl-261224-toby-rzjz",
+      "datetime": "2026-12-24T23:50:04Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "06:50",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "PX3 soul rise and guard spark",
+      "summary": "PX3 เสร็จแล้ว branch `claude/px3-soul-guard` commit `61038bb3` และ `dc7a3ddb` ยังไม่ merge ไม่ push ชุดเทสต์เต็มบน commit สุดท้ายผ่าน 4409/4409\n\n**ที่ทำได้**\n- วิญญาณลอยเฉพาะปีศาจไร้บท ในศึกลานด่านชายแดน (`frontier`) และถนนชายแดน (`mob` ที่มี `dungeonToken`) ตัวตัดสินคือ `soulRises` ใน `src/soul-ris"
+    },
     {
       "id": "wl-261224-toby-f6wd",
       "datetime": "2026-12-24T21:48:09Z",
