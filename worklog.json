@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T18:58:38.657Z",
+  "updatedAt": "2026-12-24T19:49:30.254Z",
   "entries": [
+    {
+      "id": "wl-261224-toby-6ln5",
+      "datetime": "2026-12-24T19:49:30Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "02:49",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "VO8 new voice recordings into AVEGEE",
+      "summary": "VO8 เสร็จแล้ว อยู่บน branch `claude/vo8-voices` (worktree `/Users/agapae/agapae-work/.toby-worktrees/vo8`) ยังไม่ merge ไม่ push\n\n**commit:** 5a74c7ac (ไฟล์เสียง + สคริปต์), e6fa5ae5 (ต่อเข้าเกม + ชื่อท่า), 63978527 (เทสต์)\n\n**ไฟล์ที่ตัด:** 85/85 ไฟล์ ต้นฉบับไม่ถูกแตะ · ว้าย! ใช้ ว้าย2 · เฮียะ! ลบแล"
+    },
     {
       "id": "wl-261224-toby-d70h",
       "datetime": "2026-12-24T18:58:38Z",
