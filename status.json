@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:49:30.254Z",
+  "updatedAt": "2026-12-24T19:50:04.934Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "VO8 new voice recordings into AVEGEE",
+      "status": "working",
+      "task": "TF1 game fixes before trailer reshoot",
       "report": {
         "when": "02:49",
         "title": "VO8 new voice recordings into AVEGEE",
