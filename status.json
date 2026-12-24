@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:48:09.517Z",
+  "updatedAt": "2026-12-24T21:49:00.742Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Reshoot and cut trailer V9.1",
+      "status": "working",
+      "task": "PX3 soul rise and guard spark",
       "report": {
         "when": "04:48",
         "title": "Reshoot and cut trailer V9.1",
