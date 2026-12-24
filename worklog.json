@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T19:49:30.254Z",
+  "updatedAt": "2026-12-24T21:06:10.180Z",
   "entries": [
+    {
+      "id": "wl-261224-toby-x6yt",
+      "datetime": "2026-12-24T21:06:10Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "04:06",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "TF1 game fixes before trailer reshoot",
+      "summary": "TF1 เสร็จ 7 ข้อ โดยข้อ 6 ผมไม่ได้เปลี่ยนบท (ต้องให้คุณเป้ตัดสิน)\n\n- **ที่อยู่งาน:** `/Users/agapae/agapae-work/.toby-worktrees/tf1` branch `claude/tf1-trailer-fixes`\n- **commit สุดท้าย:** `7014a715` ฐานคือ VO8 + merge PX2 (`375e466d`) เก็บ tag ทั้งสองฝั่ง worktree สะอาด ไม่ push ไม่ merge เข้า branc"
+    },
     {
       "id": "wl-261224-toby-6ln5",
       "datetime": "2026-12-24T19:49:30Z",

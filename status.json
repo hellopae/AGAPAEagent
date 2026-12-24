@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:50:04.934Z",
+  "updatedAt": "2026-12-24T21:06:10.180Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "TF1 game fixes before trailer reshoot",
       "report": {
-        "when": "02:49",
-        "title": "VO8 new voice recordings into AVEGEE",
-        "body": "VO8 เสร็จแล้ว อยู่บน branch `claude/vo8-voices` (worktree `/Users/agapae/agapae-work/.toby-worktrees/vo8`) ยังไม่ merge ไม่ push\n\n**commit:** 5a74c7ac (ไฟล์เสียง + สคริปต์), e6fa5ae5 (ต่อเข้าเกม + ชื่อท่า), 63978527 (เทสต์)\n\n**ไฟล์ที่ตัด:** 85/85 ไฟล์ ต้นฉบับไม่ถูกแตะ · ว้าย! ใช้ ว้าย2 · เฮียะ! ลบแล้ว เกมไม่เรียกอีก\n\n**ผลเทสต์เต็มบน 63978527:** 4377 ผ่าน 4377 ล้ม 0\n\n**เบราว์เซอร์จริง (Chromium 390x844 ไทย+อังกฤษ):**\n- ตรวจลูกทีม นิรา Grace, ผู้พิทักษ์ 4 โซน, โคลิเซียม 4/7/8/9/10, กระจก ตวาด นาฬิกา และบอส 21 ท่า ไม่มี 404\n- เสียงชุด Trailer (ผู้พิทักษ์ 4 ตน, มิโนทอร์, ต่างดาว, หุ่นยักษ์, ธอร์, ลูซิเฟอร์) จากการ์ดขึ้นถึงเสียงพูดดัง ไม่เกิน 0.12 วิ ทั้งสองภาษา\n- เกิน 0.15 วิ ท่าเดียวคือ Full Power (อังกฤษ) 0.17 วิ ไม่อยู่ในชุด Trailer\n\n**ชื่อบนจอที่เปลี่ยน:**\n- มุ่งสู่ฟ้า/Skyward, คลื่นสายน้ำ …"
+        "when": "04:06",
+        "title": "TF1 game fixes before trailer reshoot",
+        "body": "TF1 เสร็จ 7 ข้อ โดยข้อ 6 ผมไม่ได้เปลี่ยนบท (ต้องให้คุณเป้ตัดสิน)\n\n- **ที่อยู่งาน:** `/Users/agapae/agapae-work/.toby-worktrees/tf1` branch `claude/tf1-trailer-fixes`\n- **commit สุดท้าย:** `7014a715` ฐานคือ VO8 + merge PX2 (`375e466d`) เก็บ tag ทั้งสองฝั่ง worktree สะอาด ไม่ push ไม่ merge เข้า branch อื่น\n- **เทสต์เต็มหลัง commit สุดท้าย:** `node --test tests/*.test.mjs` ได้ 4397 ผ่าน 4397 ล้ม 0 ข้าม 0\n- **หลัง merge:** วงดาบทำงานในศึกจริง ไฟล์เสียงใหม่โหลดในเบราว์เซอร์ครบ 148 ไฟล์ ในศึกมีเสียง `?v=vo8` เล่นจริง ไม่พบ 404\n\nภาพทั้งหมดอยู่ใน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-game-fixes/` (\"ก่อน\" = สถานะ `375e466d`)\n\n| ข้อ | ผล | ภาพ |\n|---|---|---|\n| 1 เกมลูกไฟ | ยามานิ่งทั้งรอบ เทียบทุกเฟรมโดยซ่อนชั้นลูกไฟ พิกเซลเปลี่ยน 0 (ก่อนแก้ 12–56%) …"
       }
     },
     {
