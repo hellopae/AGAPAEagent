@@ -5,7 +5,7 @@
 - กระจกวิเศษ / Magic Mirror
 - ตวาดข่มขู่ / Intimidating Roar
 - นาฬิกาหยุดเวลา / Time-stopping Clock
-- เนตรรอคำอนุญาต / Eye Awaiting Permission *
+- (ย้ายไปซาโตริ) เนตรซาโตริ / Satori's Eye
 
 ## 2. ลูกทีม
 - แสงฟื้นบารมี / Light of Authority
@@ -81,7 +81,7 @@ Van Helsing · Thor · WATSON-03 · Poena
 
 ## ใครพูดท่าไหน (เช็กกับโค้ด f40f06fa · 24 ธ.ค.) — ★ = Trailer V9 ใช้
 - ยามา: กระจกวิเศษ · ตวาดข่มขู่ → คุณเป้เสนอ "สารภาพมา / Confessed" · นาฬิกาหยุดเวลา → "นาฬิกาวิเศษ / Magic Clock"
-- **ซาโตริ (ไม่ใช่ยามา):** เนตรรอคำอนุญาต (combat-skills.js rosterId asia:kan, ภารกิจ sqKan) → คุณเป้เสนอ "ดวงตาแห่งลูซิเฟอร์" รอยืนยัน
+- **ซาโตริ (ไม่ใช่ยามา):** เนตรรอคำอนุญาต (combat-skills.js rosterId asia:kan, ภารกิจ sqKan) → **"เนตรซาโตริ / Satori's Eye"** (คุณเป้เลือก 24 ธ.ค.) เปลี่ยนในเกมแล้ว · ไฟล์ `skill-<th|en>-eyeAwaitingPermission.mp3`
 - ลูกทีม (ชื่อท่าใช้ร่วมทุกโซน): นิรา แสงฟื้นบารมี · ทัณฑ์/โกคุ/โพเอน่า/ซิสอ็อป กระบองทัณฑ์ · เพลิง/โฮมุระ/อ็อกเนียน/เทอร์โบ เพลิงพิพากษา · ดำ/คุโร/นัวร์/ดาร์กเน็ต คมดาบ · กานต์/ซาโตริ/ซิบิล/ไซเฟอร์ พลังสะกดจิต (มี yama-hypno แล้ว) · บุญ/เมกุมิ/เกรซ/บัฟเฟอร์ พลังฟื้นฟู
 - ผู้พิทักษ์: กุมภัณฑ์ กระบองพิทักษ์★ ทวารบาลยืนรับแค้น · กวนอู ง้าวมังกรพิทักษ์★ · แวน เฮลซิง ตะเกียงล่าอสูร★ · WATSON-03 โล่พลังงานพิทักษ์★
 - บอส: อรุณเดช karmaMirror · หนุมาน skyDash · กวนอู greenDragonSweep · ริวจิน wrathTide · ขุนแผน simoCharge · ยมทัต noMoreHolding · พญายม ledgerTide · คุโรฮะ featherGale · ยามาตะโนะโอโรจิ serpentDeluge eightFang eightTailSweep · หงอคง staffSweep · จ้าวเหวิน sealPress · โลกิ threeShadows · เซอร์เบอรัส triHowl · ยอร์มุนกันดร์ tailTide · ฮาลวาร์ lanternNight · ลูเมน-01 scanBeam · PHANTOM-404 phishingFlood deleteRow · เน็กซาร logSweep
