@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T17:27:51.279Z",
+  "updatedAt": "2026-12-24T18:58:38.657Z",
   "entries": [
+    {
+      "id": "wl-261224-toby-d70h",
+      "datetime": "2026-12-24T18:58:38Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "01:58",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "PX2 gold sword arc for Yama",
+      "summary": "PX2 เสร็จแล้ว ลองในเกมจริงบน Chromium เครื่องนี้แล้ว ยังไม่ได้ลองบนมือถือจริง\n\n**Commit:** `3aeaff44` บน `claude/px1-pixelfx` (worktree `/Users/agapae/agapae-work/.toby-worktrees/px1`, สะอาด, ไม่ merge ไม่ push)\n\n**ได้อะไร:** ท่าฟันปกติของยามาใช้วงดาบ B แล้วตามด้วยประกายโดนของเดิมที่ 130 ms ประกายเห"
+    },
     {
       "id": "wl-261224-toby-4fsg",
       "datetime": "2026-12-24T17:27:51Z",
