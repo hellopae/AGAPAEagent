@@ -22,5 +22,5 @@ description: เปิดเซิร์ฟเวอร์ดูเกม AVEGEE
 4. เปิดจาก worktree: `cd <worktree> && nohup python3 -m http.server 8942 --bind 127.0.0.1 >/dev/null 2>&1 &`
    แล้ววนรอ curl จนได้ 200 (sleep ทีละ 1 วิ ด้วย python เพราะ foreground sleep ถูกบล็อก)
 5. ยืนยันว่ารันจากโฟลเดอร์ถูก: `lsof -p <PID> -a -d cwd -Fn`
-6. บอกคุณเป้: ลิงก์, branch/commit ที่เปิด, ให้กด Cmd+Shift+R, และคำสั่ง `! cd <worktree> && python3 -m http.server 8942` ไว้เปิดเองครั้งหน้า
+6. บอกคุณเป้: ลิงก์ **http://127.0.0.1:8942/?blockout=1** (คุณเป้สั่ง 25 ธ.ค. 2569 ให้ใช้ลิงก์นี้ลิงก์เดียว — ลิงก์เปล่ายังเห็นแผนที่เก่าในโซน 2–4), branch/commit ที่เปิด, ให้กด Cmd+Shift+R, และคำสั่ง `! cd <worktree> && python3 -m http.server 8942` ไว้เปิดเองครั้งหน้า
    - ถ้าถามเรื่อง merge ขึ้น main → เช็คคำตัดสินล่าสุดใน memory ก่อน (เช่น "รอพื้น HD ครบ") และ commit ที่เพิ่มหลัง Dale รีวิว
