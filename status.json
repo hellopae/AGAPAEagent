@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:50:04.990Z",
+  "updatedAt": "2026-12-25T05:27:08.142Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,11 +306,11 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "done",
-      "task": "PX3 soul rise and guard spark",
+      "task": "Battle SFX and robot voice samples",
       "report": {
-        "when": "06:50",
-        "title": "PX3 soul rise and guard spark",
-        "body": "PX3 เสร็จแล้ว branch `claude/px3-soul-guard` commit `61038bb3` และ `dc7a3ddb` ยังไม่ merge ไม่ push ชุดเทสต์เต็มบน commit สุดท้ายผ่าน 4409/4409\n\n**ที่ทำได้**\n- วิญญาณลอยเฉพาะปีศาจไร้บท ในศึกลานด่านชายแดน (`frontier`) และถนนชายแดน (`mob` ที่มี `dungeonToken`) ตัวตัดสินคือ `soulRises` ใน `src/soul-rise.js` ค่าเริ่มต้นคือไม่ลอย\n- ประกายปะทะออกเฉพาะคนที่ตั้งรับและโดนจริง วาดด้วยโค้ดกับ texture ของเกม ไม่ได้ใช้ pixelfx\n\n**ตรวจในเกมจริงแล้ว (Chromium headless และเปิดดูเฟรมเอง)**\n- ลอย: ลานด่าน, ถนนชายแดน, 3 ตัวพร้อมกัน, จอ 390 และ 360\n- ไม่ลอย: ผีบุกในเมือง, วิญญาณขัดขืน, บอสโซนบูรพาพร้อมลูกน้อง\n- ประกาย: ตั้งรับคนเดียว และโดนทั้งทีมโดยตั้งรับ 2 คน\n- โหมดลดการเคลื่อนไหว: ไม่ลอย ประกายเป็นภาพนิ่ง\n- ปุ่มรับผลขึ้นเวลาเดิม\n- ฉากในคลิปจัดด้วยสคริปต์ (ลด HP ศัตรู, บังคับตั้งรับ, ข้ามเงื่อนไขเปิดบอส)\n\n …"
+        "when": "12:27",
+        "title": "Battle SFX and robot voice samples",
+        "body": "SFX1 ข้อ 1–7 สร้างเสร็จ รันและวัดแล้ว แต่ยังไม่มีคนฟัง (ผมฟังเสียงไม่ได้) ยังไม่ใส่เกม ไม่แก้ Trailer ไม่ได้เริ่ม SFX2\n\n**ที่อยู่ไฟล์**\n- หน้าฟัง (คลิปตัวอย่างอยู่บนสุด คู่กับของเดิม): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-sfx-robot/index.html`\n- คลิป: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-sfx-robot/sample-battle.mp4`\n- รายงาน (ตารางเวลา SFX เทียบเฟรม ที่มา/license วิธีรันซ้ำ): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-25-avegee-sfx1.md`\n- สคริปต์และภาพหน้าจอ: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-25-sfx1/`\n\n**วัดได้**\n- ครบ 50 ปุ่ม: เอฟเฟกต์ใหม่ 12 + ของเดิม 4, หุ่นยนต์ 24, เอเลี่ยน 4, ยังไม่แน่ใจ 6\n- true peak สูงสุด -1.01 dBFS · ความดังในห …"
       }
     },
     {
