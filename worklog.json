@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T12:04:19.546Z",
+  "updatedAt": "2026-12-25T12:37:38.232Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-72gq",
+      "datetime": "2026-12-25T12:37:38Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "19:37",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer V9.3 Thai",
+      "summary": "Trailer V9.3 ไทย เสร็จแล้ว ยาว 177.45 วิ (เดิม 181.95) 1080p60 เสียง -15.4 LUFS ตรวจจาก mp4 จริงด้วยเฟรมและตัวเลข ยังไม่ได้ฟังด้วยหูหรือดูแบบเรียลไทม์\n\nไฟล์\n- `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-3/AVEGEE-V9-3-TH.mp4`\n- แผ่นเทียบในโฟลเดอร์เดียวกัน"
+    },
     {
       "id": "wl-261225-toby-089n",
       "datetime": "2026-12-25T12:04:19Z",
