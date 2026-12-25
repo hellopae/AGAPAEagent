@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T07:30:23.331Z",
+  "updatedAt": "2026-12-25T09:19:50.720Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-4pfm",
+      "datetime": "2026-12-25T09:19:50Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "16:19",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB12 game fixes",
+      "summary": "กำลังรอผลเทสต์ชุดเต็ม (4 กลุ่มรันพร้อมกันอยู่เบื้องหลัง) ได้ผลแล้วจะเก็บภาพก่อนแก้ของ CT1 เติมรายงาน แล้วส่งกลับ"
+    },
     {
       "id": "wl-261225-toby-7y03",
       "datetime": "2026-12-25T07:30:23Z",
