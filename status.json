@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:30:23.331Z",
+  "updatedAt": "2026-12-25T08:00:36.013Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Put battle effects into the game",
+      "status": "working",
+      "task": "FB12 game fixes",
       "report": {
         "when": "14:30",
         "title": "Put battle effects into the game",
