@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T06:11:21.797Z",
+  "updatedAt": "2026-12-25T06:15:01.717Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-j13q",
+      "datetime": "2026-12-25T06:15:01Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "13:15",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Lower in-game cry rate to 40%",
+      "summary": "งานรอผลเทสต์ที่ค้างอยู่จบแล้ว ไม่มีอะไรเปลี่ยนจากรายงานที่ส่งไป ผลเทสต์ยังเป็น 4409 ผ่าน 0 ตก ผมจึงไม่ส่งรายงานซ้ำ"
+    },
     {
       "id": "wl-261225-toby-ebev",
       "datetime": "2026-12-25T06:11:21Z",
