@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:46:24.361Z",
+  "updatedAt": "2026-12-25T10:47:53.717Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Trailer V9.2 Thai",
+      "status": "working",
+      "task": "FB12-B three game fixes",
       "report": {
         "when": "17:46",
         "title": "Trailer V9.2 Thai",
