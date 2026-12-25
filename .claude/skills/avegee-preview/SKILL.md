@@ -19,8 +19,8 @@ description: เปิดเซิร์ฟเวอร์ดูเกม AVEGEE
 2. หา worktree ของ branch นั้น: `git -C <AVEGEE> worktree list` → เช็คใน worktree ว่า `git status -sb` ตรงกับ origin
    - ถ้าไม่มี worktree: `git -C <AVEGEE> worktree add ~/agapae-work/.preview/<branch-slug> <branch>` (ไม่แตะโฟลเดอร์หลัก)
 3. ปิดเซิร์ฟเวอร์เดิมบนพอร์ต: `lsof -iTCP:8942 -sTCP:LISTEN -P -n` → `kill <PID>`
-4. เปิดจาก worktree: `cd <worktree> && nohup python3 -m http.server 8942 --bind 127.0.0.1 >/dev/null 2>&1 &`
+4. เปิดด้วย `nohup python3 scripts/avegee-serve.py <worktree> 8942 >/dev/null 2>&1 &` (จาก repo สตูดิโอ) — **ห้ามใช้ `python3 -m http.server`** คิวรับแค่ 5 เกมโหลดไฟล์พร้อมกันแล้วโดนตัด ECONNRESET (25 ธ.ค. 2569) และเบราว์เซอร์จำไฟล์เก่า
    แล้ววนรอ curl จนได้ 200 (sleep ทีละ 1 วิ ด้วย python เพราะ foreground sleep ถูกบล็อก)
-5. ยืนยันว่ารันจากโฟลเดอร์ถูก: `lsof -p <PID> -a -d cwd -Fn`
-6. บอกคุณเป้: ลิงก์ **http://127.0.0.1:8942/?blockout=1** (คุณเป้สั่ง 25 ธ.ค. 2569 ให้ใช้ลิงก์นี้ลิงก์เดียว — ลิงก์เปล่ายังเห็นแผนที่เก่าในโซน 2–4), branch/commit ที่เปิด, ให้กด Cmd+Shift+R, และคำสั่ง `! cd <worktree> && python3 -m http.server 8942` ไว้เปิดเองครั้งหน้า
+5. ยืนยันว่ารันจากโฟลเดอร์ถูก: `ps -o command= -p <PID>` (ดูพาธ worktree ท้ายคำสั่ง)
+6. บอกคุณเป้: ลิงก์ **http://127.0.0.1:8942/?blockout=1** (คุณเป้สั่ง 25 ธ.ค. 2569 ให้ใช้ลิงก์นี้ลิงก์เดียว — ลิงก์เปล่ายังเห็นแผนที่เก่าในโซน 2–4), branch/commit ที่เปิด, ให้กด Cmd+Shift+R, และคำสั่ง `! python3 scripts/avegee-serve.py <worktree>` ไว้เปิดเองครั้งหน้า
    - ถ้าถามเรื่อง merge ขึ้น main → เช็คคำตัดสินล่าสุดใน memory ก่อน (เช่น "รอพื้น HD ครบ") และ commit ที่เพิ่มหลัง Dale รีวิว
