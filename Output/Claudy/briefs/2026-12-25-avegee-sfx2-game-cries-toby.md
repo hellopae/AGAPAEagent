@@ -14,3 +14,6 @@
 
 ## เกณฑ์รับงาน
 เทสต์ทั้งชุดผ่าน (แบ่งรันขนานได้) · ไม่ merge ไม่ push · ไม่แตะ 8942, tf1, tv9 · รายงาน `Output/Toby/2026-12-25-avegee-sfx2.md`
+
+## สั่งเริ่ม 25 ธ.ค. หลัง SFX1 จบ: ทำเฉพาะส่วน A
+ส่วน B ยังห้ามเริ่ม รอคุณเป้เลือกรหัสเสียง · worktree ใหม่ `~/agapae-work/.toby-worktrees/sfx2` branch `claude/sfx2-battle-sound`
