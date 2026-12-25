@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T10:46:24.361Z",
+  "updatedAt": "2026-12-25T12:04:19.546Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-089n",
+      "datetime": "2026-12-25T12:04:19Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "19:04",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB12-B three game fixes",
+      "summary": "FB12-B (X1–X6) ทำครบ 6 ข้อ บน branch `claude/fb12b` (worktree `/Users/agapae/agapae-work/.toby-worktrees/fb12b`) commit สุดท้าย `5e5de883` ยังไม่ push / merge / deploy\n\n| ข้อ | ผล | commit |\n|---|---|---|\n| X1 | ไม่มีการ์ด ปุ่ม หรือโปรไฟล์ทับหน้าต่างมินิเกมแล้ว ปิดแล้วกลับมาครบ สำรวจ 11 กรณี ของเดิม"
+    },
     {
       "id": "wl-261225-toby-80ve",
       "datetime": "2026-12-25T10:46:24Z",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:47:53.717Z",
+  "updatedAt": "2026-12-25T12:04:19.546Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "FB12-B three game fixes",
       "report": {
-        "when": "17:46",
-        "title": "Trailer V9.2 Thai",
-        "body": "Trailer AVEGEE V9.2 ฉบับไทยเสร็จแล้ว รอคุณเป้ดู ผมตรวจจากเฟรมที่ดึงจาก mp4 จริงและตัวเลขวัดเสียง แต่ยังไม่ได้ฟังด้วยหูและไม่ได้เล่นดูแบบเรียลไทม์\n\n**ไฟล์**\n- วิดีโอ: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-2/AVEGEE-V9-2-TH.mp4`\n- แผ่นเทียบภาพที่วาดกับเฟรมเริ่ม/กลาง/จบ (โฟลเดอร์เดียวกัน): `compare-1-rooms.jpg`, `compare-2-towns.jpg`, `compare-3-gates.jpg`, `compare-4-borders.jpg`, `AVEGEE-V9-2-TH-contact.jpg`\n- รายงานเต็ม: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-25-avegee-trailer-v9-2.md` (ยังไม่ commit)\n\n**ผล**\n- ยาว 181.95 วินาที (V9.1 ยาว 172.05) 1920x1080 60fps ส่วนที่ยาวขึ้นเกือบทั้งหมดมาจากชายแดนเดินครบเส้นด้วยความเร็วจริง\n- เสียงรวม -15.4 LUFS, true peak -2.5 dB (V9.1 = -15.4 / -2.3)\n- TR2, TR3, TR4 แ …"
+        "when": "19:04",
+        "title": "FB12-B three game fixes",
+        "body": "FB12-B (X1–X6) ทำครบ 6 ข้อ บน branch `claude/fb12b` (worktree `/Users/agapae/agapae-work/.toby-worktrees/fb12b`) commit สุดท้าย `5e5de883` ยังไม่ push / merge / deploy\n\n| ข้อ | ผล | commit |\n|---|---|---|\n| X1 | ไม่มีการ์ด ปุ่ม หรือโปรไฟล์ทับหน้าต่างมินิเกมแล้ว ปิดแล้วกลับมาครบ สำรวจ 11 กรณี ของเดิมมีปัญหา 6 กรณี (แบกหิน ไอเย็น จุดไฟ 2 แบบ ฝึกดาบ 2 แบบ) | `23108899` |\n| X2 | ตัวนับหยุดที่ 7/7 (เดิมถึง 10/7) รางวัล ความยาก เวลาจบคงเดิม | `1c8f3cb8` |\n| X3 | ที่ 1366x768 รูปโปรไฟล์ย่อลง ไม่บังเท้ายามา ปุ่มคำสั่ง หรือชื่อวิญญาณ · 1920x1080 เท่าเดิม | `2e17e2cb` |\n| X4 | ลูกศรชายแดน 2–3, 3–4 อยู่จุดที่คุณเป้วาด ชี้ขึ้นซ้ายเข้าประตู เดินกลับจุดออกแล้วออกได้ทั้งคู่ | `3103cac5`, `5e5de883` |\n| X5 | คุยลุงแจวที่ท่าเรือ ยามาหันหน้าตรง ครบ 4 โซน | `45fe66a2` |\n| X6 | แท่นโซน 2 ยามายืนลงซ้าย เท้าประ …"
       }
     },
     {
