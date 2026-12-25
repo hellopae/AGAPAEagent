@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T09:33:01.643Z",
+  "updatedAt": "2026-12-25T09:42:55.484Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-ydx9",
+      "datetime": "2026-12-25T09:42:55Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "16:42",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB12 game fixes",
+      "summary": "FB12 ฝั่งเกมทำครบทุกรหัสแล้ว ยกเว้น YA2 ที่ได้บางส่วนเพราะท่ามือต้องรอภาพจาก Codex\nbranch `claude/fb12-game` (จาก c5e29598, HEAD ccc2f0b7) worktree `/Users/agapae/agapae-work/.toby-worktrees/fb12` commit ในเครื่องแล้ว ไม่ได้ push / merge / deploy เซิร์ฟเวอร์ 8942 จึงยังเป็นบิลด์เดิม\n\n| รหัส | ผล | c"
+    },
     {
       "id": "wl-261225-toby-lnpo",
       "datetime": "2026-12-25T09:33:01Z",
