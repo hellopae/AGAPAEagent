@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T06:15:01.717Z",
+  "updatedAt": "2026-12-25T07:30:23.331Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-7y03",
+      "datetime": "2026-12-25T07:30:23Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "14:30",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Put battle effects into the game",
+      "summary": "SFX2 B1 และ B2 เสร็จ รันในเกมจริงและเทสต์แล้ว ยังไม่ merge ไม่ push ไม่แตะ 8942 และ worktree อื่น ปิดเซิร์ฟเวอร์ 8977 ของผมแล้ว\n\nbranch `claude/sfx2-battle-sound` ที่ /Users/agapae/agapae-work/.toby-worktrees/sfx2 (git status สะอาด)\n- B1 = `289c3a4c`, B2 = `4c910bd1` (commit สุดท้าย) ต่อจาก `a10cbd5"
+    },
     {
       "id": "wl-261225-toby-j13q",
       "datetime": "2026-12-25T06:15:01Z",
