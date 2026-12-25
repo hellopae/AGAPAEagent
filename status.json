@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:15:01.717Z",
+  "updatedAt": "2026-12-25T06:20:21.404Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Lower in-game cry rate to 40%",
+      "status": "working",
+      "task": "Put battle effects into the game",
       "report": {
         "when": "13:15",
         "title": "Lower in-game cry rate to 40%",
