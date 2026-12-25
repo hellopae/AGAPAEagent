@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:27:08.142Z",
+  "updatedAt": "2026-12-25T05:27:41.312Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Battle SFX and robot voice samples",
+      "status": "working",
+      "task": "Lower in-game cry rate to 40%",
       "report": {
         "when": "12:27",
         "title": "Battle SFX and robot voice samples",
