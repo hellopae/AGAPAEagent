@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T09:42:55.484Z",
+  "updatedAt": "2026-12-25T10:46:24.361Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-80ve",
+      "datetime": "2026-12-25T10:46:24Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "17:46",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer V9.2 Thai",
+      "summary": "Trailer AVEGEE V9.2 ฉบับไทยเสร็จแล้ว รอคุณเป้ดู ผมตรวจจากเฟรมที่ดึงจาก mp4 จริงและตัวเลขวัดเสียง แต่ยังไม่ได้ฟังด้วยหูและไม่ได้เล่นดูแบบเรียลไทม์\n\n**ไฟล์**\n- วิดีโอ: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-2/AVEGEE-V9-2-TH.mp4`\n- แผ่นเทียบภาพที่วาดกั"
+    },
     {
       "id": "wl-261225-toby-ydx9",
       "datetime": "2026-12-25T09:42:55Z",

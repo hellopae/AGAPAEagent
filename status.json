@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:49:06.813Z",
+  "updatedAt": "2026-12-25T10:46:24.361Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Trailer V9.2 Thai",
       "report": {
-        "when": "16:42",
-        "title": "FB12 game fixes",
-        "body": "FB12 ฝั่งเกมทำครบทุกรหัสแล้ว ยกเว้น YA2 ที่ได้บางส่วนเพราะท่ามือต้องรอภาพจาก Codex\nbranch `claude/fb12-game` (จาก c5e29598, HEAD ccc2f0b7) worktree `/Users/agapae/agapae-work/.toby-worktrees/fb12` commit ในเครื่องแล้ว ไม่ได้ push / merge / deploy เซิร์ฟเวอร์ 8942 จึงยังเป็นบิลด์เดิม\n\n| รหัส | ผล | commit |\n|---|---|---|\n| MP1 กรอบน้ำตาลหลังไอคอนคำพูด | เสร็จ 4 โซน | 2d25c92c |\n| MP2 ลูกศรประตูชายแดน | เสร็จ เหลือ 50% ทั้ง 3 ชายแดน | b62aa0f9 |\n| TK2 ตัวบนแท่นเล็กลง | เสร็จ 80% ทิศหันไม่เปลี่ยน | 06d1a0c7 |\n| TK1 ตำแหน่งยามา/นิรา | เสร็จ | 07ecafe7 |\n| TX1 คำทักลุงเรือ | เสร็จ ไทย+อังกฤษ | 1923734a |\n| BG1/BG2 กระเป๋า | เสร็จ (สาเหตุคือ dialog โฟกัสแท็บแรกเอง) | 519512b2 |\n| CT1 คัตซีนเพลิง | เสร็จ ในการต่อสู้จริง ก่อนแก้ 2 ภาพ หลังแก้ 1 ภาพ (ตรวจโซน 1) | 11aac7f2 |\n| YA3 ยามาเล็กลงในสอบสวน …"
+        "when": "17:46",
+        "title": "Trailer V9.2 Thai",
+        "body": "Trailer AVEGEE V9.2 ฉบับไทยเสร็จแล้ว รอคุณเป้ดู ผมตรวจจากเฟรมที่ดึงจาก mp4 จริงและตัวเลขวัดเสียง แต่ยังไม่ได้ฟังด้วยหูและไม่ได้เล่นดูแบบเรียลไทม์\n\n**ไฟล์**\n- วิดีโอ: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-trailer-v9-2/AVEGEE-V9-2-TH.mp4`\n- แผ่นเทียบภาพที่วาดกับเฟรมเริ่ม/กลาง/จบ (โฟลเดอร์เดียวกัน): `compare-1-rooms.jpg`, `compare-2-towns.jpg`, `compare-3-gates.jpg`, `compare-4-borders.jpg`, `AVEGEE-V9-2-TH-contact.jpg`\n- รายงานเต็ม: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-25-avegee-trailer-v9-2.md` (ยังไม่ commit)\n\n**ผล**\n- ยาว 181.95 วินาที (V9.1 ยาว 172.05) 1920x1080 60fps ส่วนที่ยาวขึ้นเกือบทั้งหมดมาจากชายแดนเดินครบเส้นด้วยความเร็วจริง\n- เสียงรวม -15.4 LUFS, true peak -2.5 dB (V9.1 = -15.4 / -2.3)\n- TR2, TR3, TR4 แ …"
       }
     },
     {
