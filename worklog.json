@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T12:37:38.232Z",
+  "updatedAt": "2026-12-25T14:55:33.445Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-4fnp",
+      "datetime": "2026-12-25T14:55:33Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "21:55",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB12-C four game items",
+      "summary": "FB12-C (Y1–Y4) ทำครบแล้ว และลองในเบราว์เซอร์แล้ว · เทสต์เต็มรอบบน commit สุดท้าย 13f2c6be ผ่าน 4444/4444 · ยังไม่ push/merge/deploy และยังไม่ขึ้น 8942\n\nworktree `/Users/agapae/agapae-work/.toby-worktrees/fb12c` branch `claude/fb12c` (ฐาน 5e5de883)\n\n- Y1 `d257eb5d`: แท่นโซน 3, 4 ยามายืนลงซ้าย พ้นโคนบ"
+    },
     {
       "id": "wl-261225-toby-72gq",
       "datetime": "2026-12-25T12:37:38Z",
