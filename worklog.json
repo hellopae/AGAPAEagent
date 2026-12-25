@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-25T05:27:08.142Z",
+  "updatedAt": "2026-12-25T06:11:21.797Z",
   "entries": [
+    {
+      "id": "wl-261225-toby-ebev",
+      "datetime": "2026-12-25T06:11:21Z",
+      "displayDate": "25 ธ.ค. 2569",
+      "displayTime": "13:11",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Lower in-game cry rate to 40%",
+      "summary": "SFX2 ส่วน A เสร็จและรันทดสอบแล้ว commit `a10cbd54` บน `claude/sfx2-battle-sound` (ฐาน `dc7a3ddb`) ยังไม่ merge ไม่ push · ส่วน B ไม่ได้เริ่ม · ไม่ได้แตะ 8942 และ worktree อื่น · เซิร์ฟเวอร์ 8977 ที่ผมเปิดเองปิดแล้ว\n\nrepo เกมที่มี branch ฐานอยู่ที่ `/Users/agapae/agapae-work/AVEGEE` (ไม่ใช่พาธใน `Doc"
+    },
     {
       "id": "wl-261225-toby-tfu7",
       "datetime": "2026-12-25T05:27:08Z",

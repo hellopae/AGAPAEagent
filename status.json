@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:27:41.312Z",
+  "updatedAt": "2026-12-25T06:11:21.797Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Lower in-game cry rate to 40%",
       "report": {
-        "when": "12:27",
-        "title": "Battle SFX and robot voice samples",
-        "body": "SFX1 ข้อ 1–7 สร้างเสร็จ รันและวัดแล้ว แต่ยังไม่มีคนฟัง (ผมฟังเสียงไม่ได้) ยังไม่ใส่เกม ไม่แก้ Trailer ไม่ได้เริ่ม SFX2\n\n**ที่อยู่ไฟล์**\n- หน้าฟัง (คลิปตัวอย่างอยู่บนสุด คู่กับของเดิม): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-sfx-robot/index.html`\n- คลิป: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-25-sfx-robot/sample-battle.mp4`\n- รายงาน (ตารางเวลา SFX เทียบเฟรม ที่มา/license วิธีรันซ้ำ): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-25-avegee-sfx1.md`\n- สคริปต์และภาพหน้าจอ: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-25-sfx1/`\n\n**วัดได้**\n- ครบ 50 ปุ่ม: เอฟเฟกต์ใหม่ 12 + ของเดิม 4, หุ่นยนต์ 24, เอเลี่ยน 4, ยังไม่แน่ใจ 6\n- true peak สูงสุด -1.01 dBFS · ความดังในห …"
+        "when": "13:11",
+        "title": "Lower in-game cry rate to 40%",
+        "body": "SFX2 ส่วน A เสร็จและรันทดสอบแล้ว commit `a10cbd54` บน `claude/sfx2-battle-sound` (ฐาน `dc7a3ddb`) ยังไม่ merge ไม่ push · ส่วน B ไม่ได้เริ่ม · ไม่ได้แตะ 8942 และ worktree อื่น · เซิร์ฟเวอร์ 8977 ที่ผมเปิดเองปิดแล้ว\n\nrepo เกมที่มี branch ฐานอยู่ที่ `/Users/agapae/agapae-work/AVEGEE` (ไม่ใช่พาธใน `Documents` ตามใบงาน) จึงสร้าง worktree จาก repo นี้\n\n**ค่าก่อน/หลัง (attack และ hurt ใช้กับยามา ลูกทีม และบอสที่พูด)**\n- โอกาสร้อง: 0.9 → 0.4\n- cooldown: 1800 → 3000 ms\n- cache tag ของ `sfx.js` เพิ่ม `-sfx2`\n\n**จำลอง 200 รอบ (เสียงร้องต่อรอบ ก่อน → หลัง)**\nใช้ `sfx.js` ตัวจริง ความยาว mp3 จริง และจังหวะที่วัดจากเบราว์เซอร์ เฉลี่ย 5 ชุดสุ่ม\n- ยามาคนเดียว ปีศาจ 1 ตัว: 1.81 → 0.81\n- ทีม 4 คน ปีศาจ 3 ตัว: 5.80 → 2.60\n- ทีม 4 คน บอสที่พูด: 6.99 → 3.15\n\n**เบราว์เซอร์จริง (Chromium 390×844, ชายแดนโซน 1)** …"
       }
     },
     {
