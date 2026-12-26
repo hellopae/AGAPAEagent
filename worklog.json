@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T08:05:42.371Z",
+  "updatedAt": "2026-12-26T09:40:12.463Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-aqsy",
+      "datetime": "2026-12-26T09:40:12Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "16:40",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "HIT1 map removal and hit effects",
+      "summary": "HIT1 เสร็จ push ขึ้น `claude/hit1` แล้ว ยังไม่ merge เข้า main และไม่ได้แตะพอร์ต 8942 เซิร์ฟเวอร์ที่เปิดเอง (8961/8962) ปิดแล้ว worktree `/Users/agapae/agapae-work/.toby-worktrees/hit1`\n\n**ใครใช้ effect อะไร (เดิมทุกตัวคือฟันดาบ เว้นที่ระบุ)**\n\n| ใคร | ใหม่ |\n|---|---|\n| ยามา, ทัณฑ์ตะวันตก/ไซเบอร์, "
+    },
     {
       "id": "wl-261226-toby-x7qd",
       "datetime": "2026-12-26T08:05:42Z",

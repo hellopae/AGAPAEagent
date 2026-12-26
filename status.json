@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:06:43.092Z",
+  "updatedAt": "2026-12-26T09:40:12.463Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "HIT1 map removal and hit effects",
       "report": {
-        "when": "15:05",
-        "title": "Trailer V9.5 cut seven shots",
-        "body": "TV9.5 เสร็จ: Trailer ไทยยาว 158.95 วิ (V9.4 = 174.95 วิ สั้นลง 16.0 วิ) มี 46 ช็อต ตัด court_th / court_asia / court_west / court_cyberhell / border_12 / border_23 / border_34 ออก ตอนนี้เมืองโซน 4 ต่อฉากคุยของดำที่ 1:11\n\n**ไฟล์** (ใน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-26-trailer-v9-5/`)\n- `AVEGEE-V9-5-TH.mp4`\n- `AVEGEE-V9-5-TH-phone.mp4` (720p, 36.5 MB)\n- `AVEGEE-V9-5-TH-contact.jpg` (ทั้งเรื่อง)\n- `AVEGEE-V9-5-TH-joins.jpg` (3 ช็อตก่อน / 3 ช็อตหลัง)\n- `AVEGEE-V9-5-TH-audio-joins.png` (กราฟเสียงที่รอยต่อและตอนเข้าโลโก้)\n\nรายงาน: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-26-avegee-trailer-v9-5.md`\nREBUILD: `/Users/agapae/agapae-work/.toby-worktrees/tv9-5/output/trailer-v9-5/REBUILD.md`\n\n**เพลง** ตัดต่อ 1 จุดตรงรอยต่อภา …"
+        "when": "16:40",
+        "title": "HIT1 map removal and hit effects",
+        "body": "HIT1 เสร็จ push ขึ้น `claude/hit1` แล้ว ยังไม่ merge เข้า main และไม่ได้แตะพอร์ต 8942 เซิร์ฟเวอร์ที่เปิดเอง (8961/8962) ปิดแล้ว worktree `/Users/agapae/agapae-work/.toby-worktrees/hit1`\n\n**ใครใช้ effect อะไร (เดิมทุกตัวคือฟันดาบ เว้นที่ระบุ)**\n\n| ใคร | ใหม่ |\n|---|---|\n| ยามา, ทัณฑ์ตะวันตก/ไซเบอร์, กวนอู, พี่ใหญ่ยมทัต (ภาพเดิมถือดาบ), มุซาชิ, หนุมาน | ฟัน (เหมือนเดิม) |\n| บุญ/เมกุมิ/เกรซ/บัฟเฟอร์, กานต์/ซาโตริ/ซิบิล/ไซเฟอร์, เพลิง, เทอร์โบ, HOME-67, ลูแปง, ลูซิเฟอร์, กุมารทอง | หมัด/ฝ่ามือ |\n| ริวจิน, ยอร์มุงกานด์ | กรงเล็บ |\n| ทัณฑ์เอเชีย, อ็อกเนียน, เอียร์ลิน, แวนเฮลซิง | แทง |\n| ดำ/นัวร์/ดาร์กเน็ต, นิรา, WATSON | ทุบเบา |\n| ทัณฑ์ไทย, คุโร, โฮมุระ, กุมภัณฑ์, หงอคง, ธอร์, เหลียนกัง | ทุบ |\n| ท่าพิเศษของดำ (เดิมฟันรัว) | ทุบ 3 ครั้ง |\n| ฮีลของนิรา, ขนฟีนิกซ์ (เดิมฟันใส่ศัตรู) | ไม่มีรอยบนศ …"
       }
     },
     {
