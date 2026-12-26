@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T05:25:57.847Z",
+  "updatedAt": "2026-12-26T05:31:55.856Z",
   "entries": [
+    {
+      "id": "wl-261226-rae-fgi8",
+      "datetime": "2026-12-26T05:31:55Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "12:31",
+      "agent": "rae",
+      "agentName": "Rae",
+      "agentImg": "avatars/Rae.png",
+      "pipeline": "design",
+      "status": "done",
+      "title": "Write batch 1 post captions",
+      "summary": "**POSTS-L1 เขียนครบ 5 โพสต์ เป็นร่าง ยังไม่ผ่าน Reese/Chris**\n\n- ข้อความจริง: `/Users/agapae/AVEGEE-Promo/L1/captions-L1.md`\n- บันทึกงาน (ไม่มีข้อความโพสต์): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-26-avegee-posts-l1.md`\n\n**ประโยคเปิด**\n\n| โพสต์ | ไทยหลัก | ไทยสำรอง "
+    },
     {
       "id": "wl-261226-addy-7s9j",
       "datetime": "2026-12-26T05:25:57Z",
