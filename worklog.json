@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T12:00:45.822Z",
+  "updatedAt": "2026-12-26T12:46:02.237Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-xq0u",
+      "datetime": "2026-12-26T12:46:02Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "19:46",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "TV9.6 round A sound",
+      "summary": "TV9.6 รอบ B: ฉบับเต็มภาษาไทยเสร็จและตรวจด้วยตัวเลข/ภาพแล้ว แต่ **ช็อตหมัดและกรงเล็บยังไม่ได้ใส่ในหนัง** ถ่ายเสร็จแล้ว ใส่ไม่ได้ถ้าไม่ทำช็อตเดิมให้สั้นลง จึงหยุดรอคุณเป้เลือกตามที่สั่ง เสียงฉบับเต็มยังไม่ได้ฟังด้วยหู\n\n**ไฟล์** อยู่ใน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review"
+    },
     {
       "id": "wl-261226-toby-bi0u",
       "datetime": "2026-12-26T12:00:45Z",
