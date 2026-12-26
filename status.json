@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:39:22.202Z",
+  "updatedAt": "2026-12-26T05:49:04.906Z",
   "agents": [
     {
       "id": "claudy",
@@ -96,8 +96,8 @@
         "ส่ง log ดิบให้ Nick ไม่สรุปผลงานตัวเอง",
         "เปิดช่องทางใหม่ได้ไตรมาสละ 1 ช่อง มีวันตัดสินล่วงหน้า"
       ],
-      "status": "done",
-      "task": "AVEGEE post calendar",
+      "status": "working",
+      "task": "Split intro posts in calendar",
       "report": {
         "when": "12:25",
         "title": "AVEGEE post calendar",
