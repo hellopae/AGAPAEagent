@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:17:28.293Z",
+  "updatedAt": "2026-12-26T05:00:26.686Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Fix four small AVEGEE issues",
       "report": {
-        "when": "10:29",
-        "title": "YA1c wire Yama trial poses",
-        "body": "YA1c ใส่ท่ายามาในหน้าสอบสวนครบทั้ง 4 โซนแล้ว เปิดจริงและทดสอบแล้ว ยังไม่ push และไม่ได้แตะ 8942 หรือไฟล์ห้องโรงอาหาร\n\n**Commit:** `536aceee` บน `claude/ya1-wire` (ใส่ co-author ทั้ง Sonnet 5.6 ซึ่งเป็นผู้เขียนจริง และ Opus 5.6 ตามที่สั่ง)\n\n**เทสต์:** ผ่าน 4447/4447 (1661 + 1438 + 1348, 3 กลุ่ม) หลังการแก้โค้ดครั้งสุดท้าย\n\n**หลักฐาน** อยู่ใน `/Users/agapae/agapae-work/.toby-worktrees/ya1/output/ya1c/`\n- `contact-1920x1080.jpg` (4 โซน ทุกท่า) และ `contact-1366x768-th.jpg`\n- `shots/` ภาพเต็มจอ\n- `zone1-desk.mp4` (38 วิ) และ `zone1-yama-closeup.gif`\n- `cutscenes-contact-1920.jpg` และ `cutscenes/`\n- `shots/` กับ `cutscenes/` ไม่ได้ commit เพราะไฟล์ใหญ่ อย่าลบ worktree ก่อนคุณเป้ดู\n- โน้ตงานอยู่ที่ `/Users/agapae/agapae-work/.toby-worktrees/ya1/output/Toby/2026-12-26-avegee-ya1c-wire.md` (โฟลเดอ …"
+        "when": "12:00",
+        "title": "Fix four small AVEGEE issues",
+        "body": "C1226-FIX เสร็จครบ 4 ข้อ รันและตรวจเองใน headless Chromium แล้ว ยังไม่ push ยังไม่ merge และไม่ได้แตะ 8942\n\n**Commit:** `49aa39f1fd5dad2ab053d3dd1023bd860ac7be12` บน `claude/c1226-fix` (โน้ตงาน `31861fb4` บน main ของ repo AGAPAE Agent) · รวมเป็น commit เดียว เพราะป้าย cache และเทสต์ของทั้ง 4 ข้ออยู่ในไฟล์ร่วมกัน\n\n**ผลแต่ละข้อ**\n1. นิ้วโป้ง: ต้นเหตุคือฉากคำตัดสินขึ้นทันทีที่กด · แก้โดยหน่วง 750 ms กลืนคลิกและปุ่มระหว่างนั้น ใช้ตัวเลือก ณ ตอนกด · กดรัวแล้วออกหมายครั้งเดียว ผลตัดสินเท่าเดิม · reduced motion หรือไม่มีเฟรมนิ้วโป้ง = ไม่หน่วง\n2. 1366x768: ต้นเหตุคือรูป 16:9 บวกคำบรรยายสูงกว่าจอ กรอบเลื่อนไปหาปุ่มที่ focus · แก้โดยบีบเฉพาะหน้าต่างที่ล้น (`fitComicDialog`) · ครบกรอบทั้ง 12 ฉาก · 1440x900 และ 1920x1080 พิกัดเท่าเดิม · หน้าต่างคำตัดสินโซน 1 และ 4 ที่เคยล้น 18 px พอดีจอด้วย\n3. ตัวอัก …"
       }
     },
     {
