@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:35:47.321Z",
+  "updatedAt": "2026-12-26T05:36:58.523Z",
   "agents": [
     {
       "id": "claudy",
@@ -174,8 +174,8 @@
         "คุมความสม่ำเสมอของแบรนด์",
         "ส่งไฟล์ดีไซน์พร้อมผลิต"
       ],
-      "status": "done",
-      "task": "Mind AVEGEE social brand spec",
+      "status": "working",
+      "task": "Batch 1 post artwork",
       "report": {
         "when": "22:28",
         "title": "AVEGEE event art prompts",
