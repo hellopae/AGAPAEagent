@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:46:02.237Z",
+  "updatedAt": "2026-12-26T14:58:20.808Z",
   "agents": [
     {
       "id": "claudy",
@@ -123,11 +123,11 @@
         "ส่งต่อให้ Vera"
       ],
       "status": "done",
-      "task": "Boon trio script v3",
+      "task": "บทพูดก่อน/หลังเพลงลุงแจว",
       "report": {
-        "when": "13:27",
-        "title": "Boon trio script v3",
-        "body": "แก้ครบตามใบงานแล้ว ไม่ได้แตะโค้ดเกม และยังไม่ได้ commit\n\n**ไฟล์**\n- ไฟล์ส่งงาน (ชื่อยังเป็น v2 เนื้อหาเป็น v3): `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-26-avegee-boon-bio-v2.md`\n- ฉบับอ่านให้คุณเป้: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-26-boon-story/อ่านบท-บุญ-เมกุมิ-บัฟเฟอร์.md`\n\n## บท E2 \"ปลายลาน\" (ภาษาไทยเต็ม)\n\nเงื่อนไข: ผ่านฉาก `z2-guanyin-thanks-ok` หรือ `-off` แล้ว, มีเมกุมิในทีม, เคยดู E1 (ฉากเดิมไม่แก้)\n\n[ฉากคุย]\n- บรรยาย: ที่ปลายลานพิพากษา แสงขาวสว่างขึ้นอีกครั้ง เจ้าแม่กวนอิมกำลังจะจากไปในแสงนั้น เมกุมิยืนกอดดอกบัวอยู่ห่าง ๆ ไม่กล้าก้าวเข้าไป\n- ยมบาทน้อย: \"เมกุมิ คุณรู้จักเจ้าแม่หรือครับ\"\n- เมกุมิ: \"ครับ ตอนที่ผมไม่เหลือใคร ท่านช่วยผมไว้\"\n- เมกุมิ: \"ผมอยากกราบท่านสักครั้ง แต่พอได้เห็นจริง ๆ ขาก็ไม่ยอมก้าวครับ …"
+        "when": "21:58",
+        "title": "บทพูดก่อน/หลังเพลงลุงแจว",
+        "body": "บันทึกแล้วที่ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-26-avegee-boat-song.md` (ยังไม่ผ่าน fact-check ไม่ได้แก้โค้ด)\n\n**ก่อนเพลง**\n1. ลุงแจว: กลอนจากสี่ท่า ข้าจำไว้ครบแล้ว ขอบใจท่านนัก\n   EN: Four harbors, four verses. I have them all by heart now. Thank you.\n2. ลุงแจว: ข้ามีเพลงเก่าอยู่บทหนึ่ง มีคนเคยร้องให้ข้าฟังทุกค่ำ แต่ข้าไม่เคยได้ฟังจนจบ\n   EN: I have an old song. Someone used to sing it to me every evening, but I never heard it to the end.\n3. ลุงแจว: คราวนี้มีกลอนของท่านเป็นเพื่อน ข้าจะลองร้องให้จบ ท่านฟังเถิด\n   EN: This time I have your verses for company. I will try to sing it through. Listen.\n\n**หลังเพลง**\n1. ลุงแจว: ...จบแล้ว ข้าฟังจนจบแล้ว ขอบใจนะ\n   EN: ...It is finished. I have heard it to the end. Thank you.\n2. ลุงแจว: ข้าไม่ถามชื่อท่าน แต่ข้ …"
       }
     },
     {
