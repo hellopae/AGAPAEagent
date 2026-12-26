@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:25:57.847Z",
+  "updatedAt": "2026-12-26T05:28:17.511Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,8 +122,8 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "done",
-      "task": "GH1 guard histories rewrite",
+      "status": "working",
+      "task": "Write batch 1 post captions",
       "report": {
         "when": "16:42",
         "title": "GH1 guard histories rewrite",
