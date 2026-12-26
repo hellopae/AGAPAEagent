@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T05:39:22.202Z",
+  "updatedAt": "2026-12-26T05:53:47.851Z",
   "entries": [
+    {
+      "id": "wl-261226-addy-7kuk",
+      "datetime": "2026-12-26T05:53:47Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "12:53",
+      "agent": "addy",
+      "agentName": "Addy",
+      "agentImg": "avatars/Addy.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "Split intro posts in calendar",
+      "summary": "แก้ตารางโพสต์เป็น v2 แล้ว: 29 โพสต์ 10 สัปดาห์ ยังไม่ผ่าน Reese (ส่วนใหม่) และ Chris\nไฟล์: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Addy/2026-12-26-avegee-post-calendar.md` (แก้ไฟล์นี้ไฟล์เดียว ยังไม่ commit)\n\n**โพสต์ใหม่ (ปี 2570)**\n- P23 · ส 17 เม.ย. · ทีมยมทูต: ทัณฑ์ ดำ กุมภัณ"
+    },
     {
       "id": "wl-261226-mind-p0wq",
       "datetime": "2026-12-26T05:39:22Z",
