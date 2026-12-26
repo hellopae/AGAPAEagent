@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:40:12.463Z",
+  "updatedAt": "2026-12-26T09:40:38.904Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "HIT1 map removal and hit effects",
+      "status": "working",
+      "task": "MUS1 new songs in game",
       "report": {
         "when": "16:40",
         "title": "HIT1 map removal and hit effects",
