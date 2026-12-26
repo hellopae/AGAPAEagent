@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:42:44.037Z",
+  "updatedAt": "2026-12-26T11:29:30.879Z",
   "agents": [
     {
       "id": "claudy",
@@ -306,11 +306,11 @@
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
       "status": "done",
-      "task": "MUS1 new songs in game",
+      "task": "HIT2 punch and claw effects",
       "report": {
-        "when": "17:42",
-        "title": "MUS1 new songs in game",
-        "body": "MUS1 เสร็จตามใบงาน ขึ้น `origin/claude/mus1` แล้ว (ฐาน e96fa449) ไม่ได้แตะ main พอร์ต 8942 หรือโฟลเดอร์ Sound\ncommit: `89f387f8` (ไฟล์เพลง), `a8dd1a2e` (โค้ด เทสต์ เอกสาร และลบ `bgm-battle.mp3`)\nโน้ตพร้อมตารางขนาดไฟล์และขั้นตอนลองเล่น: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-26-avegee-mus1.md`\nworktree: `/Users/agapae/agapae-work/.toby-worktrees/mus1`\n\n**เพลงต่อฉาก** (Chromium 390x844 ดูจาก `<audio>` ที่เล่นอยู่จริง ระบุเพลงจากความยาว element เพราะ src เป็น blob)\n- หนังปก หน้าปก ฉากเปิด: `bgm-title`\n- โซน 1–4: `bgm-zone`, `bgm-zone-asia`, `bgm-zone-west`, `bgm-zone-cyberhell`\n- ศึกทั่วไป 3 ครั้ง: `battle1`, `battle2`, `battle1` แล้วกลับเพลงโซนจากจุดเดิม\n- ยมทัต และด่านกวนอู: `boss1`\n- บอสชายแดนโซน 1 ทั้ง 4 ระลอก, ประลอง 10 ระลอก, ศึกสุดท้าย (รวมรีโหลดกลางศ …"
+        "when": "18:29",
+        "title": "HIT2 punch and claw effects",
+        "body": "HIT2 และงานพ่วง MUS1 เสร็จบน `claude/hit2` push แล้ว ยังไม่ merge และไม่ได้แตะ main, worktree อื่น หรือพอร์ต 8942 (เปิดเซิร์ฟเวอร์อ่านไฟล์จาก worktree hit1 และ mus1 เพื่อเทียบ ไม่ได้แก้อะไรในนั้น ปิดแล้วด้วย PID)\n\n**Commit**\n- `c7d40820` HIT2 effect หมัดและกรงเล็บ\n- `9673e14a` งานพ่วง MUS1\n- การเปลี่ยนชื่อไฟล์ preview หลุดไปอยู่ใน commit แรก จึงควร merge ทั้งสอง commit พร้อมกัน\n\n**เทสต์** `tests/*.test.mjs` 3 ส่วนขนาน: 4504 ผ่าน / 0 ตก\n\n**ผลในเกมเทียบ mock**\n- หมัดและกรงเล็บดูใกล้ mock ของ Codex ทั้งฉากมืด (โซน 1, 4) และสว่าง (โซน 2) ต่างจากภาพที่คุณเป้ไม่ผ่านชัดเจน\n- แทง ทุบ 3 ครั้ง และตีรวมทีม ดูในเกมแล้ว การกลับด้านตรวจโดยสั่งเอนจินเล่นในเบราว์เซอร์\n- ภาพพร้อมตั้งแต่อยู่ในเมือง ก่อนศึกแรก เวลา JS ต่อเฟรมเท่า HIT1 (ประมาณ 0.1 ms)\n\n**งานพ่วง**\n- ศาลบอสชายแดน/บอสสุดท้ายเล่น `bgm-trial` แล้ …"
       }
     },
     {
