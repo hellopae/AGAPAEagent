@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:23:59.405Z",
+  "updatedAt": "2026-12-26T07:53:33.258Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "BN1 Boon trio into game",
+      "status": "working",
+      "task": "Trailer V9.5 cut seven shots",
       "report": {
         "when": "14:23",
         "title": "BN1 Boon trio into game",
