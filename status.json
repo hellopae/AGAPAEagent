@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:58:20.808Z",
+  "updatedAt": "2026-12-26T14:58:39.344Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,8 +69,8 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "done",
-      "task": "[Fact-check] Boon trio background",
+      "status": "working",
+      "task": "Fact-check บทพูดลุงแจว",
       "report": {
         "when": "13:18",
         "title": "[Fact-check] Boon trio background",
