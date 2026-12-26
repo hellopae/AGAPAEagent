@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T06:27:14.515Z",
+  "updatedAt": "2026-12-26T07:23:59.405Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-fkfi",
+      "datetime": "2026-12-26T07:23:59Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "14:23",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "BN1 Boon trio into game",
+      "summary": "**BN1 เสร็จบน branch ยังไม่ merge** ใส่ประวัติใหม่และบทที่แก้ตามตารางแล้ว ฉาก E1–E3 เล่นได้จริงในเบราว์เซอร์ มีเรื่องเดียวที่ต้องให้ตัดสินคือ E3 มาช้า (ข้อแรกใต้ \"จุดที่ไม่แน่ใจ\")\n\n**branch / commit**\n- `claude/bn1-boon` commit ล่าสุด `6c136317` push แล้ว (จาก `49aa39f1`) · origin/main ยังอยู่ที่ `4"
+    },
     {
       "id": "wl-261226-rae-el77",
       "datetime": "2026-12-26T06:27:14Z",
