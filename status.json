@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:59:10.779Z",
+  "updatedAt": "2026-12-26T21:03:17.133Z",
   "agents": [
     {
       "id": "claudy",
@@ -70,11 +70,11 @@
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
       "status": "done",
-      "task": "Fact-check บทพูดลุงแจว",
+      "task": "EN1-C ตรวจคำแปลอังกฤษ",
       "report": {
-        "when": "21:59",
-        "title": "Fact-check บทพูดลุงแจว",
-        "body": "**FIX LIST** (1 ข้อ)\n\n1. `src/boatman.js:15` บรรทัดที่สอง (บทบนเรือก่อนแต่งกลอนครบ) บอกว่าเพลงนั้น \"ไม่ใช่เสียงใครที่ข้ารู้จัก\" ขัดกับบทใหม่ \"มีคนเคยร้องให้ข้าฟังทุกค่ำ\" ผู้เล่นเห็นบรรทัดนี้ได้จริง จึงควรแก้ ไม่ใช่แค่ทางเลือก ใช้ข้อความที่ Rae เสนอไว้\n   - TH: ลุงแจว: \"ข้าได้ยินเสียงเพลงมากับน้ำบางคืน ฟังไม่ชัด แต่ใจข้าคุ้นนัก\"\n   - EN: Lung Chaew: \"Some nights I hear a song on the water. I cannot make it out, yet my heart knows it.\"\n\n**ผ่าน**\n- ไม่เฉลยว่าหญิงในภาพเป็นใคร ไม่ผูกโซน และเข้าใจได้โดยไม่ต้องเคยเห็น `boatman-ask`\n- ไทยกับอังกฤษตรงกัน ชื่อ Lung Chaew / Uncle Chaew ถูก\n- ยามาใช้ \"ผม...ครับ\" ตรงกับบทอื่น\n- ไม่พบคำสะกดผิด\n\n**ยังไม่ได้ตรวจ:** เสียงใน `boat-song.mp3` เป็นเสียงผู้ชายหรือไม่ ถ้าเป็นเสียงผู้หญิง บท \"ก่อน 3\" ต้องเปลี่ยน"
+        "when": "04:03",
+        "title": "EN1-C ตรวจคำแปลอังกฤษ",
+        "body": "ผล EN1-C: **FIX LIST** (1–3 ความหมายคลาด · 4–5 เล็ก)\n\n1. **EN1-P13** · \"Yama turns left\" อ่านเป็นว่ายามาเหลือเทิร์นอีกเท่านี้ ของจริงคืออีก n เทิร์นท่าประสานจึงพร้อม (`ui.js:6341`) · ใช้ `Yama turns to go: {n}`\n2. **EN1-S05** · ตกคำว่า \"เกษียณ\" · ใช้ `Retired Teacher, Altered Ledger` (31/32)\n3. **EN1-P05** · \"ชั้นแรก\" คือชั้นของแฟ้ม ไม่ใช่รายการที่หนึ่ง และข้อความนี้ขึ้นซ้ำทุกรายการที่เปิด · ใช้ `📂 Nira opens the first layer of karma records — {ข้อกล่าวหา}`\n4. **EN1-K08** · \"no mercy for being a woman\" อ่านได้ว่าการเป็นหญิงคือความผิด · ใช้ `I do not ask for mercy just because I am a woman, or because people tell my story with pity. I ask only that you write the truth in the warrant.`\n5. **EN1-K02** · ประโยคหลัง : ไม่มีประธาน · ใช้ `Count my merit too: I never missed helping at a single fu …"
       }
     },
     {
