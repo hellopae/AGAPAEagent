@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:59:05.033Z",
+  "updatedAt": "2026-12-26T05:59:56.203Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,8 +122,8 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "done",
-      "task": "Write batch 1 post captions",
+      "status": "working",
+      "task": "Caption for post P23",
       "report": {
         "when": "12:31",
         "title": "Write batch 1 post captions",
