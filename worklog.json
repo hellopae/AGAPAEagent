@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T18:32:38.178Z",
+  "updatedAt": "2026-12-26T18:59:34.376Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-a3c9",
+      "datetime": "2026-12-26T18:59:34Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "01:59",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer V9.7 อังกฤษ รอบ B",
+      "summary": "Trailer 15 วิ ไทย V2 เสร็จทั้งสองแนว ตรวจด้วยเครื่องและดูภาพเรียงเฟรมแล้ว ยังไม่มีใครฟังเสียง หยุดตรงนี้ตามสั่ง\n\n**ไฟล์** อยู่ใน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-27-trailer-15s-v2/`\n- `AVEGEE-15s-V2-TH-wide.mp4` (27.6 MB) และ `AVEGEE-15s-V2-TH-wide-sheet.jp"
+    },
     {
       "id": "wl-261226-toby-bg9w",
       "datetime": "2026-12-26T18:32:38Z",
