@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:28:17.511Z",
+  "updatedAt": "2026-12-26T05:28:57.289Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,8 +69,8 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "done",
-      "task": "Read three gameslash articles and sources",
+      "status": "working",
+      "task": "[Fact-check] AVEGEE post calendar",
       "report": {
         "when": "23:19",
         "title": "Read three gameslash articles and sources",
