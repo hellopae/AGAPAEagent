@@ -2,6 +2,9 @@
 คุณเป้สั่ง 26 ธ.ค. 2569 · **เริ่มเมื่อ:** TV9.6 รอบ B เสร็จ + ภาพ BS1-ART ผ่าน Claudy + บทพูด 2 บรรทัดจาก Rae
 ฐาน `claude/hit2` 9673e14a · worktree `~/agapae-work/.toby-worktrees/bs1` branch `claude/bs1` · ห้ามแตะ main, 8942, worktree อื่น
 
+## ภาพ (ผ่าน Claudy แล้ว)
+branch `codex/20261226T121507Z-67eea7a6` commit `9b5dfd67`: เอาเฉพาะ `img/boat/cut-boat-song-1/2/3.webp` มาใส่ (ไม่ merge ทั้ง branch)
+
 ## เพลง
 ต้นฉบับ (อ่านอย่างเดียว) `/Users/agapae/Documents/Work PAE/Claude/AVEGEE-reference/Sound/boat-song.mp3` 74.04 วิ, -14.9 LUFS, Suno Pro id `4a5a5bea-5d35-4891-841b-33b20564f8fc`
 → `audio/boat-song.mp3` 128k, -16 LUFS, เก็บ comment ของ Suno · โหลดเมื่อใช้ ไม่โหลดตอนเปิดเกม
