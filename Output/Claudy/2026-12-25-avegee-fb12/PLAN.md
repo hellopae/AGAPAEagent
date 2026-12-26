@@ -57,3 +57,5 @@
 - 09:31 FB11-C4 B เสร็จ run `20261226T021240Z-19747457` commit `0cc615e0` · Claudy: lucifer-eye-reward, ending-coda, akura-return PASS · **z34-arrive FIX** (HOME-67 ใหญ่เกิน) · **eye-release FIX** (ขนตายามา) → เพิ่มใน C4FIX
 - 09:42 YA1b เสร็จ run `20261226T023145Z-c32e0dde` commit `a77b60f8` · Claudy ตรวจ 12/12 PASS → รวมใน `claude/c1226` → Toby YA1c `briefs/2026-12-26-avegee-ya1c-wire-toby.md` (branch `claude/ya1-wire`) · Codex: C4FIX → CN1-B
 - 09:51 C4FIX เสร็จ run `20261226T024239Z-5a2ec06d` commit `7e72b14c` · Claudy ตรวจ 3/3 PASS (ซูมรอยเติมฉากแล้ว) · บีบอัดจาก ~2 MB เหลือ ~0.47 MB ต่อภาพก่อนรวม `claude/c1226` → **C4 ครบ 13/13** · Codex เริ่ม CN1-B 09:51 · Toby YA1c กำลังทำ
+- 10:21 CN1-B เสร็จ run `20261226T025133Z-a13033dc` commit `c0db19f4` (29 นาที · เทสต์ที่เกี่ยว 2,134/2,134 ตัวเลข Codex) · Claudy ดูภาพในเกม 36 จุด × 2 โซน + ทั้งห้องแสง 2A: PASS · ราวหน้า/เคาน์เตอร์จางเมื่อบังยามา >70% (ราวสูงเท่าตัว) · รวมเข้า `claude/c1226` เฉพาะไฟล์เกม 36 ไฟล์ · เห็นเฉพาะ `?blockout=1` เหมือนห้องอื่นของโซน 3–4
+- รอ Toby YA1c → รวม → เทสต์เต็ม → 8942
