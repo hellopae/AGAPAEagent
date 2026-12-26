@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T06:01:33.229Z",
+  "updatedAt": "2026-12-26T06:04:15.842Z",
   "entries": [
+    {
+      "id": "wl-261226-reese-l1eq",
+      "datetime": "2026-12-26T06:04:15Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "13:04",
+      "agent": "reese",
+      "agentName": "Reese",
+      "agentImg": "avatars/Reese.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "[Fact-check] batch 1 captions",
+      "summary": "**[Fact-check] คำบรรยาย AVEGEE ชุด L1 (P02, P05, P06, P10, P16, P23): PASS** ไม่มี FIX LIST\n\n- ข้ออ้างเรื่องเกมและคำพูดตัวละครตรงโค้ด อังกฤษความหมายตรงกับไทย และชื่อเฉพาะใช้ได้\n- ไม่พบข้อความหลุดเส้นตัดสปอยล์ วันวางขาย ราคา หรือคำสัญญาที่ยังไม่ยืนยัน\n- PASS ไม่ครอบคลุมภาพที่ 2 ของ P16 ที่จะวาดใหม่ ต"
+    },
     {
       "id": "wl-261226-rae-hjxq",
       "datetime": "2026-12-26T06:01:33Z",
