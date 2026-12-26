@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T05:00:26.686Z",
+  "updatedAt": "2026-12-26T05:21:18.545Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-1sr6",
+      "datetime": "2026-12-26T05:21:18Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "12:21",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer V9.4 two fixes",
+      "summary": "## TV9.4 ฉบับไทยเสร็จ รอคุณเป้ดู\n\n**วิดีโอ:** `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-26-trailer-v9-4/AVEGEE-V9-4-TH.mp4`\n**ความยาว:** 177.45 วิ เป็น 174.95 วิ\n\n### ช็อตที่เปลี่ยน (7 จาก 53)\n\n| ช็อต | เดิม → ใหม่ (วิ) | เปลี่ยนอะไร |\n|---|---|---|\n| court_th | 2.5"
+    },
     {
       "id": "wl-261226-toby-aytb",
       "datetime": "2026-12-26T05:00:26Z",
