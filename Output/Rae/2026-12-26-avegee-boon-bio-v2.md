@@ -1,7 +1,7 @@
 # AVEGEE — บุญ เมกุมิ บัฟเฟอร์ ตามเรื่องใหม่ (v2)
 
 Rae · 26 ธ.ค. 2569 · ใบงาน `Output/Claudy/briefs/2026-12-26-avegee-boon-bio-rae.md`
-ยังไม่แก้โค้ด · path ย่อ `src/` = `/Users/agapae/agapae-work/AVEGEE/src/`
+**Reese ตรวจ 26 ธ.ค. · Claudy แก้จุดเล็กแล้ว · คุณเป้เลือกแบบ ก "ถือศีลปฏิบัติธรรม"** · ยังไม่แก้โค้ด · path ย่อ `src/` = `/Users/agapae/agapae-work/AVEGEE/src/`
 
 แกนเรื่อง: เด็กเผ่าปีศาจ 3 คน กำพร้าจากสงครามในอดีต เจ้าแม่กวนอิมช่วยไว้ โตมาด้วยกันเหมือนพี่น้อง ถือธรรมตามท่าน ไม่ใช่พระหรือเณร · เกรซคงเดิม
 
@@ -80,6 +80,7 @@ Rae · 26 ธ.ค. 2569 · ใบงาน `Output/Claudy/briefs/2026-12-26-aveg
 | z2-events.js:277 (text) | เธอคือพี่สาวของเมกุมิ | เธอคือพี่สาวบุญธรรมของเมกุมิ |
 | z2-events.js:279 | คนที่กำลังจะขึ้นแท่นคือพี่สาวของผม พี่เลี้ยงผมมาตั้งแต่เด็กโดยไม่เคยบ่นสักคำ | คนที่กำลังจะขึ้นแท่นคือพี่สาวบุญธรรมของผม พี่รับเลี้ยงผมมาตั้งแต่เด็กโดยไม่เคยบ่นสักคำ |
 | z2-events-text.js:426 | พี่สาวของเมกุมิ ผู้ให้ยืมข้าวโดยไม่เคยปฏิเสธใคร | พี่สาวบุญธรรมของเมกุมิ ผู้ให้ยืมข้าวโดยไม่เคยปฏิเสธใคร |
+| z2-events-text.js:446 | เด็กกำพร้าสามคนที่ศาลาวัด | เด็กกำพร้าหลายคนที่ศาลาวัด (Reese: กันเข้าใจว่าเป็นสามคนนี้) |
 | z4c-raw.js:223 (name) | ลุงของบัฟเฟอร์ ผู้ดูแลหอจดหมายเหตุ | ลุงบุญธรรมของบัฟเฟอร์ ผู้ดูแลหอจดหมายเหตุ |
 | z4c-raw.js:223 (en_name) | Buffer's Uncle, Keeper of the Archive | Buffer's Foster Uncle, Keeper of the Archive |
 | z4c-raw.js:309 | ลุงของบัฟเฟอร์ | ลุงบุญธรรมของบัฟเฟอร์ |
@@ -114,7 +115,7 @@ Rae · 26 ธ.ค. 2569 · ใบงาน `Output/Claudy/briefs/2026-12-26-aveg
 | บุญ: "ขอโทษครับ เสียงแบบนั้นทำให้ผมนึกถึงตอนเด็ก ตอนที่สงครามทำให้ผมไม่เหลือใคร" | Boon: "I am sorry. That sound takes me back to when I was small, when a war left me with no one." |
 | บุญ: "เจ้าแม่กวนอิมช่วยผมไว้ครับ พร้อมกับเด็กอีกสองคน" | Boon: "Lady Guanyin saved me, together with two other children." |
 | นิรา: "ดิฉันเข้าใจมาตลอดว่าคุณเป็นเณรค่ะ" | Nira: "All this time I thought you were a novice monk." |
-| บุญ: "ไม่ใช่ครับ ผมเป็นเด็กเผ่าปีศาจ ผมถือศีลปฏิบัติธรรมตามท่าน เพราะอยากตอบแทนบุญคุณ" | Boon: "No. I am a child of the demon people. I keep the precepts and practise as she taught, to repay her kindness." |
+| บุญ: "ไม่ใช่ครับ ผมเป็นเผ่าปีศาจ บวชเป็นพระเป็นเณรไม่ได้ ผมจึงถือศีลปฏิบัติธรรมตามท่าน เพราะอยากตอบแทนบุญคุณ" | Boon: "No. I am of the demon people, and we cannot be ordained as monks or novices. So I keep the precepts and practise as she taught, to repay her kindness." |
 | บุญ: "ก่อนแยกกันไปคนละสาขา เราสามคนสัญญาไว้ว่า ถ้าได้พบกันครบอีกครั้ง จะพนมมือพร้อมกันครับ" | Boon: "Before we went to separate branches, the three of us promised that if we ever met again, all of us, we would press our palms together at once." |
 
 ถ้าเลือกแบบ ข เปลี่ยนแถวที่ 6 เป็น "ผมบวชถือศีลตามท่าน"
@@ -135,7 +136,7 @@ Rae · 26 ธ.ค. 2569 · ใบงาน `Output/Claudy/briefs/2026-12-26-aveg
 |---|---|
 | บรรยาย: แสงขาวจางไปนานแล้ว แต่เมกุมิยังยืนพนมมืออยู่ที่ปลายลานพิพากษา | Narration: The white light faded long ago, but Megumi still stands at the far end of the judgment court, palms pressed together. |
 | ยมบาทน้อย: "เมกุมิ คุณรู้จักเจ้าแม่หรือครับ" | Yama: "Megumi, do you know Lady Guanyin?" |
-| เมกุมิ: "ครับ ตอนที่ผมไม่เหลือใคร ท่านช่วยผมไว้ วันนี้ได้เห็นท่านอีกครั้ง แต่ผมไม่กล้าเข้าไปกราบใกล้ ๆ" | Megumi: "Yes. When I had no one left, she saved me. Today I saw her again, but I did not dare go up and bow to her." |
+| เมกุมิ: "ครับ ตอนที่ผมไม่เหลือใคร ท่านช่วยผมไว้ วันนั้นผมได้เห็นท่านอีกครั้ง แต่ไม่กล้าเข้าไปกราบใกล้ ๆ" | Megumi: "Yes. When I had no one left, she saved me. That day I saw her again, but I did not dare go up and bow to her." |
 | เมกุมิ: "ท่านลงมาเพื่อขอบคุณท่านยมบาทน้อย ผมไม่อยากเอาเรื่องของตัวเองเข้าไปแทรกครับ" | Megumi: "She came down to thank you, sir. I did not want my own story to get in the way." |
 | นิรา: "เสียดายไหมคะ" | Nira: "Do you regret it?" |
 | เมกุมิ: "นิดหนึ่งครับ แต่ผมได้ยินท่านบอกพระบิดาว่าจะอยู่ข้างทางที่เดิน ผมเลยเชื่อว่าท่านไม่ได้ทิ้งพวกผมไปไหน" | Megumi: "A little. But I heard her tell her father she would be beside the road he walks. So I believe she never left us either." |
