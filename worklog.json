@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T05:53:47.851Z",
+  "updatedAt": "2026-12-26T05:59:05.033Z",
   "entries": [
+    {
+      "id": "wl-261226-reese-edl5",
+      "datetime": "2026-12-26T05:59:05Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "12:59",
+      "agent": "reese",
+      "agentName": "Reese",
+      "agentImg": "avatars/Reese.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "[Fact-check] calendar v2 new posts",
+      "summary": "**ผล: FIX LIST** (ข้อเล็กทั้งหมด Claudy แก้เองได้) คำพูดที่อ้าง วันที่ และยอดรวมถูกต้อง\n\n1. **P23 (บรรทัด 93, 298):** กุมภัณฑ์ไม่ใช่ยมทูตในโค้ด เป็นผู้เฝ้าด่าน (`data.js:378-393`, `761`) แก้หัวข้อเป็น \"ทีมของยามา: ทัณฑ์ ดำ และกุมภัณฑ์ ผู้เฝ้าด่าน\"\n2. **P24 (บรรทัด 316):** โจทย์ให้เขียนเกิน \"ชื่อกับโ"
+    },
     {
       "id": "wl-261226-addy-7kuk",
       "datetime": "2026-12-26T05:53:47Z",
