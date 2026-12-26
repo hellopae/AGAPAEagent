@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T19:41:27.073Z",
+  "updatedAt": "2026-12-26T20:54:11.861Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-di1i",
+      "datetime": "2026-12-26T20:54:11Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "03:54",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer V9.7 อังกฤษ รอบ B",
+      "summary": "WK1 และ 15 วิ V3 เสร็จแล้ว หยุดตรงนี้\n\n**WK1**\n- commit `80d370db` บน `claude/bs1` push แล้ว ไม่ merge main และไม่แตะ 8942 (คุณเป้จะยังไม่เห็นที่ 8942)\n- เทสต์เต็ม 4525/4525 ผ่าน\n- ศัตรู 1 / 3 / 4 ตัว เห็น 6 / 8 / 9 ร่าง · ช็อต trailer มีศัตรู 4 ตัว 9 ร่าง\n- เวลาต่อเฟรมในเกม เก่า -> ใหม่ (headless บ"
+    },
     {
       "id": "wl-261226-toby-ry5e",
       "datetime": "2026-12-26T19:41:27Z",
