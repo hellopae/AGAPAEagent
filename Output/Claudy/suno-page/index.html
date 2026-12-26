@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เพลงเกม AVEGEE</title>
+<meta name="claude:search" content="รายการเพลง 9 เพลงของเกม AVEGEE ที่ต้องทำใหม่หรือทำเพิ่มใน Suno แยกเป็นเพลงจำเป็น 3 เพลงและเพลงแนะนำ 6 เพลง แต่ละเพลงบอกฉากที่ใช้ ความยาว ชื่อไฟล์ และมี prompt ภาษาอังกฤษพร้อมปุ่มคัดลอก พื้นเข้มสีแดงทอง คล้าย cue sheet หรือ soundtrack list">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Trirong:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#140a09;--bg2:#1f1110;--line:#3a2220;--ink:#f3e7dc;--mute:#c3aea1;--gold:#e8b64c;--lava:#e2452a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Trirong,"IBM Plex Sans Thai",serif;line-height:1.2;margin:0 0 .4em}
+h1{font-size:clamp(32px,5.5vw,50px);font-weight:800}h2{font-size:clamp(25px,3.6vw,36px);font-weight:800}h3{font-size:23px;font-weight:800}
+p{margin:0 0 .8em;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.alt{background:var(--bg2)}.in{max-width:1100px;margin:0 auto}
+ol{margin:18px 0 0;padding-left:1.3em;max-width:68ch}li{margin:.35em 0}
+article{border-top:1px solid var(--line);padding:24px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px 32px}
+article p{margin:0 0 .5em}.use{color:var(--ink)}.meta{color:var(--mute);font-size:15px}
+.meta b{color:var(--gold);font-weight:600}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:#0c0605;border:1px solid var(--line);border-radius:8px;padding:14px 16px;font:15px/1.55 ui-monospace,Menlo,monospace;color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button{min-height:44px;padding:8px 18px;border-radius:6px;border:1px solid var(--gold);background:var(--gold);color:#1a0d06;font:600 16px "IBM Plex Sans Thai",system-ui,sans-serif;cursor:pointer}
+button.s{background:transparent;color:var(--gold)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media(max-width:700px){article{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>เพลงเกม AVEGEE: 9 เพลงที่ควรทำใน Suno</h1>
+<p>ต้องทำใหม่ 3 เพลง และแนะนำให้เพิ่ม 6 เพลง ถ้ายังไม่มีเวลา ทำ 3 เพลงแรกก่อน โดยเฉพาะเพลงต่อสู้ เพราะ Trailer รอเพลงนี้อยู่</p>
+<ol>
+<li>เช็คว่าบัญชีขึ้นเป็น Pro แล้วก่อนกดสร้าง เพลงที่สร้างก่อนหน้านั้นไม่ได้สิทธิ์ขายโดยอัตโนมัติ</li>
+<li>สร้างเพลงใหม่จาก prompt อย่ากด Remix หรือ Extend จากเพลงเก่า</li>
+<li>เปิดโหมด Custom เลือก Instrumental แล้ววาง prompt ในช่อง Style และชื่อในช่อง Title</li>
+<li>ฟังในเว็บให้พอใจก่อนค่อยดาวน์โหลด เพราะแพ็กอาจจำกัดจำนวนดาวน์โหลดต่อเดือน</li>
+<li>เก็บใบเสร็จ Pro ไว้เป็นหลักฐาน และดาวน์โหลดไฟล์ระหว่างที่ยังเป็นสมาชิก</li>
+</ol>
+</div></header>
+<section class="band alt"><div class="in"><h2>ต้องทำใหม่ 3 เพลง</h2><div id="must"></div></div></section>
+<section class="band"><div class="in"><h2>แนะนำให้เพิ่ม 6 เพลง</h2><p>เรียงตามความคุ้ม ตอนนี้ทั้ง 4 โซนใช้เพลงเดียวกัน เพลงประจำโซนจึงช่วยให้รู้สึกว่าไปที่ใหม่ได้มากที่สุด</p><div id="more"></div></div></section>
+<script>
+{
+const songs=[
+[1,'พิธีการต่อสู้','bgm-battle','ฉากต่อสู้ทั่วไป และ Trailer','2:30–3:00 นาที','ขอ 144 BPM เท่าเพลงเดิม เพื่อให้จังหวะตัดภาพใน Trailer ใช้ต่อได้','Fast aggressive turn-based RPG battle theme, 144 BPM, minor key, Thai ranat ek xylophone playing rapid angular runs, driving klong that drums and taiko, distorted low brass stabs, dark cinematic strings, temple gong hits on section changes, urgent ritual energy, strong clear downbeats, steady tempo throughout, loopable, instrumental, no vocals'],
+[1,'ประตูแห่งวัดมืด','bgm-title','หน้าปกและฉากเปิดเรื่อง','1:00–1:30 นาที','','Grand ominous main theme for a dark fantasy game, about 88 BPM, opens with one struck temple gong and a long ranat xylophone tremolo, slow build into a proud dark melody on Thai saw u fiddle over sustained low strings, deep sub bass, feels like a heavy door opening, loopable ending, instrumental, no vocals'],
+[1,'ลูปวิหาร','bgm-zone','โซน 1 สุวรรณภูมิ ตอนเดินเมืองและทำงาน','2:00–3:00 นาที','ต้องเบาและไม่เด่น เพราะเล่นตอนอ่านสำนวน','Calm patient background loop, slow ritual pulse, quiet repeating Thai khim dulcimer ostinato, soft klong drum heartbeat every four bars, minimal melody that never competes with reading, warm ember hum underneath, ching finger cymbals, minor pentatonic, hypnotic and unhurried, seamless loop, instrumental, no vocals'],
+[0,'บูรพาใต้เงาโคม','bgm-zone-asia','โซน 2 บูรพา','2:00–3:00 นาที','','Calm mysterious town loop for an East Asian underworld, koto and guzheng plucked ostinato, soft shakuhachi phrases far away, low taiko heartbeat, light wooden percussion, red lantern night mood, minor pentatonic, minimal and quiet for reading, seamless loop, instrumental, no vocals'],
+[0,'หิมะเหนือประตูเหล็ก','bgm-zone-west','โซน 3 ปัจฉิม','2:00–3:00 นาที','','Cold nordic gothic town loop, slow nyckelharpa and low cello drone, sparse harp notes like falling snow, distant war horn, soft frame drum heartbeat, icy wind pad, lonely and noble, minimal and quiet for reading, seamless loop, instrumental, no vocals'],
+[0,'เครือข่ายไม่หลับ','bgm-zone-cyberhell','โซน 4 นรกเครือข่าย','2:00–3:00 นาที','','Dark cyberpunk town loop, slow pulsing analog synth bass, glassy digital arpeggio, sampled Thai ranat xylophone processed with glitch effects, soft electronic heartbeat kick, neon violet atmosphere, uneasy but calm, minimal and quiet for reading, seamless loop, instrumental, no vocals'],
+[0,'บัลลังก์สั่นคลอน','bgm-boss','บอสประจำโซน บอสชายแดน และศึกสุดท้าย','2:30–3:00 นาที','ตอนนี้บอสใช้เพลงเดียวกับศัตรูทั่วไป','Epic boss battle theme, 150 BPM, minor key, massive klong that and taiko ensemble, powerful low brass melody, fast ranat ek runs answering heavy distorted guitar chugs, wordless dark choir pads, huge gong hits, rising tension with a majestic middle section, royal and terrifying, loopable, instrumental, no lead vocals'],
+[0,'คำให้การ','bgm-trial','หน้าสอบสวนวิญญาณ','1:00–2:00 นาที','ในเกมมีช่องรอเพลงนี้อยู่แล้ว','Tense interrogation cue, sparse ticking ching cymbals, muted plucked khim on off-beats, low drone rising very slowly, one dissonant saw u fiddle note held too long, restrained and cold, no drums, lots of space for dialogue, seamless loop, instrumental, no vocals'],
+[0,'ควันธูปถึงกัน','bgm-story','ฉากเนื้อเรื่องซึ้ง เช่น บุญ เมกุมิ บัฟเฟอร์ และวิญญาณได้รับการปลดปล่อย','1:30–2:00 นาที','','Gentle emotional story theme, slow and tender, solo khim dulcimer with warm soft strings, bamboo flute melody, quiet bells like temple wind chimes, begins lonely and turns to a hopeful major lift, feels like a reunion and forgiveness, no drums, instrumental, no vocals']];
+const card=(s,i)=>`<article><div><h3>${s[1]}</h3><p class="use">${s[3]}</p><p class="meta"><b>ยาว</b> ${s[4]}</p><p class="meta"><b>ชื่อไฟล์</b> ${s[2]}.mp3</p>${s[5]?`<p class="meta">${s[5]}</p>`:''}</div><div><pre>${s[6]}</pre><div class="btns"><button data-i="${i}" data-k="6">คัดลอก prompt</button><button class="s" data-i="${i}" data-k="1">คัดลอกชื่อเพลง</button></div></div></article>`;
+for(const [id,m] of [['must',1],['more',0]])document.getElementById(id).innerHTML=songs.map((s,i)=>s[0]===m?card(s,i):'').join('');
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-i]');if(!b)return;const old=b.dataset.t||(b.dataset.t=b.textContent);
+try{await navigator.clipboard.writeText(songs[b.dataset.i][b.dataset.k]);b.textContent='คัดลอกแล้ว'}catch{const r=document.createRange();r.selectNodeContents(b.closest('article').querySelector(b.dataset.k==='6'?'pre':'h3'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='เลือกข้อความให้แล้ว กดคัดลอกเอง'}
+setTimeout(()=>b.textContent=old,2000)});
+}
+</script>
+</body>
+</html>
