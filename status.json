@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:05:42.371Z",
+  "updatedAt": "2026-12-26T08:06:43.092Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Trailer V9.5 cut seven shots",
+      "status": "working",
+      "task": "HIT1 map removal and hit effects",
       "report": {
         "when": "15:05",
         "title": "Trailer V9.5 cut seven shots",
