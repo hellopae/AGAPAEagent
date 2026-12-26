@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:36:58.523Z",
+  "updatedAt": "2026-12-26T05:39:22.202Z",
   "agents": [
     {
       "id": "claudy",
@@ -174,12 +174,12 @@
         "คุมความสม่ำเสมอของแบรนด์",
         "ส่งไฟล์ดีไซน์พร้อมผลิต"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Batch 1 post artwork",
       "report": {
-        "when": "22:28",
-        "title": "AVEGEE event art prompts",
-        "body": "Mind: เขียน prompt ชุดภาพ event AVEGEE ครบ 12 ภาพแล้ว (ยังไม่ได้ gen และยังไม่ได้ตรวจกับภาพจริง)\n\nไฟล์: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Mind/2026-09-29-avegee-event-art-prompts.md`\n\nเรียงตามความด่วน คือ 1) ยักษ์ผู้คุมชายแดนโซน 1, 2) บอสโซน 4 ใหม่, 3) ภาพจำเป็นโซน 2–4 อีก 10 ชิ้น\n\nแต่ละภาพมี prompt EN แบบก๊อปทั้งก้อน (สไตล์ + subject + canvas โปร่งใส/ห้าม glow), คำอธิบายไทยสั้น, ชื่อไฟล์ปลายทางใน `img/raw/`, negative prompt และเช็กลิสต์หลัง gen ท้ายไฟล์มีตารางชื่อไฟล์ทั้ง 12 และขั้นตอนวางไฟล์\n\n**ชื่อไฟล์ปลายทาง**\n- โซน 1: `img/raw/boss-frontier-th.png` แทนของเก่า `Boss-frontier1.png` ซึ่งควรเปลี่ยนเป็น `_Boss-frontier1-old.png` เพราะขึ้นต้น `_` แล้วสคริปต์ไม่เอาเข้าเกม\n- โซน 4: `img/raw/CyberHell/Boss Zone4-cyberhell.png` (ชื่อเดิม)\n- โซน 2–4 ทั้ง 10 ชิ้นเป็นแบบ …"
+        "when": "12:39",
+        "title": "Batch 1 post artwork",
+        "body": "เขียน HTML ครบแล้ว ขนาด 1080x1350 แต่ยังไม่ได้เรนเดอร์ดูจริง ตำแหน่งและความกว้างตัวอักษรเป็นค่าคำนวณ รอภาพจาก Claudy เพื่อแก้ 1 รอบ\n\n**ไฟล์** อยู่ใน `/Users/agapae/AVEGEE-Promo/L1/art/`\n- `post.css`\n- `P02.html`, `P05.html`, `P06.html`\n- `P10-1.html`, `P10-2.html`, `P10-3.html`, `P10-4.html`\n\nตารางในใบงานมี HTML 7 ไฟล์ แต่เกณฑ์รับงานเขียนว่า 6 ไฟล์ ผมทำตามตาราง\n\nบันทึกงาน: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Mind/2026-12-26-avegee-posts-l1-art.md` (ยังไม่ commit)\n\n**ฉากหลัง**\n\n| ภาพ | ฉากหลัง | เหตุผล |\n|---|---|---|\n| P02 | `BG-Tea` (ศาลาไทย) | เอกลักษณ์โซน 1 ชัด และไม่มีตัวคน |\n| P05 | `BG-Sala` (หอเก็บสำนวน) | ตรงกับบทผู้อ่านสำนวน ครอปเฉพาะชั้นบน ส่วนหลุมที่มีวิญญาณลอยอยู่ใต้แถบชื่อทึบ |\n| P06 | `zone-world-map` เต็มกว้าง ไม่ครอป | พื้นหลังใช้ภาพเดียวกันแบบเบลอแ …"
       }
     },
     {
