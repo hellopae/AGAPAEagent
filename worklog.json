@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T05:31:55.856Z",
+  "updatedAt": "2026-12-26T05:35:47.321Z",
   "entries": [
+    {
+      "id": "wl-261226-reese-kf3u",
+      "datetime": "2026-12-26T05:35:47Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "12:35",
+      "agent": "reese",
+      "agentName": "Reese",
+      "agentImg": "avatars/Reese.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "[Fact-check] AVEGEE post calendar",
+      "summary": "**FIX LIST** (ยังไม่ PASS)\n\nผลเต็ม: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Reese/2026-12-26-avegee-post-calendar-factcheck.md`\n\nข้อ 1–6 ต้องแก้ ข้อ 7–8 Claudy แก้เองได้\n1. **P14/P20 ภาพถ่ายจะหลุดความจริงที่ซ่อน** หน้าเปิดคดีโชว์ \"ข้ออ้างของเขา\" ครบทุกข้อ P14 มีเรื่องเลี้ยงลูกหม"
+    },
     {
       "id": "wl-261226-rae-fgi8",
       "datetime": "2026-12-26T05:31:55Z",

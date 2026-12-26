@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:31:55.856Z",
+  "updatedAt": "2026-12-26T05:35:47.321Z",
   "agents": [
     {
       "id": "claudy",
@@ -69,12 +69,12 @@
         "Fact-check ทุก output จากทุก Agent ก่อน Chris QA",
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
-      "status": "working",
+      "status": "done",
       "task": "[Fact-check] AVEGEE post calendar",
       "report": {
-        "when": "23:19",
-        "title": "Read three gameslash articles and sources",
-        "body": "**รายงานเต็ม:** `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Reese/2026-12-24-avegee-gameslash-sprite-vfx-tools.md`\n\nอ่านอย่างเดียว ไม่ได้ติดตั้งหรือรันอะไร ตัวเลขระดับโค้ดมาจากการสรุปของเครื่องมือดึงเว็บ และบางไฟล์ถูกตัด ให้เปิดต้นทางยืนยันก่อนลอกไปเขียน ไม่ได้เปิดโค้ด AVEGEE จึงไม่รู้ว่าข้อไหนมีอยู่แล้ว\n\n## สรุปรายเครื่องมือ (อ่านจาก repo)\n\n| เครื่องมือ | ดาว | ต้องใช้ | ภาพ/API |\n|---|---|---|---|\n| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | 7,076 | Python 3.10+, ffmpeg, Blender (บางโหมด) | สร้างภาพผ่าน API หรือ Codex/Grok/agy; ท่าจากวิดีโอใช้ Codex ไม่ได้ |\n| [pixelfx](https://github.com/patch-gg/pixelfx) | 13,972 (10 commit) | JS / Node 18+ ไม่มี dependency | ไม่ใช้ image gen |\n| [beanfx](https://github.com/baenv/beanfx) | 89 | Rust | ไม่ใช้ …"
+        "when": "12:35",
+        "title": "[Fact-check] AVEGEE post calendar",
+        "body": "**FIX LIST** (ยังไม่ PASS)\n\nผลเต็ม: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Reese/2026-12-26-avegee-post-calendar-factcheck.md`\n\nข้อ 1–6 ต้องแก้ ข้อ 7–8 Claudy แก้เองได้\n1. **P14/P20 ภาพถ่ายจะหลุดความจริงที่ซ่อน** หน้าเปิดคดีโชว์ \"ข้ออ้างของเขา\" ครบทุกข้อ P14 มีเรื่องเลี้ยงลูกหมาป่า (`z3d-raw.js:32`) P20 มีข้อที่ชี้ว่าบรรทัดปลอมลายมือเป็นเท็จ (`z4c-raw.js:165,171`) และชื่อคดีก็บอกปม ให้บังแผงนั้นและเพิ่มในเส้นตัดสปอยล์ ตัวคำบรรยายไม่หลุด\n2. **สิทธิ์เพลงยังไม่มีหลักฐาน** `AUDIO.md` ระบุว่าเพลงมาจาก Suno ซึ่งใช้เชิงพาณิชย์ได้เฉพาะแพ็กจ่ายเงินและดาวน์โหลดตามช่องทางที่กำหนด เจ้าของต้องยืนยันก่อนโพสต์คลิปที่มีเพลง\n3. **บรรทัด 121 ไม่พูดถึงเสียง AI** เสียงผู้หญิงทำด้วย AI และ V9.4 มีเสียงเมดูซา ราว 2:21.7 ควรติดป้าย AI บน FB/IG ให้ P01/P22\n4. **ป้ายโปรโมทตัวเอง** TikTok ต้อง …"
       }
     },
     {
