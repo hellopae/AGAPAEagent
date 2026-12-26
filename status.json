@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:29:30.879Z",
+  "updatedAt": "2026-12-26T11:30:07.321Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "HIT2 punch and claw effects",
+      "status": "working",
+      "task": "TV9.6 round A sound",
       "report": {
         "when": "18:29",
         "title": "HIT2 punch and claw effects",
