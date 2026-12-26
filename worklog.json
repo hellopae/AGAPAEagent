@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T05:21:18.545Z",
+  "updatedAt": "2026-12-26T05:25:57.847Z",
   "entries": [
+    {
+      "id": "wl-261226-addy-7s9j",
+      "datetime": "2026-12-26T05:25:57Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "12:25",
+      "agent": "addy",
+      "agentName": "Addy",
+      "agentImg": "avatars/Addy.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "AVEGEE post calendar",
+      "summary": "เสร็จแล้ว ปรับเป็นชุดพร้อมโพสต์ตามคำสั่งเพิ่ม มี P01–P22 พร้อมโจทย์ Rae ครบ 8 สัปดาห์ และแผนตุน 4 ล็อต ยังไม่ได้เขียน copy และยังไม่ผ่าน Reese/Chris\n\nไฟล์: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Addy/2026-12-26-avegee-post-calendar.md`\n\n**สรุป 8 บรรทัด**\n1. เตรียมไว้ 22 โพสต์ ส"
+    },
     {
       "id": "wl-261226-toby-1sr6",
       "datetime": "2026-12-26T05:21:18Z",
