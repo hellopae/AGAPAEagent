@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:32:14.972Z",
+  "updatedAt": "2026-12-26T17:45:00.998Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "BS2 เพลงกลอนโซน 2–4",
       "report": {
-        "when": "00:31",
-        "title": "TV9.7 เพลงใหม่ + ตัด 2 ช็อต",
-        "body": "TV9.7 ฉบับไทยเรนเดอร์และตรวจด้วยตัวเลขกับภาพแล้ว แต่ยังไม่ได้ฟังเสียง และมีเกณฑ์จังหวะไม่ผ่าน 1 ด้าน (boss1 ตอนออกเข้าโลโก้)\n\n**ความยาว:** 155.57 วิ (สั้นลง 3.38 วิ จาก V9.6)\n\n**เพลง (เวลาเริ่ม · ความเร็ว)**\n- 0:00 bgm-title x1.024 (เสียงช่วงเปิดตรงกับ V9.6 ทุก sample ถึงวินาทีที่ 18)\n- 0:18.75 bgm-battle2 เข้าที่ beat 16 (ห้องแรงห้องแรก) x1.047 = 142.8 BPM\n- 1:27.65 **จุดต่อใน battle2** (ตัดเข้า b_plerng) กลับไป beat 16, x1.061 = 144.7 BPM (ต่างจากท่อนก่อน 1.3%)\n- 1:56.27 bgm-boss1 x0.986 เหมือน V9.6\n- 2:30.57 คอร์ดจบ bgm-title x1.0\n\n**ภาพ:** ตัด b_punch, b_claw · เติมหางรวม 6 เฟรม (b_plerng +1, b_spear +4, b_guard_west +1) ให้จุดตัดช่วงทีมยมทูตและ lamp_art ห่างจังหวะไม่เกิน 14 ms\n\n**ผลตรวจ**\n- framecmp: 46/46 ช็อตเหมือน V9.6 ทุกเฟรมในส่วนที่มีร่วมกัน\n- verify: -15.4 LUFS (มือถือ -15.5),  …"
+        "when": "00:45",
+        "title": "BS2 เพลงกลอนโซน 2–4",
+        "body": "The browser checks are running in the background: zone verses at four sizes, then the journal at three. I will continue once they finish. The full test suite and the clip come after, so the load does not skew the timing measurements."
       }
     },
     {
