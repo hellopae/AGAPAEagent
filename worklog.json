@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T20:54:11.861Z",
+  "updatedAt": "2026-12-26T20:59:10.779Z",
   "entries": [
+    {
+      "id": "wl-261226-rae-jwos",
+      "datetime": "2026-12-26T20:59:10Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "03:59",
+      "agent": "rae",
+      "agentName": "Rae",
+      "agentImg": "avatars/Rae.png",
+      "pipeline": "design",
+      "status": "done",
+      "title": "EN1-B แปลข้อความ Trailer อังกฤษ",
+      "summary": "EN1-B แปลครบ 161 id แล้ว ไฟล์อยู่ที่\n/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-27-avegee-en1-translation.md\n(ยังไม่ได้แก้โค้ด และยังไม่ได้ตรวจความยาวบนจอจริง)\n\n**จำนวน**\n- แปลใหม่ 85 แถว (ข้อความ 75 + แม่แบบ 10)\n- ใช้ของเดิม 73 แถว รวมแถวสองภาษาที่เหลือเฉพาะครึ่งอังกฤษ\n"
+    },
     {
       "id": "wl-261226-toby-di1i",
       "datetime": "2026-12-26T20:54:11Z",
