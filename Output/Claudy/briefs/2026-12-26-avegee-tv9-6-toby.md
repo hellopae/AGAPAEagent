@@ -1,8 +1,10 @@
 # TV9.6 — Trailer ไทย เพลงใหม่ตามฉาก + effect ใหม่ (Toby)
 คำสั่งคุณเป้ 26 ธ.ค. (คำต่อคำ): "Trailer V9.6 ใส่ด้วยเพลงใหม่ ในแต่ละฉากด้วยสิครับ" · "ร่วมผจญภัยไปกับ ยามา ย้ายได้ครับ" (ไปช็อต `talk_boatman`)
 
-**เริ่มเมื่อ:** คุณเป้ผ่าน effect ของ HIT1 แล้ว และ MUS1 เสร็จ
-ฐาน: worktree ใหม่ `~/agapae-work/.toby-worktrees/tv9-6` branch `claude/tv9-6` จาก branch ที่รวม HIT1 + MUS1 · คัดลอกเครื่องมือจาก `tv9-5/output/trailer-v9-5/` ไป `output/trailer-v9-6/` · อ่าน `REBUILD.md` ก่อน · ห้ามแก้/ลบ tv9 ถึง tv9-5, tf1
+**แบ่ง 2 รอบ** (ฐาน `claude/hit2` 9673e14a = HIT1 + MUS1 + HIT2)
+- **รอบ A (ทำได้เลย):** งาน 1, 2, 3 และ 5 = เสียงเปิดใหม่ เพลงใหม่ 5 เพลงตามผัง ข้อความบนช็อตลุงแจว ใช้ภาพ V9.5 เดิมไปก่อน → ส่งคลิปฟังเพลง `Output/Review/2026-12-26-trailer-v9-6/A-ฟังเพลง.mp4` (720p ไม่เกิน 28 MB) แล้ว**หยุด**รายงาน
+- **รอบ B (รอ Claudy สั่ง หลังคุณเป้ผ่าน effect):** งาน 4 ถ่ายช็อตต่อสู้ใหม่ แล้วเรนเดอร์ฉบับเต็ม
+ฐาน: worktree ใหม่ `~/agapae-work/.toby-worktrees/tv9-6` branch `claude/tv9-6` จาก `claude/hit2` 9673e14a · คัดลอกเครื่องมือจาก `tv9-5/output/trailer-v9-5/` ไป `output/trailer-v9-6/` · อ่าน `REBUILD.md` ก่อน · ห้ามแก้/ลบ tv9 ถึง tv9-5, tf1
 เพลงต้นทาง (อ่านอย่างเดียว ใช้ไฟล์เต็มคุณภาพ): `/Users/agapae/Documents/Work PAE/Claude/AVEGEE-reference/Sound/` ห้ามใช้ไฟล์ `old`
 
 ## ผังเพลง (เวลาตาม V9.5) · คุณเป้: "ถ้าฉากไหนมีไม่เยอะ ก็ใช้เพลงเดียวกันไปครับ"
