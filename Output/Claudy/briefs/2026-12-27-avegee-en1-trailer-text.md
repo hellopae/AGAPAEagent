@@ -34,3 +34,20 @@
 - S04 หญิงชราหนูน้อยหมวกแดง = **Old Red Riding Hood** (Old Little… ขัดกันเอง)
 - L09 ใช้ประโยคทางเลือกในหมายเหตุของ Rae แทนของเดิมในโค้ด
 - นอกนั้นใช้ตามไฟล์ Rae · Reese ตรวจ 1 รอบแล้ว Claudy ตัดสิน FIX LIST เอง
+
+## Claudy ตัดสินหลัง Reese EN1-C (ฉบับสุดท้าย · ลำดับความสำคัญ: ส่วนนี้ > ส่วนตัดสิน EN1-B > ไฟล์ Rae)
+- P13 `Yama turns to go: {n}`
+- S05 `Retired Teacher, Altered Ledger`
+- P05 `📂 Nira opens the first layer of the file — {ข้อกล่าวหา}` (สั้นกว่าที่ Reese เสนอ ความหมายเดียวกัน)
+- K08 `I do not ask for mercy just because I am a woman, or because people tell my story with pity. I ask only that you write the truth in the warrant.`
+- K02 แม่แบบ `Count my merit too: I {บุญ อักษรแรกตัวเล็ก}.`
+- K13 `I never hunted a wolf that had not harmed anyone.` · K14 `Count my merit too: I hunted only the wolves that were dangerous.`
+- C21 ขึ้นต้น `When she was a child, a wolf tricked her off the path…` (ที่เหลือเดิม)
+- P12 `Morale {n} · Drill {lv}`
+- คงเดิม: C15 nine terms, S03 Old Mountain Ape, K11 ape
+
+## ขั้น 4–5 เพิ่มเติม (Toby)
+- รวม `claude/bs1` 80d370db เข้า `claude/en1` ก่อนเริ่ม (กองทัพวานร)
+- 7 take ที่ Trailer 15 วิใช้ (punish, choice, room_krata, b_spear, b_hanuman, b_wukong, b_combo) ถ่ายอังกฤษที่ 2 เท่า (3840×2160) เพื่อใช้ซ้ำกับ 15 วิอังกฤษ · V9.7 อังกฤษย่อใช้ 1080p · **ยังไม่ทำ 15 วิอังกฤษ** จนกว่าคุณเป้ผ่าน V3
+- b_wukong อังกฤษใช้ฉากศัตรู 4 ตัวแบบ V3 · เสียงยามา verdict-punish ยังไม่มี ให้เงียบไว้และแจ้ง
+- ป้าย Trailer อังกฤษ: Lord Yama และ Lokantara Hell ตามตารางคำสะกด
