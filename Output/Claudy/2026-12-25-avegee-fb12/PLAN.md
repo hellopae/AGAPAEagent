@@ -56,3 +56,4 @@
 - คิว Codex 2 `Output/Codex/runs/queue-1226b.py|.log`: YA1b (3 โซน × 4 ท่า) → C4FIX (นิราท่าเรือหิมะ) → CN1-B (ชิ้นบัง+3D+ไฟ+2A) · หลัง YA1b: Toby ต่อท่าเข้าหน้าสอบสวน 4 โซน
 - 09:31 FB11-C4 B เสร็จ run `20261226T021240Z-19747457` commit `0cc615e0` · Claudy: lucifer-eye-reward, ending-coda, akura-return PASS · **z34-arrive FIX** (HOME-67 ใหญ่เกิน) · **eye-release FIX** (ขนตายามา) → เพิ่มใน C4FIX
 - 09:42 YA1b เสร็จ run `20261226T023145Z-c32e0dde` commit `a77b60f8` · Claudy ตรวจ 12/12 PASS → รวมใน `claude/c1226` → Toby YA1c `briefs/2026-12-26-avegee-ya1c-wire-toby.md` (branch `claude/ya1-wire`) · Codex: C4FIX → CN1-B
+- 09:51 C4FIX เสร็จ run `20261226T024239Z-5a2ec06d` commit `7e72b14c` · Claudy ตรวจ 3/3 PASS (ซูมรอยเติมฉากแล้ว) · บีบอัดจาก ~2 MB เหลือ ~0.47 MB ต่อภาพก่อนรวม `claude/c1226` → **C4 ครบ 13/13** · Codex เริ่ม CN1-B 09:51 · Toby YA1c กำลังทำ
