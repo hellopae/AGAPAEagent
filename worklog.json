@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T11:29:30.879Z",
+  "updatedAt": "2026-12-26T12:00:45.822Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-bi0u",
+      "datetime": "2026-12-26T12:00:45Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "19:00",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "TV9.6 round A sound",
+      "summary": "TV9.6 รอบ A เสร็จ หยุดตรงนี้ ยังไม่เริ่มรอบ B · ตรวจด้วยตัวเลขและภาพแล้ว แต่**ยังไม่ได้ฟังด้วยหู**\n\n**ไฟล์**\n- คลิป: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-26-trailer-v9-6/A-ฟังเพลง.mp4` (720p60, 158.95 วิ, 26.3 MB)\n- กราฟรอยต่อ: `/Users/agapae/Documents/Work PAE"
+    },
     {
       "id": "wl-261226-toby-7bb4",
       "datetime": "2026-12-26T11:29:30Z",
