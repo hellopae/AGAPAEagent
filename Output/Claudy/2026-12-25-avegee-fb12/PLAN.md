@@ -103,3 +103,4 @@
 - คิว Codex: STH345 (รันอยู่) → MEG-FACE2 → YM1 (ให้คุณเป้ดู) → YM2 → YM3
 - STH345 เสร็จ `codex/20261226T065022Z-fb12a611` 6a18ec58 (story-th-03/04/05) · Claudy PASS · ใช้ภาพ 04 จาก branch นี้ ไม่ใช้ f8c33a8f · MEG-FACE2 กำลังรัน
 - ชุดภาพรออนุมัติขึ้น main: story-th-01/02 (b9af0d2e) + 03/04/05 (6a18ec58) + zone-world-map (adb1cd6a บีบ < 1 MB)
+- MEG-FACE2 เสร็จ `codex/20261226T070033Z-d6c37426` 8dd84ec9 · Claudy PASS · แจ้ง Toby ใช้ชุดนี้ใน bn1 · YM1 กำลังรัน
