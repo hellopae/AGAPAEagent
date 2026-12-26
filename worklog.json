@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T18:03:01.717Z",
+  "updatedAt": "2026-12-26T18:08:03.966Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-furi",
+      "datetime": "2026-12-26T18:08:03Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "01:08",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "BS2 เพลงกลอนโซน 2–4",
+      "summary": "BS2 เสร็จและ push แล้ว ยังไม่ merge และยังไม่ขึ้น 8942 · ผมยังไม่ได้ฟังเสียงเลย ตัดและวัดเวลาจาก spectrogram\n\n**commit สุดท้าย:** `1f58d44f` บน `claude/bs1` (push แค่ branch นี้)\n\n**เทสต์:** ทั้งชุด 4520/4520 ผ่านบน commit สุดท้าย\nเบราว์เซอร์จริง (Chromium):\n- บูรพา บท 2, ประจิม บท 1 และ 4, โซน 4 บท"
+    },
     {
       "id": "wl-261226-toby-9djq",
       "datetime": "2026-12-26T18:03:01Z",
