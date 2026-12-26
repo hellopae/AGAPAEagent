@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T06:11:40.895Z",
+  "updatedAt": "2026-12-26T06:18:30.064Z",
   "entries": [
+    {
+      "id": "wl-261226-reese-3cj4",
+      "datetime": "2026-12-26T06:18:30Z",
+      "displayDate": "26 ธ.ค. 2569",
+      "displayTime": "13:18",
+      "agent": "reese",
+      "agentName": "Reese",
+      "agentImg": "avatars/Reese.png",
+      "pipeline": "content",
+      "status": "done",
+      "title": "[Fact-check] Boon trio background",
+      "summary": "**[Fact-check] บุญ เมกุมิ บัฟเฟอร์ (ร่าง Rae v2): FIX LIST**\n\nด้านศาสนาของข้อความใช้ได้ ไม่พบจุดลบหลู่ ที่ต้องแก้หรือตัดสินใจคือความสอดคล้องของเรื่องกับภาพ\n\n1. **ใช้แบบ ก \"ถือศีลปฏิบัติธรรม\"** ทั้ง 3 ใบ และใน E1 ไม่ใช้ \"ผมบวชถือศีลตามท่าน\"\n2. **พี่สาว/ลุง (คุณเป้ตัดสิน)**\n   - พี่สาวเป็นคนบนโลกชัดจา"
+    },
     {
       "id": "wl-261226-rae-uktc",
       "datetime": "2026-12-26T06:11:40Z",
