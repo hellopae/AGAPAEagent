@@ -2,7 +2,7 @@
 คำสั่งคุณเป้ 26 ธ.ค. (คำต่อคำ): "ในฉากต่อสู้ ตอนนี้ effect โจมตีโดนศัตรู จะเป็นการฟันหมดเลย อยากรู้ว่ามันมี effect แบบโดนชกพวกนี้ไหมครับ จะได้ไม่ซ้ำกัน"
 ภาพ: `Output/Claudy/2026-12-26-avegee-hit1/input/v1-slash-on-unarmed.jpg` (บัฟเฟอร์ไม่มีอาวุธ แต่ขึ้นรอยฟันวงดาบ)
 
-ฐาน: worktree ใหม่ `~/agapae-work/.toby-worktrees/hit1` branch `claude/hit1` จาก `claude/bn1-boon` · ห้าม merge เข้า main ห้ามแตะ 8942
+ฐาน: worktree ใหม่ `~/agapae-work/.toby-worktrees/hit1` branch `claude/hit1` จาก `claude/int-1226b` · ห้าม merge เข้า main ห้ามแตะ 8942
 
 ## งาน 0 (ทำก่อน แยก commit): เอาแผนที่ 4 โซนออกจากเกม
 คำสั่งคุณเป้ 26 ธ.ค.: "เอาออกเลยครับ ปัจจุบัน Fast Travel ผ่านเรือแจวแล้ว"

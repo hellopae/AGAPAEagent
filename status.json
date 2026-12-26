@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:53:33.258Z",
+  "updatedAt": "2026-12-26T08:05:42.371Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,12 +305,12 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "working",
+      "status": "done",
       "task": "Trailer V9.5 cut seven shots",
       "report": {
-        "when": "14:23",
-        "title": "BN1 Boon trio into game",
-        "body": "**BN1 เสร็จบน branch ยังไม่ merge** ใส่ประวัติใหม่และบทที่แก้ตามตารางแล้ว ฉาก E1–E3 เล่นได้จริงในเบราว์เซอร์ มีเรื่องเดียวที่ต้องให้ตัดสินคือ E3 มาช้า (ข้อแรกใต้ \"จุดที่ไม่แน่ใจ\")\n\n**branch / commit**\n- `claude/bn1-boon` commit ล่าสุด `6c136317` push แล้ว (จาก `49aa39f1`) · origin/main ยังอยู่ที่ `49aa39f1`\n- worktree `/Users/agapae/agapae-work/.toby-worktrees/bn1`\n- ภาพ event ใช้ชุด `8dd84ec9` แล้ว (ไม่ได้ใช้ `bb367098`)\n- บรรทัดท้าย commit ใช้ \"Claude Opus 5.6\" ตามที่สั่ง แต่ข้อความระบบเรื่อง attribution ระบุ \"Claude Sonnet 5.6\" (ผมรันเป็น Sonnet 5.6) ถ้าจะแก้ต้อง rewrite ประวัติ branch ผมยังไม่ได้ทำ\n\n**สิ่งที่แก้นอกตาราง**\n1. `src/e1-content.js:601` ตัด \"รอยยิ้มก็เหมือน\" ตามที่สั่ง ไม่พบบทอื่นที่บอกว่าเมกุมิหน้าหรือยิ้มเหมือนอีกสองคน\n2. เซฟเก่าที่มีวิญญาณเจ้าของยุ้งค้างคิวหรือบัญชี จะได …"
+        "when": "15:05",
+        "title": "Trailer V9.5 cut seven shots",
+        "body": "TV9.5 เสร็จ: Trailer ไทยยาว 158.95 วิ (V9.4 = 174.95 วิ สั้นลง 16.0 วิ) มี 46 ช็อต ตัด court_th / court_asia / court_west / court_cyberhell / border_12 / border_23 / border_34 ออก ตอนนี้เมืองโซน 4 ต่อฉากคุยของดำที่ 1:11\n\n**ไฟล์** (ใน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-26-trailer-v9-5/`)\n- `AVEGEE-V9-5-TH.mp4`\n- `AVEGEE-V9-5-TH-phone.mp4` (720p, 36.5 MB)\n- `AVEGEE-V9-5-TH-contact.jpg` (ทั้งเรื่อง)\n- `AVEGEE-V9-5-TH-joins.jpg` (3 ช็อตก่อน / 3 ช็อตหลัง)\n- `AVEGEE-V9-5-TH-audio-joins.png` (กราฟเสียงที่รอยต่อและตอนเข้าโลโก้)\n\nรายงาน: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Toby/2026-12-26-avegee-trailer-v9-5.md`\nREBUILD: `/Users/agapae/agapae-work/.toby-worktrees/tv9-5/output/trailer-v9-5/REBUILD.md`\n\n**เพลง** ตัดต่อ 1 จุดตรงรอยต่อภา …"
       }
     },
     {
