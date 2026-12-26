@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:21:18.545Z",
+  "updatedAt": "2026-12-26T05:21:32.246Z",
   "agents": [
     {
       "id": "claudy",
@@ -96,8 +96,8 @@
         "ส่ง log ดิบให้ Nick ไม่สรุปผลงานตัวเอง",
         "เปิดช่องทางใหม่ได้ไตรมาสละ 1 ช่อง มีวันตัดสินล่วงหน้า"
       ],
-      "status": "done",
-      "task": "Addy revises promo plan",
+      "status": "working",
+      "task": "AVEGEE post calendar",
       "report": {
         "when": "16:10",
         "title": "ทางที่สาม + แผนใหม่ตรึงด้วยหน้าต่างกองทุน",
