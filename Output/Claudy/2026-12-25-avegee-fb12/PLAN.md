@@ -54,3 +54,4 @@
 - **C4:** cutscene SD เท่าที่ดูโอเค
 - branch รวม `claude/c1226` (จาก fb12c `ef4931e6` + ภาพที่ผ่าน) worktree `~/agapae-work/.claude-worktrees/c1226`
 - คิว Codex 2 `Output/Codex/runs/queue-1226b.py|.log`: YA1b (3 โซน × 4 ท่า) → C4FIX (นิราท่าเรือหิมะ) → CN1-B (ชิ้นบัง+3D+ไฟ+2A) · หลัง YA1b: Toby ต่อท่าเข้าหน้าสอบสวน 4 โซน
+- 09:31 FB11-C4 B เสร็จ run `20261226T021240Z-19747457` commit `0cc615e0` · Claudy: lucifer-eye-reward, ending-coda, akura-return PASS · **z34-arrive FIX** (HOME-67 ใหญ่เกิน) · **eye-release FIX** (ขนตายามา) → เพิ่มใน C4FIX
