@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:04:15.842Z",
+  "updatedAt": "2026-12-26T06:05:50.343Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,8 +122,8 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "done",
-      "task": "Caption for post P23",
+      "status": "working",
+      "task": "Rewrite Boon trio background",
       "report": {
         "when": "13:01",
         "title": "Caption for post P23",
