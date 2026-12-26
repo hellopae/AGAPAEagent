@@ -154,3 +154,4 @@
 - **27 ธ.ค.: คุณเป้ส่งเพลงกลอน asia/west/cyberhell ครบ** · Claudy ถอดเสียง: ครบ 4 บททุกเพลง ลำดับตรงเกม → BS2 `briefs/2026-12-27-avegee-bs2-poem-songs-toby.md` **รันต่อจาก TV9.7** (Claude ทีละงาน)
 - **TV9.7 เสร็จ** 27 ธ.ค. 00:28 · 155.57 วิ · title 0:00 → battle2 0:18.75 (จุดต่อเพลง 1:27.65) → boss1 1:56.27 → โลโก้ 2:30.57 · Claudy ดูภาพ + เทียบความดังรอยต่อ PASS · ส่งคุณเป้ รอดู · ผ่านแล้ว → EN + 15 วิ (เพลงเร็ว) · เครื่องมือ `tv9-6/output/trailer-v9-7` ใช้ takes จาก trailer-v9-6 ผ่าน symlink ห้ามลบทั้งคู่
 - Toby BS2 เริ่มแล้ว (worktree bs1)
+- **คุณเป้ผ่าน Trailer V9.7 ไทย (27 ธ.ค.) = ฉบับล็อก** → `briefs/2026-12-27-avegee-tv97-15s-en-toby.md` รอบ A 15 วิ ไทย (นอน+ตั้ง) → B อังกฤษเต็ม → C 15 วิ อังกฤษ · **รันต่อจาก BS2** · ขอเสียงคุณเป้ 1 ประโยค `yama-en-verdict-punish` ("Judged. To punishment!")
