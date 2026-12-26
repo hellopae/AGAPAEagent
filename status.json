@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:59:23.443Z",
+  "updatedAt": "2026-12-26T14:59:34.965Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "TV9.6 round A sound",
+      "status": "working",
+      "task": "BS1 ฉากลุงแจวร้องเพลง",
       "report": {
         "when": "19:46",
         "title": "TV9.6 round A sound",
