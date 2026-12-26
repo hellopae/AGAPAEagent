@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:27:14.515Z",
+  "updatedAt": "2026-12-26T06:28:04.640Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Trailer V9.4 two fixes",
+      "status": "working",
+      "task": "BN1 Boon trio into game",
       "report": {
         "when": "12:21",
         "title": "Trailer V9.4 two fixes",
