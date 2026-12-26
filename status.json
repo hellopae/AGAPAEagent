@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:00:26.686Z",
+  "updatedAt": "2026-12-26T05:09:10.437Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Fix four small AVEGEE issues",
+      "status": "working",
+      "task": "Trailer V9.4 two fixes",
       "report": {
         "when": "12:00",
         "title": "Fix four small AVEGEE issues",
