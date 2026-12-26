@@ -40,4 +40,4 @@ branch `codex/20261226T121507Z-67eea7a6` commit `9b5dfd67`: เอาเฉพ�
 - ไฟล์ยังไม่มาก็ส่งงานได้ ไม่ต้องรอ
 
 ## ชุดยามา/นิราตามโซน
-คุณเป้ผ่านภาพบทที่ 1–3 แล้ว · ภาพต้นและท้ายเพลงใช้ตามโซนที่ผู้เล่นอยู่ตอนเล่นฉาก (รวมตอนฟังซ้ำ): `cut-boatman-song-{th,asia,west,cyberhell}.webp` · asia มีแล้ว อีก 3 ภาพจากใบงาน `2026-12-26-avegee-boat-song-zones-codex.md` (Claudy แจ้ง commit)
+คุณเป้ผ่านภาพบทที่ 1–3 แล้ว · ภาพต้นและท้ายเพลงใช้ตามโซนที่ผู้เล่นอยู่ตอนเล่นฉาก (รวมตอนฟังซ้ำ): `cut-boatman-song-{th,asia,west,cyberhell}.webp` · asia มีแล้ว อีก 3 ภาพจากใบงาน `2026-12-26-avegee-boat-song-zones-codex.md` commit `4c68b1a2` branch `codex/20261226T122720Z-8d7edc18` (Claudy ผ่านแล้ว เอาเฉพาะไฟล์ภาพ)
