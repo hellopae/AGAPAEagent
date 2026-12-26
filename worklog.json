@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T18:08:03.966Z",
+  "updatedAt": "2026-12-26T18:32:38.178Z",
   "entries": [
+    {
+      "id": "wl-261226-toby-bg9w",
+      "datetime": "2026-12-26T18:32:38Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "01:32",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer 15 วิ ไทย รอบ A",
+      "summary": "รอบ A เสร็จแล้ว ได้ Trailer 15 วิ ไทย ทั้งแนวนอนและแนวตั้ง · หยุดตรงนี้ ยังไม่เริ่มรอบ B/C\n\n**ไฟล์**\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-27-trailer-15s/AVEGEE-15s-TH-wide.mp4\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-27-trai"
+    },
     {
       "id": "wl-261226-toby-furi",
       "datetime": "2026-12-26T18:08:03Z",
