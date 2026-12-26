@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>เพลงเกม AVEGEE</title>
-<meta name="claude:search" content="รายการเพลง 9 เพลงของเกม AVEGEE ที่ต้องทำใหม่หรือทำเพิ่มใน Suno แยกเป็นเพลงจำเป็น 3 เพลงและเพลงแนะนำ 6 เพลง แต่ละเพลงบอกฉากที่ใช้ ความยาว ชื่อไฟล์ และมี prompt ภาษาอังกฤษพร้อมปุ่มคัดลอก พื้นเข้มสีแดงทอง คล้าย cue sheet หรือ soundtrack list">
+<meta name="claude:search" content="เพลงของเกม AVEGEE สำหรับทำใน Suno มีเนื้อเพลงและแนวเพลงกลอนลุงแจว 4 ท่าเรือที่ยังต้องทำ พร้อมปุ่มคัดลอก และ prompt ของเพลงฉากต่างๆ 9 เพลงที่ทำเสร็จแล้ว พื้นเข้มสีแดงทอง">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Trirong:wght@600;800&display=swap" rel="stylesheet">
 <style>
@@ -29,18 +29,19 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 </head>
 <body>
 <header class="band"><div class="in">
-<h1>เพลงเกม AVEGEE: 9 เพลงที่ควรทำใน Suno</h1>
-<p>ต้องทำใหม่ 3 เพลง และแนะนำให้เพิ่ม 6 เพลง ถ้ายังไม่มีเวลา ทำ 3 เพลงแรกก่อน โดยเฉพาะเพลงต่อสู้ เพราะ Trailer รอเพลงนี้อยู่</p>
+<h1>ให้ลุงแจวร้องกลอนอีก 4 เพลง</h1>
+<p>ผู้เล่นเลือกวรรคแต่งกลอนให้ลุงแจวได้ท่าละ 4 แบบ ถ้าให้เพลงหนึ่งร้องครบทั้ง 4 แบบ เกมจะตัดเฉพาะบทที่ผู้เล่นเลือกมาเล่นได้ ทำแค่ 4 เพลงจึงครบทั้ง 16 แบบ</p>
 <ol>
-<li>เช็คว่าบัญชีขึ้นเป็น Pro แล้วก่อนกดสร้าง เพลงที่สร้างก่อนหน้านั้นไม่ได้สิทธิ์ขายโดยอัตโนมัติ</li>
-<li>สร้างเพลงใหม่จาก prompt อย่ากด Remix หรือ Extend จากเพลงเก่า</li>
-<li>เปิดโหมด Custom เลือก Instrumental แล้ววาง prompt ในช่อง Style และชื่อในช่อง Title</li>
-<li>ฟังในเว็บให้พอใจก่อนค่อยดาวน์โหลด เพราะแพ็กอาจจำกัดจำนวนดาวน์โหลดต่อเดือน</li>
-<li>เก็บใบเสร็จ Pro ไว้เป็นหลักฐาน และดาวน์โหลดไฟล์ระหว่างที่ยังเป็นสมาชิก</li>
+<li>เลือก Advanced ไม่ต้องเลือก Instrumental แล้ววางเนื้อเพลงในช่อง Lyrics และแนวเพลงในช่อง Styles</li>
+<li>ถ้ามีเมนู Persona หรือ Voices ให้สร้างจาก “เพลงเรือลุงแจว” แล้วเลือกใช้กับทุกเพลง เสียงจะใกล้คนเดิมมากขึ้น แต่ไม่รับประกันว่าเหมือนกันทั้งหมด</li>
+<li>เลือกเพลงที่ร้องครบ 4 บท ออกเสียงไทยชัด และเว้นช่วงระหว่างบท</li>
+<li>ดาวน์โหลดเฉพาะเพลงที่เลือกแล้ว เพราะ Pro ดาวน์โหลดได้ 20 ครั้งต่อเดือน</li>
+<li>ตั้งชื่อไฟล์ตามที่บอก แล้ววางในโฟลเดอร์ Sound</li>
 </ol>
 </div></header>
-<section class="band alt"><div class="in"><h2>ต้องทำใหม่ 3 เพลง</h2><div id="must"></div></div></section>
-<section class="band"><div class="in"><h2>แนะนำให้เพิ่ม 6 เพลง</h2><p>เรียงตามความคุ้ม ตอนนี้ทั้ง 4 โซนใช้เพลงเดียวกัน เพลงประจำโซนจึงช่วยให้รู้สึกว่าไปที่ใหม่ได้มากที่สุด</p><div id="more"></div></div></section>
+<section class="band alt"><div class="in"><h2>กลอนของลุงแจว</h2><div id="boat"></div></div></section>
+<section class="band"><div class="in"><h2>ทำเสร็จแล้ว: เพลงหลัก 3 เพลง</h2><p>เก็บ prompt ไว้เผื่ออยากทำใหม่</p><div id="must"></div></div></section>
+<section class="band"><div class="in"><h2>ทำเสร็จแล้ว: เพลงเพิ่ม 6 เพลง</h2><div id="more"></div></div></section>
 <script>
 {
 const songs=[
@@ -57,6 +58,15 @@ const card=(s,i)=>`<article><div><h3>${s[1]}</h3><p class="use">${s[3]}</p><p cl
 for(const [id,m] of [['must',1],['more',0]])document.getElementById(id).innerHTML=songs.map((s,i)=>s[0]===m?card(s,i):'').join('');
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-i]');if(!b)return;const old=b.dataset.t||(b.dataset.t=b.textContent);
 try{await navigator.clipboard.writeText(songs[b.dataset.i][b.dataset.k]);b.textContent='คัดลอกแล้ว'}catch{const r=document.createRange();r.selectNodeContents(b.closest('article').querySelector(b.dataset.k==='6'?'pre':'h3'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='เลือกข้อความให้แล้ว กดคัดลอกเอง'}
+setTimeout(()=>b.textContent=old,2000)});
+}
+</script>
+<script>
+{
+const boat=[["กลอนท่าสุวรรณภูมิ", "โซน 1 สุวรรณภูมิ", "boat-poem-th.mp3", "[Verse 1]\nลมค่ำพัดผ่านลานศาลาริมธาร\nแสงโคมผ่านผิวน้ำตามเรือไกล\nเสียงระฆังดังเบาเราจำไว้\nฝากดวงใจกลับท่าเมื่อฟ้ามืด\n\n[Short instrumental break]\n\n[Verse 2]\nลมค่ำพัดผ่านลานศาลาริมธาร\nแสงโคมผ่านผิวน้ำตามเรือไกล\nเสียงระฆังดังเบาเราจำไว้\nยังมีไฟคอยเราที่ปลายทาง\n\n[Short instrumental break]\n\n[Verse 3]\nลมค่ำพัดผ่านลานศาลาริมธาร\nลุงแจวผ่านแสงทองล่องเรือไป\nเสียงระฆังดังเบาเราจำไว้\nฝากดวงใจกลับท่าเมื่อฟ้ามืด\n\n[Short instrumental break]\n\n[Verse 4]\nลมค่ำพัดผ่านลานศาลาริมธาร\nลุงแจวผ่านแสงทองล่องเรือไป\nเสียงระฆังดังเบาเราจำไว้\nยังมีไฟคอยเราที่ปลายทาง", "Slow Thai river boat ballad, elderly Thai man singing solo, warm weathered raspy voice, clear Thai pronunciation, tender and nostalgic, gentle rowing rhythm, sparse Thai khim dulcimer, soft saw u fiddle, bamboo flute, quiet water ambience, every verse sung to exactly the same simple melody, short instrumental pause between verses, steady tempo, no choir, no drums, about 1 minute 40 seconds"], ["กลอนท่าบูรพา", "โซน 2 บูรพา", "boat-poem-asia.mp3", "[Verse 1]\nโคมแดงส่องประตูอยู่เหนือผา\nเสียงธารพาคำเก่าลอยลงไป\nผ่านกี่โค้งยังมองเห็นแสงไฟ\nฝากเพลงไว้ข้างโคมเผื่อลมพัด\n\n[Short instrumental break]\n\n[Verse 2]\nโคมแดงส่องประตูอยู่เหนือผา\nเสียงธารพาคำเก่าลอยลงไป\nผ่านกี่โค้งยังมองเห็นแสงไฟ\nพายเรือไปจนถึงท่าบูรพา\n\n[Short instrumental break]\n\n[Verse 3]\nโคมแดงส่องประตูอยู่เหนือผา\nลมยอดผาพากลิ่นไผ่มาไกล\nผ่านกี่โค้งยังมองเห็นแสงไฟ\nฝากเพลงไว้ข้างโคมเผื่อลมพัด\n\n[Short instrumental break]\n\n[Verse 4]\nโคมแดงส่องประตูอยู่เหนือผา\nลมยอดผาพากลิ่นไผ่มาไกล\nผ่านกี่โค้งยังมองเห็นแสงไฟ\nพายเรือไปจนถึงท่าบูรพา", "Slow Thai river boat ballad, elderly Thai man singing solo, warm weathered raspy voice, clear Thai pronunciation, tender and nostalgic, gentle rowing rhythm, sparse koto plucks, far away shakuhachi flute, soft wooden clicks, quiet water ambience, every verse sung to exactly the same simple melody, short instrumental pause between verses, steady tempo, no choir, no drums, about 1 minute 40 seconds"], ["กลอนท่าปัจฉิม", "โซน 3 ปัจฉิม", "boat-poem-west.mp3", "[Verse 1]\nเกล็ดหิมะลอยขาวเหนือราวหิน\nเรือค่อยรินผ่านม่านหมอกไปไกล\nเห็นถ่านแดงกลางคืนก็ชื่นใจ\nมีอุ่นไอรอคนพ้นหิมะ\n\n[Short instrumental break]\n\n[Verse 2]\nเกล็ดหิมะลอยขาวเหนือราวหิน\nเรือค่อยรินผ่านม่านหมอกไปไกล\nเห็นถ่านแดงกลางคืนก็ชื่นใจ\nพายเรือไปจนพบไฟปลายท่า\n\n[Short instrumental break]\n\n[Verse 3]\nเกล็ดหิมะลอยขาวเหนือราวหิน\nลมหนาวรินแต่น้ำยังคงไหล\nเห็นถ่านแดงกลางคืนก็ชื่นใจ\nมีอุ่นไอรอคนพ้นหิมะ\n\n[Short instrumental break]\n\n[Verse 4]\nเกล็ดหิมะลอยขาวเหนือราวหิน\nลมหนาวรินแต่น้ำยังคงไหล\nเห็นถ่านแดงกลางคืนก็ชื่นใจ\nพายเรือไปจนพบไฟปลายท่า", "Slow Thai river boat ballad, elderly Thai man singing solo, warm weathered raspy voice, clear Thai pronunciation, tender and nostalgic, gentle rowing rhythm, sparse harp notes like falling snow, soft nyckelharpa drone, icy wind pad, quiet water ambience, every verse sung to exactly the same simple melody, short instrumental pause between verses, steady tempo, no choir, no drums, about 1 minute 40 seconds"], ["กลอนท่านรกเครือข่าย", "โซน 4 นรกเครือข่าย", "boat-poem-cyberhell.mp3", "[Verse 1]\nฝนแต้มเงาเสาไฟลงในน้ำ\nแสงม่วงย้ำทางท่าพาเรือไป\nเสียงระฆังยังดังข้ามสายไฟ\nเพลงลอยไกลไปถึงท่าทุกแห่ง\n\n[Short instrumental break]\n\n[Verse 2]\nฝนแต้มเงาเสาไฟลงในน้ำ\nแสงม่วงย้ำทางท่าพาเรือไป\nเสียงระฆังยังดังข้ามสายไฟ\nพายกลับไปเก็บเพลงไว้ข้างใจ\n\n[Short instrumental break]\n\n[Verse 3]\nฝนแต้มเงาเสาไฟลงในน้ำ\nคลื่นกระหน่ำยังมองเห็นแสงไฟ\nเสียงระฆังยังดังข้ามสายไฟ\nเพลงลอยไกลไปถึงท่าทุกแห่ง\n\n[Short instrumental break]\n\n[Verse 4]\nฝนแต้มเงาเสาไฟลงในน้ำ\nคลื่นกระหน่ำยังมองเห็นแสงไฟ\nเสียงระฆังยังดังข้ามสายไฟ\nพายกลับไปเก็บเพลงไว้ข้างใจ", "Slow Thai river boat ballad, elderly Thai man singing solo, warm weathered raspy voice, clear Thai pronunciation, tender and nostalgic, gentle rowing rhythm, sparse Thai khim dulcimer, soft warm analog synth pad, gentle rain ambience, quiet water ambience, every verse sung to exactly the same simple melody, short instrumental pause between verses, steady tempo, no choir, no drums, about 1 minute 40 seconds"]];
+document.getElementById('boat').innerHTML=boat.map((s,i)=>`<article><div><h3>${s[0]}</h3><p class="use">${s[1]}</p><p class="meta"><b>ชื่อไฟล์</b> ${s[2]}</p><div class="btns"><button data-b="${i}" data-k="3">คัดลอกเนื้อเพลง</button><button data-b="${i}" data-k="4">คัดลอกแนวเพลง</button><button class="s" data-b="${i}" data-k="0">คัดลอกชื่อเพลง</button></div></div><div><pre class="ly">${s[3]}</pre><p class="meta" style="margin:12px 0 6px"><b>แนวเพลง</b></p><pre class="st">${s[4]}</pre></div></article>`).join('');
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-b]');if(!b)return;const old=b.dataset.t||(b.dataset.t=b.textContent),k=b.dataset.k;
+try{await navigator.clipboard.writeText(boat[b.dataset.b][k]);b.textContent='คัดลอกแล้ว'}catch{const r=document.createRange();r.selectNodeContents(b.closest('article').querySelector(k==='3'?'.ly':k==='4'?'.st':'h3'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='เลือกข้อความให้แล้ว กดคัดลอกเอง'}
 setTimeout(()=>b.textContent=old,2000)});
 }
 </script>
