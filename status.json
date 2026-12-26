@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:32:38.178Z",
+  "updatedAt": "2026-12-26T18:33:04.343Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Trailer 15 วิ ไทย รอบ A",
+      "status": "working",
+      "task": "Trailer V9.7 อังกฤษ รอบ B",
       "report": {
         "when": "01:32",
         "title": "Trailer 15 วิ ไทย รอบ A",
