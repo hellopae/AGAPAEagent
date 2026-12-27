@@ -180,3 +180,7 @@
 - **EN2-A เสร็จ (Codex)** b4e73ead → branch `claude/en2` worktree `.toby-worktrees/en2` · 7,725 รายการ · ยังไม่มีอังกฤษ **ไม่ซ้ำ 3,731** (common 2,252 · z1 584 · z2 699 · z3 106 · z4 90) · เทสต์ใหม่ 5/5 สุ่ม 30/30 · Claudy ดูผล PASS
 - ชุดแปลให้ Rae: `Output/Claudy/en2-batches/z1-*.json`, `common-story-*.json` (UI 1,283 ข้อความรอผล Astra ก่อน) · Astra EN2-B0 วิธีแสดงผล `briefs/2026-12-27-avegee-en2-wiring-astra.md`
 - **EN2-B0 (Astra) รับทาง A** แปลที่จุดแสดงผล ไม่ใช้ MutationObserver ในเกมจริง (ui.js อ่าน textContent กลับเข้า battle state) · Claudy ลดรูปเป็น `txf(thaiTemplate, vars)` ใช้ไทยเป็น key · Codex EN2-W1 ฐานระบบ `briefs/2026-12-27-avegee-en2-w1-codex.md` → W2.. แปลงจุดวาดทีละไฟล์
+- **TF2 (Toby) PASS** dd39676f: เสียงพิพากษาอังกฤษในเกม + V9.7 EN, V9.7b TH (ช็อตหงอคงใหม่), 15 วิ EN ตั้ง+นอน · ส่งคุณเป้ 27 ธ.ค. รอฟัง · 8942 = dd39676f
+- **EN2-W1 (Codex) PASS** รวมเข้า `claude/en2` 4b647b47 (มี en1 dd39676f แล้ว) · เทสต์ 4,540/4,540 · screen check รันจริงได้ ติดหน้า team (dialog พลังใหม่บัง) → แก้ใน W2
+- **Rae z1-1 PASS** 225/225 · คำตัดสิน: Army General คงไว้ · "young village women" คงไว้ · ใช้ glossary `Output/Rae/en2/z1-1-notes.md` ทุกชุด · Reese ตรวจรอบเดียวเมื่อครบ z1-1..3
+- กำลังทำ: Rae z1-2 · Codex EN2-W2 `briefs/2026-12-27-avegee-en2-w2-codex.md` · ชุดแปล UI ตัดหลังแปลงจุดวาดแล้วเท่านั้น (id เปลี่ยน) · `common-story-3` มี 17 id ของ quest-panels เก่า ต้องตัดใหม่
