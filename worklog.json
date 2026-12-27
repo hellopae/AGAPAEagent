@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-27T03:18:56.919Z",
+  "updatedAt": "2026-12-27T04:32:50.991Z",
   "entries": [
+    {
+      "id": "wl-261227-toby-rbxr",
+      "datetime": "2026-12-27T04:32:50Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "11:32",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FB13-T1 event ชายแดน + ไฟไหม้",
+      "summary": "FB13-T1 ทำครบทุกรหัส branch `claude/fb13` (push แล้ว HEAD `38354d67`) ยังไม่ merge ไม่ deploy ไม่ได้แตะพอร์ต 8942 และปิดเซิร์ฟเวอร์ 8967 ของตัวเองแล้ว\n\n| รหัส | ผล | ภาพ (evidence-t1) |\n|---|---|---|\n| EV1a | ทำแล้ว ทัพยืน 2 แถวนิ่งหันเข้าหายามา 4 โซน | z1-2, z2-03, z3-2, z4-2 |\n| EV1b | ทำแล้ว ตัวล"
+    },
     {
       "id": "wl-261227-reese-4al4",
       "datetime": "2026-12-27T03:18:56Z",
