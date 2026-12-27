@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:50:27.721Z",
+  "updatedAt": "2026-12-27T00:07:45.711Z",
   "agents": [
     {
       "id": "claudy",
@@ -308,9 +308,9 @@
       "status": "done",
       "task": "Trailer V9.7 อังกฤษ รอบ B",
       "report": {
-        "when": "06:50",
+        "when": "07:07",
         "title": "Trailer V9.7 อังกฤษ รอบ B",
-        "body": "EN1-D และรอบ B (Trailer V9.7 อังกฤษเต็ม) เสร็จแล้ว หยุดตรงนี้ ยังไม่ได้ทำ 15 วิ อังกฤษ\n\n**commit และเทสต์**\n- branch `claude/en1` commit `f9c69991`, `e2a56b64`, `209b7ad2` push แล้ว ไม่ merge main\n- เทสต์เต็ม 4529/4529 ผ่าน\n\n**วิดีโอ** อยู่ใน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/2026-12-27-trailer-v9-7-en/`\n- `AVEGEE-V9-7-EN.mp4` (1080p60, 155.567 วิ)\n- `AVEGEE-V9-7-EN-phone.mp4` (720p60, 25.8 MB)\n\n**ข้อความที่ล้นหรือต้องย่อ**\n- \"Retired Teacher, Altered Ledger\" ทับปุ่มคำสั่ง ใช้ฟอนต์ 13px เฉพาะอังกฤษ\n- \"Van Helsing\", \"WATSON-03\" บนการ์ดทีมถูกตัด ใช้ฟอนต์ 9.4px ขึ้นบรรทัดสองได้ เฉพาะอังกฤษ\n- \"Gate duty\" ย่อเป็น \"Gate\" · สถานะ \"คุม <สถานี>\" ใช้ \"On duty\"\n- ป้าย Trailer หอก (ชื่อทับหัวป้าย) และป้ายภารกิจ (อัญประกาศเพี้ยน) วาดใหม่\n\n**ผลตรวจ**\n\n| เกณฑ์ | ผล |\n|-- …"
+        "body": "V9.7 อังกฤษ แก้ครบ 3 ข้อ และรันชุดตรวจบนไฟล์สุดท้ายแล้ว\n\n**ผลแต่ละข้อ**\n1. ฟอนต์ป้าย: \"Take on the reapers’ quests\" และป้ายหอกเป็น Baskerville Bold สีทอง มีเส้นประดับแบบป้ายอังกฤษอื่น อัญประกาศโค้ง\n2. ชื่อตรงในเกม: Team Judgment, Valkyrie Spear, Old Mountain Ape, Old Red Riding Hood ส่วน Minotaur / Alien / Giant Robot คงเดิม\n3. punish: การ์ดขึ้นตั้งแต่เฟรมแรก ยาว 108 เฟรมเท่าเดิม เฟรมสุดท้ายของการ์ดค้างเพิ่ม 1 เฟรมแทนเฟรมศาลที่ตัดออก\n\n**ทำเกินใบ 1 อย่าง:** ป้าย Lord Yama (3 ป้าย) และ Lokantara Hell ที่ผมวาดรอบก่อน สีออกส้มกว่าป้ายอื่น จึงวาดใหม่ให้ตรงด้วย ข้อความเดิม\n\n**ผลตรวจ**\n- แผ่นรวมป้ายอังกฤษ 40 ป้าย ฟอนต์ตรงกันหมด\n- ดูป้ายบนเฟรมจริงป้ายละ 1 เฟรม ไม่ทับชื่อในเกม\n- ภาพต่างจากรอบก่อน 9 ช็อต (intro2, intro3, case_asia, case_west, punish, room_lokan, talk_dam, b_spear, b_combo) นอกช่วงป้ …"
       }
     },
     {

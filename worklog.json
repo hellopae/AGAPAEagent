@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T23:50:27.721Z",
+  "updatedAt": "2026-12-27T00:07:45.711Z",
   "entries": [
+    {
+      "id": "wl-261227-toby-afcg",
+      "datetime": "2026-12-27T00:07:45Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "07:07",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer V9.7 อังกฤษ รอบ B",
+      "summary": "V9.7 อังกฤษ แก้ครบ 3 ข้อ และรันชุดตรวจบนไฟล์สุดท้ายแล้ว\n\n**ผลแต่ละข้อ**\n1. ฟอนต์ป้าย: \"Take on the reapers’ quests\" และป้ายหอกเป็น Baskerville Bold สีทอง มีเส้นประดับแบบป้ายอังกฤษอื่น อัญประกาศโค้ง\n2. ชื่อตรงในเกม: Team Judgment, Valkyrie Spear, Old Mountain Ape, Old Red Riding Hood ส่วน Minotaur / "
+    },
     {
       "id": "wl-261226-toby-o6fd",
       "datetime": "2026-12-26T23:50:27Z",
