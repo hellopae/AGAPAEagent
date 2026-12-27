@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-27T00:07:45.711Z",
+  "updatedAt": "2026-12-27T02:57:39.883Z",
   "entries": [
+    {
+      "id": "wl-261227-toby-cx7v",
+      "datetime": "2026-12-27T02:57:39Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "09:57",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "Trailer V9.7 อังกฤษ รอบ B",
+      "summary": "TF2 เสร็จทั้ง A-D\n\n**commit + เทสต์**\nclaude/en1 `dd39676f` push แล้ว (ยังไม่ merge main) เทสต์เต็ม 4529/4529 โหมดอังกฤษกดออกหมายแล้วเกมเรียก `yama-en-verdict-punish.mp3` จริง\n\n**path 4 ชุด** (ใต้ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Review/`)\n- `2026-12-27-trailer-v9-7-en/AV"
+    },
     {
       "id": "wl-261227-toby-afcg",
       "datetime": "2026-12-27T00:07:45Z",
