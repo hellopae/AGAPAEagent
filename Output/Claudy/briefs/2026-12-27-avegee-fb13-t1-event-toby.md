@@ -1,5 +1,5 @@
 # FB13-T1 — event ปีศาจบุกชายแดน + ไฟไหม้อาคาร (Toby)
-อ่าน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-27-avegee-fb13/briefs-common.md` ก่อน · worktree `~/agapae-work/.toby-worktrees/fb13` branch `claude/fb13` จาก `claude/en2` ล่าสุด
+อ่าน `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-27-avegee-fb13/briefs-common.md` ก่อน · worktree `~/agapae-work/.toby-worktrees/fb13` branch `claude/fb13` จาก `claude/en2` 4b647b47 (Codex กำลังแก้ openTrial/interrogation-ui/boss-court-view ใน branch อื่น เลี่ยงไฟล์และช่วงนั้น)
 
 | รหัส | ทำ | จุดเริ่มดู |
 |---|---|---|

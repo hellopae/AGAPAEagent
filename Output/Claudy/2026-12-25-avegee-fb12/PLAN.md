@@ -187,3 +187,4 @@
 - **Rae z1-2 PASS** 192/192 (`en2-batches/check.py z1-2`) · จุดกำกวม 4 ข้อรับตาม Rae · ให้ Reese ดู "นานนับสิบปี" → "for decades" · กำลังทำ Rae z1-3 + Codex W2 · ครบแล้ว Reese ตรวจ z1-1..3 รอบเดียว
 - **Rae z1-3 PASS** 173/173 → โซน 1 แปลครบ 590 · คำตัดสิน: ป้ายผู้พูดใช้ **"Yama:"** และ **"Narration:"** ทั้งเกม (โค้ดเดิมส่วนใหญ่ใช้แบบนี้ · ต้องแก้ `Little Yama:` / `Narrator:` อย่างละ 3 จุดใน z1-events.js ใน W3) · Reese ตรวจ `en2-batches/z1-review.md`
 - **FB13 เข้าคิว 27 ธ.ค.** (26 รูปจากคุณเป้) → `Output/Claudy/2026-12-27-avegee-fb13/PLAN.md` · ทำก่อนแปลชุดถัดไป
+- **Reese ตรวจ z1 เสร็จ** FIX LIST 19 ข้อ Claudy รับทั้งหมด ใส่ใน `Output/Rae/en2/z1-*.json` แล้ว ไม่ตรวจซ้ำ (โหมด build) · ค้าง W3: `z1-wanthong.js` บรรทัด 80, 113, 126, 136 เรียกยมบาทน้อยว่า "Lord Yama" → "My lord" และ writ → warrant · Toby เริ่ม FB13-T1
