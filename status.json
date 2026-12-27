@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:10:15.554Z",
+  "updatedAt": "2026-12-27T03:10:36.049Z",
   "agents": [
     {
       "id": "claudy",
@@ -122,8 +122,8 @@
         "copy เว็บแอปภาษาไทย",
         "ส่งต่อให้ Vera"
       ],
-      "status": "done",
-      "task": "EN2 แปลโซน 1 ชุด 2",
+      "status": "working",
+      "task": "EN2 แปลโซน 1 ชุด 3",
       "report": {
         "when": "10:10",
         "title": "EN2 แปลโซน 1 ชุด 2",

@@ -184,3 +184,4 @@
 - **EN2-W1 (Codex) PASS** รวมเข้า `claude/en2` 4b647b47 (มี en1 dd39676f แล้ว) · เทสต์ 4,540/4,540 · screen check รันจริงได้ ติดหน้า team (dialog พลังใหม่บัง) → แก้ใน W2
 - **Rae z1-1 PASS** 225/225 · คำตัดสิน: Army General คงไว้ · "young village women" คงไว้ · ใช้ glossary `Output/Rae/en2/z1-1-notes.md` ทุกชุด · Reese ตรวจรอบเดียวเมื่อครบ z1-1..3
 - กำลังทำ: Rae z1-2 · Codex EN2-W2 `briefs/2026-12-27-avegee-en2-w2-codex.md` · ชุดแปล UI ตัดหลังแปลงจุดวาดแล้วเท่านั้น (id เปลี่ยน) · `common-story-3` มี 17 id ของ quest-panels เก่า ต้องตัดใหม่
+- **Rae z1-2 PASS** 192/192 (`en2-batches/check.py z1-2`) · จุดกำกวม 4 ข้อรับตาม Rae · ให้ Reese ดู "นานนับสิบปี" → "for decades" · กำลังทำ Rae z1-3 + Codex W2 · ครบแล้ว Reese ตรวจ z1-1..3 รอบเดียว
