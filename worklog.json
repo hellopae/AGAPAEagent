@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-27T02:57:39.883Z",
+  "updatedAt": "2026-12-27T03:01:35.069Z",
   "entries": [
+    {
+      "id": "wl-261227-rae-hyou",
+      "datetime": "2026-12-27T03:01:35Z",
+      "displayDate": "27 ธ.ค. 2569",
+      "displayTime": "10:01",
+      "agent": "rae",
+      "agentName": "Rae",
+      "agentImg": "avatars/Rae.png",
+      "pipeline": "design",
+      "status": "done",
+      "title": "EN2 แปลโซน 1 ชุด 1",
+      "summary": "EN2 ชุด z1-1 แปลครบ 225/225 ข้อความ เรียงตามชุดงาน (จำนวนบรรทัดตรงกับ 225 แต่ยังไม่ได้รันตรวจ JSON parse หรือจับคู่ id ด้วยสคริปต์ ควรรันก่อนนำเข้า)\n\nไฟล์:\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-1.json\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Ra"
+    },
     {
       "id": "wl-261227-toby-cx7v",
       "datetime": "2026-12-27T02:57:39Z",

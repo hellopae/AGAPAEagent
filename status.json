@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:57:39.883Z",
+  "updatedAt": "2026-12-27T03:01:35.069Z",
   "agents": [
     {
       "id": "claudy",
@@ -123,11 +123,11 @@
         "ส่งต่อให้ Vera"
       ],
       "status": "done",
-      "task": "EN1-B แปลข้อความ Trailer อังกฤษ",
+      "task": "EN2 แปลโซน 1 ชุด 1",
       "report": {
-        "when": "03:59",
-        "title": "EN1-B แปลข้อความ Trailer อังกฤษ",
-        "body": "EN1-B แปลครบ 161 id แล้ว ไฟล์อยู่ที่\n/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/2026-12-27-avegee-en1-translation.md\n(ยังไม่ได้แก้โค้ด และยังไม่ได้ตรวจความยาวบนจอจริง)\n\n**จำนวน**\n- แปลใหม่ 85 แถว (ข้อความ 75 + แม่แบบ 10)\n- ใช้ของเดิม 73 แถว รวมแถวสองภาษาที่เหลือเฉพาะครึ่งอังกฤษ\n- ซ้ำกับแถวอื่น 2 แถว (N02 = S03, R05 = N04)\n- ไม่แปล 1 แถว (P11 เป็นเลขต่อท้ายชื่อ)\n\nของเดิมที่ตาราง Toby ไม่ได้ระบุว่ามีอังกฤษในโค้ด แต่มีจริง ได้แก่ C16, C22, L06–L09\n\n**จุดที่ไทยกำกวม และแบบที่เลือก**\n- \"โกงที่ดินที่ญาติยกให้วัด\" เลือกว่าโกงที่ดินของวัด ซึ่งญาติเป็นผู้ถวาย (C04, K01)\n- \"รอดมาได้ทุกครั้ง\" เลือก got away with it คือรอดพ้นผิด (C03)\n- \"ตรวนที่ไม่ได้ตีเอง\" เลือก Shackles Forged by Another (T03)\n- \"ม่านน้ำ\" ใช้ waterfall ให้ผู้เล่นต่างชาติเข้าใจ (K11, L04)\n- \"หมาย\" ใช้ warrant ตาม …"
+        "when": "10:01",
+        "title": "EN2 แปลโซน 1 ชุด 1",
+        "body": "EN2 ชุด z1-1 แปลครบ 225/225 ข้อความ เรียงตามชุดงาน (จำนวนบรรทัดตรงกับ 225 แต่ยังไม่ได้รันตรวจ JSON parse หรือจับคู่ id ด้วยสคริปต์ ควรรันก่อนนำเข้า)\n\nไฟล์:\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-1.json\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-1-notes.md\n\n**Glossary ใหม่หลัก** (ชุดอื่นควรใช้ตาม ตารางเต็มอยู่ใน notes)\n- ท่าน (วิญญาณเรียกผู้ตัดสิน) = sir · ผู้พูด \"หม่อมฉัน\" ยังใช้ my lord\n- วาระ = term · สำนวน = the file · กระจก = the mirror · ฝ่ายคัดกรรม = Karma Screening\n- บุญไม่นับให้ = \"— no merit counted\" · ประโยคอ้างบุญ = \"Count my merit too:\"\n- วันพระ = holy day · ศีลแปด = eight precepts · โรงทาน = alms kitchen · แชร์ลูกโซ่ = pyramid scheme\n- เหรียญจตุคาม = Jatukham amulet · เช่า = \"rent\" · หลวงพ่อ = Venerable Father · ป …"
       }
     },
     {
