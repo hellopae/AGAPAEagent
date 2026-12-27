@@ -179,3 +179,4 @@
 - Toby TF2 `briefs/2026-12-27-avegee-trailers-final-toby.md` (เสียง → V9.7 EN → V9.7b TH → 15 วิ EN) · Codex EN2-A `briefs/2026-12-27-avegee-en2-extract-codex.md` (ฐาน claude/en1 209b7ad2) · ถัดไป: Rae แปล common+z1 เป็นชุด → Reese → Toby ใส่
 - **EN2-A เสร็จ (Codex)** b4e73ead → branch `claude/en2` worktree `.toby-worktrees/en2` · 7,725 รายการ · ยังไม่มีอังกฤษ **ไม่ซ้ำ 3,731** (common 2,252 · z1 584 · z2 699 · z3 106 · z4 90) · เทสต์ใหม่ 5/5 สุ่ม 30/30 · Claudy ดูผล PASS
 - ชุดแปลให้ Rae: `Output/Claudy/en2-batches/z1-*.json`, `common-story-*.json` (UI 1,283 ข้อความรอผล Astra ก่อน) · Astra EN2-B0 วิธีแสดงผล `briefs/2026-12-27-avegee-en2-wiring-astra.md`
+- **EN2-B0 (Astra) รับทาง A** แปลที่จุดแสดงผล ไม่ใช้ MutationObserver ในเกมจริง (ui.js อ่าน textContent กลับเข้า battle state) · Claudy ลดรูปเป็น `txf(thaiTemplate, vars)` ใช้ไทยเป็น key · Codex EN2-W1 ฐานระบบ `briefs/2026-12-27-avegee-en2-w1-codex.md` → W2.. แปลงจุดวาดทีละไฟล์
