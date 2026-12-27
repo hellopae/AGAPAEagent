@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:01:35.069Z",
+  "updatedAt": "2026-12-27T03:10:15.554Z",
   "agents": [
     {
       "id": "claudy",
@@ -123,11 +123,11 @@
         "ส่งต่อให้ Vera"
       ],
       "status": "done",
-      "task": "EN2 แปลโซน 1 ชุด 1",
+      "task": "EN2 แปลโซน 1 ชุด 2",
       "report": {
-        "when": "10:01",
-        "title": "EN2 แปลโซน 1 ชุด 1",
-        "body": "EN2 ชุด z1-1 แปลครบ 225/225 ข้อความ เรียงตามชุดงาน (จำนวนบรรทัดตรงกับ 225 แต่ยังไม่ได้รันตรวจ JSON parse หรือจับคู่ id ด้วยสคริปต์ ควรรันก่อนนำเข้า)\n\nไฟล์:\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-1.json\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-1-notes.md\n\n**Glossary ใหม่หลัก** (ชุดอื่นควรใช้ตาม ตารางเต็มอยู่ใน notes)\n- ท่าน (วิญญาณเรียกผู้ตัดสิน) = sir · ผู้พูด \"หม่อมฉัน\" ยังใช้ my lord\n- วาระ = term · สำนวน = the file · กระจก = the mirror · ฝ่ายคัดกรรม = Karma Screening\n- บุญไม่นับให้ = \"— no merit counted\" · ประโยคอ้างบุญ = \"Count my merit too:\"\n- วันพระ = holy day · ศีลแปด = eight precepts · โรงทาน = alms kitchen · แชร์ลูกโซ่ = pyramid scheme\n- เหรียญจตุคาม = Jatukham amulet · เช่า = \"rent\" · หลวงพ่อ = Venerable Father · ป …"
+        "when": "10:10",
+        "title": "EN2 แปลโซน 1 ชุด 2",
+        "body": "แปลชุด z1-2 ครบ 192 ข้อความ เรียงตามชุดงาน (นับจำนวนบรรทัดแล้ว ยังไม่ได้รันตรวจ JSON หรือเทียบ id ด้วยสคริปต์ เพราะรอบนี้ไม่มีเครื่องมือรันคำสั่ง)\n\nไฟล์\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-2.json\n- /Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-2-notes.md\n\nGlossary ใหม่ที่สำคัญ\n- ยมราชพี่ใหญ่ = Eldest Yama (ตาม story-en.js) · พญายม / พญายมบาท = Lord Yama\n- หนุมาน / ขุนแผน / กวนอู = Hanuman / Khun Phaen / Guan Yu\n- โซนสุวรรณภูมิ = Suvarnabhumi Zone · ประตูสวรรค์ = Heaven's Gate · ช่องรับแฟ้ม = file intake window\n- ชื่อสำนวน \"แพทย์ประจำบ้านผู้เซ็นใบสั่งยา\" = Prescription-Signing Resident (ชุดอื่นต้องใช้ตรงกัน)\n- ศาสนวัตถุ = religious monument · ยักษ์ = the yaksha\n- ปุ่มตัวเลือกเรื่องธูป ต้องใช้คำเดียวกับหัวข้อ [..] ในบทตอบ (ดูท้ายต …"
       }
     },
     {
