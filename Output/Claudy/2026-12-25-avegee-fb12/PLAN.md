@@ -175,3 +175,5 @@
 - **V9.7 อังกฤษ** `Output/Review/2026-12-27-trailer-v9-7-en/` 155.57 วิ ครบ 46 ช็อต ไม่พบอักษรไทย · Claudy FIX LIST 3 ข้อ (ฟอนต์ป้าย 2 อัน, ชื่อป้าย 4 อันให้ตรงเกม, เฟรมหลุดก่อนการ์ดพิพากษา) Toby กำลังแก้ · punish ยังไม่มีเสียง รอ yama-en-verdict-punish
 - **V9.7 อังกฤษเสร็จ (รอบ B)** แก้ FIX LIST ครบ 3 ข้อ · Claudy ตรวจซ้ำเฉพาะจุด PASS · ส่งคุณเป้แล้ว รอดู/ฟัง · ขาดแค่เสียง `yama-en-verdict-punish` (ใส่แล้ว mix ใหม่ ไม่ต้องถ่าย) · Toby ว่าง
 - รอคุณเป้: (1) 15 วิ V3 ไทย → รอบ C อังกฤษ (take 2 เท่ามีแล้ว 7 ตัว) (2) ช็อตหงอคงใน V9.7 ไทย (3) เสียงยามาอังกฤษ (4) แปลทั้งเกม
+- **คุณเป้ตอบ 27 ธ.ค.:** 15 วิ V3 ไทย**ผ่าน** · V9.7 ไทยเปลี่ยนช็อตหงอคงได้ · ส่งเสียง yama-en-verdict-punish แล้ว (`Output/Review/2026-12-25-voices/mp3/`) · อนุมัติแปลเกมที่เหลือ เริ่มโซน 1
+- Toby TF2 `briefs/2026-12-27-avegee-trailers-final-toby.md` (เสียง → V9.7 EN → V9.7b TH → 15 วิ EN) · Codex EN2-A `briefs/2026-12-27-avegee-en2-extract-codex.md` (ฐาน claude/en1 209b7ad2) · ถัดไป: Rae แปล common+z1 เป็นชุด → Reese → Toby ใส่
