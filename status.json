@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:18:56.919Z",
+  "updatedAt": "2026-12-27T03:19:29.051Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "Trailer V9.7 อังกฤษ รอบ B",
+      "status": "working",
+      "task": "FB13-T1 event ชายแดน + ไฟไหม้",
       "report": {
         "when": "09:57",
         "title": "Trailer V9.7 อังกฤษ รอบ B",

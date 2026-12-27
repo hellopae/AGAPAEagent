@@ -188,3 +188,6 @@
 - **Rae z1-3 PASS** 173/173 → โซน 1 แปลครบ 590 · คำตัดสิน: ป้ายผู้พูดใช้ **"Yama:"** และ **"Narration:"** ทั้งเกม (โค้ดเดิมส่วนใหญ่ใช้แบบนี้ · ต้องแก้ `Little Yama:` / `Narrator:` อย่างละ 3 จุดใน z1-events.js ใน W3) · Reese ตรวจ `en2-batches/z1-review.md`
 - **FB13 เข้าคิว 27 ธ.ค.** (26 รูปจากคุณเป้) → `Output/Claudy/2026-12-27-avegee-fb13/PLAN.md` · ทำก่อนแปลชุดถัดไป
 - **Reese ตรวจ z1 เสร็จ** FIX LIST 19 ข้อ Claudy รับทั้งหมด ใส่ใน `Output/Rae/en2/z1-*.json` แล้ว ไม่ตรวจซ้ำ (โหมด build) · ค้าง W3: `z1-wanthong.js` บรรทัด 80, 113, 126, 136 เรียกยมบาทน้อยว่า "Lord Yama" → "My lord" และ writ → warrant · Toby เริ่ม FB13-T1
+- **EN2-W2 รวมแล้ว + นำเข้าคำแปลโซน 1 ครบ 590** → `claude/en2` c4808cdc · 8942 = c4808cdc · เทสต์ 4,544/4,544 · ตรวจเบราว์เซอร์ error 0 · แก้ "Lord Yama" (เรียกยามา) ใน z1-events/z1-wanthong → "My lord" แล้ว
+  - ค้าง: `z2b-*.js`, `z4g-return.js`, `lamp.js:57` ยังใช้ "Lord Yama" กับยามา → แก้ตอนแปลโซน 2/4 (lamp.js:57 เช็คเสียงอังกฤษก่อน) · หน้าสอบสวนยังมีไทยราว 20 จุด อยู่ในชุด common ที่ยังไม่แปล · หน้าคู่มือ/ทีม/ศึก รอชุด UI
+  - รวม branch FB13 (ฐาน 4b647b47) เข้า claude/en2 แล้วรัน `node tools/en2/extract.mjs` + `build.mjs` ใหม่ · ภาพ ART ก็ฐาน 4b647b47
