@@ -1,0 +1,97 @@
+[
+  {
+    "id": "997c7991",
+    "en": "\"I built this system with my own hands, sir. The return figures everyone sees really do come up on their own every month.\"",
+    "why": "ตกคำว่า ขึ้นเอง ซึ่งเป็นจุดที่ขัดกับคำสารภาพว่าให้ทีมพิมพ์ขึ้นเอง (a87af13b)"
+  },
+  {
+    "id": "bd956974",
+    "en": "I never intended to run. I just went abroad on business, as usual.",
+    "why": "I didn't mean to run แปลว่าหนีจริงแต่ไม่เจตนา กลายเป็นยอมรับ ไทยคือปฏิเสธ"
+  },
+  {
+    "id": "d22bef93",
+    "en": "Wanthong: \"My lord, you were kind enough to set me free. But I have sinned. Please record the lightest sentence in my file.\"",
+    "why": "Lord Yama คือพญายม (พ่อ) แต่ประโยคนี้พูดกับยมบาทน้อย · ใช้ my lord ตามแบบผู้พูดหม่อมฉัน"
+  },
+  {
+    "id": "08a3fdec",
+    "en": "\"...I didn't force anyone. Every one of those venerable monks came to me of his own accord.\"",
+    "why": "ท่านเหล่านั้น คือพระ (เจ้าอาวาส) gentlemen ทำให้หลุดความเชื่อมกับสำนวน"
+  },
+  {
+    "id": "01ff9a49",
+    "en": "\"I've been a doctor all my life, sir. I've helped more patients than I can count. I just don't understand why I had to be called back after I'd already gone up.\"",
+    "why": "ของเดิมอ่านเป็นไม่เข้าใจว่าทำไมได้ขึ้นไป ไทยคือไม่เข้าใจว่าทำไมถูกเรียกกลับ"
+  },
+  {
+    "id": "8cf7ade9",
+    "en": "That car had blocked her driveway for over ten years. Dozens of complaints to government offices fixed nothing, until one day she couldn't take it and acted herself",
+    "why": "some ten years ชนกับข้ออ้างว่าร้องเรียนมา over ten years ทำให้ดูขัดกันทั้งที่ไทยไม่ขัด"
+  },
+  {
+    "id": "22877098",
+    "en": "Signed a prescription that gave one patient the wrong medication",
+    "why": "เหตุการณ์เดียวกับคดีพยาบาล ซึ่งใช้ wrong medication"
+  },
+  {
+    "id": "5c3158d1",
+    "en": "Narration: The seal presses down on the warrant. Before the guard can step forward, heavy footsteps echo up the stairs to the dais.",
+    "why": "หมายเดียวกันในคดีวันทองใช้ warrant (3d51c19c, dd9f9861, EN1 K08) ไม่ใช่ writ"
+  },
+  {
+    "id": "d3a84b1d",
+    "en": "The file orders 9 terms of punishment. No offense is stated.",
+    "why": "ข้ออ้างของสีดา (0aa2341e) ใช้ 9 terms of punishment ต้องเรียกตรงกัน"
+  },
+  {
+    "id": "7d1c317c",
+    "en": "Dam: \"Uncle, the shelter's rice back then... I'm the one who skimmed it off and sold it.\"",
+    "why": "ค่ายในเรื่องนี้คือค่ายพักพิง = shelter ทุกบรรทัดอื่น · camp ชนกับค่ายทหาร"
+  },
+  {
+    "id": "56948d1f",
+    "en": "A senior monk, a \"Venerable Father\" revered nationwide. Consecrates a new Jatukham amulet series every year. Crowds fight to \"rent\" them until the price hits hundreds of thousands of baht",
+    "why": "หลักแสน ตกหน่วยเงินบาท"
+  },
+  {
+    "id": "71777fee",
+    "en": "You ask how many of that year's arrests were real cases. The ones he can count don't come to even half the figure he gave the press.",
+    "why": "can't count even half อ่านเป็นนับเลขไม่ได้ ไม่ใช่คดีจริงไม่ถึงครึ่ง"
+  },
+  {
+    "id": "d4fddf5f",
+    "en": "\"I don't know how to say it... I've already reported it seven times. Nobody listened to me.\"",
+    "why": "I already told seven times ผิดไวยากรณ์ (tell ต้องมีกรรม)"
+  },
+  {
+    "id": "04946268",
+    "en": "Went to the police three times and was sent home all three times, because he was a big man in the district",
+    "why": "sent home all three ขาดคำว่า times"
+  },
+  {
+    "id": "a251eb3c",
+    "en": "The handwriting behind the swapped numbers in the source file belongs to Nira's old deskmate",
+    "why": "ลายมือสลับเลขเองไม่ได้ ประโยคอังกฤษผิดตรรกะ"
+  },
+  {
+    "id": "a3a9d643",
+    "en": "Old Man: \"I know. I've known since I saw the boy who hauled the rice hang his head. I wasn't angry. The little ones got to eat before me. That was enough.\"",
+    "why": "ประโยคเดิมอ่านสะดุด (saw the boy hauling in rice keep his head down) และเด็กในค่ายมีหลายคน"
+  },
+  {
+    "id": "84ca33d9",
+    "en": "You ask where in the village the orchard is. She fumbles out three different places, none of them matching, because there is no orchard to point to.",
+    "why": "babbles three places ไม่เป็นธรรมชาติ"
+  },
+  {
+    "id": "a760b6fc",
+    "en": "\"Start with the branch that's the biggest mess.\" That is all Lord Yama says before he turns and walks off.",
+    "why": "says that much ไม่ได้แปลว่า พูดแค่นั้น"
+  },
+  {
+    "id": "1a779c0b",
+    "en": "(Reading it... Nira senses that something is off about the ledger)",
+    "why": "เครื่องหมาย .. ผิดในภาษาอังกฤษ"
+  }
+]

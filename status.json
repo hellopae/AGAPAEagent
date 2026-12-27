@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:13:30.092Z",
+  "updatedAt": "2026-12-27T03:18:56.919Z",
   "agents": [
     {
       "id": "claudy",
@@ -70,11 +70,11 @@
         "ตรวจ ✅ VERIFIED / ⚠️ UNVERIFIED / ❌ INCORRECT ทุก claim"
       ],
       "status": "done",
-      "task": "EN1-C ตรวจคำแปลอังกฤษ",
+      "task": "Reese ตรวจคำแปลโซน 1",
       "report": {
-        "when": "04:03",
-        "title": "EN1-C ตรวจคำแปลอังกฤษ",
-        "body": "ผล EN1-C: **FIX LIST** (1–3 ความหมายคลาด · 4–5 เล็ก)\n\n1. **EN1-P13** · \"Yama turns left\" อ่านเป็นว่ายามาเหลือเทิร์นอีกเท่านี้ ของจริงคืออีก n เทิร์นท่าประสานจึงพร้อม (`ui.js:6341`) · ใช้ `Yama turns to go: {n}`\n2. **EN1-S05** · ตกคำว่า \"เกษียณ\" · ใช้ `Retired Teacher, Altered Ledger` (31/32)\n3. **EN1-P05** · \"ชั้นแรก\" คือชั้นของแฟ้ม ไม่ใช่รายการที่หนึ่ง และข้อความนี้ขึ้นซ้ำทุกรายการที่เปิด · ใช้ `📂 Nira opens the first layer of karma records — {ข้อกล่าวหา}`\n4. **EN1-K08** · \"no mercy for being a woman\" อ่านได้ว่าการเป็นหญิงคือความผิด · ใช้ `I do not ask for mercy just because I am a woman, or because people tell my story with pity. I ask only that you write the truth in the warrant.`\n5. **EN1-K02** · ประโยคหลัง : ไม่มีประธาน · ใช้ `Count my merit too: I never missed helping at a single fu …"
+        "when": "10:18",
+        "title": "Reese ตรวจคำแปลโซน 1",
+        "body": "**FIX LIST: 19 ข้อ** (ตรวจรอบเดียว อ่านครบทั้ง 590 ข้อความจาก z1-review.md)\n\n**10 ข้อสำคัญที่สุด**\n1. `997c7991` นักลงทุน: ตกคำว่า \"ขึ้นเอง\" จุดที่ผู้เล่นต้องจับว่าขัดกับ \"ให้ทีมพิมพ์ขึ้นเอง\" อ่อนลง\n2. `bd956974` ทายาท: \"I didn't mean to run\" เป็นการยอมรับว่าหนี แต่ไทยปฏิเสธ แก้เป็น \"I never intended to run\"\n3. `d22bef93` วันทองเรียกยมบาทน้อยว่า \"Lord Yama\" ซึ่งชนกับพญายม แก้เป็น \"My lord\"\n4. `08a3fdec` \"ท่านเหล่านั้น\" หมายถึงพระ แต่แปลเป็น \"gentlemen\"\n5. `01ff9a49` แพทย์: อ่านเป็นไม่เข้าใจว่าทำไมได้ขึ้นสวรรค์ แต่ไทยคือทำไมถูกเรียกกลับ\n6. `8cf7ade9` รถขวาง \"some ten years\" ชนกับข้ออ้างร้องเรียน \"over ten years\"\n7. `22877098` \"wrong medicine\" ต้องเป็น \"wrong medication\" ให้ตรงกับคดีพยาบาล\n8. `5c3158d1` หมายเดียวกันใช้ทั้ง \"writ\" และ \"warrant\" แก้เป็น \"warrant\"\n9. `d3a84b1d` สีดา: \"9 terms o …"
       }
     },
     {
