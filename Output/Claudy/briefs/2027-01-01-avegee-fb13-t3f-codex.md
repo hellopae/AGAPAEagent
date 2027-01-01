@@ -1,3 +1,5 @@
+> ยกเลิก 1 ม.ค. 2570: Codex app ทำเสร็จแล้ว (claude/perf53 e6a09b52)
+
 # FB13-T3F — ปิดงานฉากลูกไฟใหญ่ + ปุ่มจัดทีมให้เห็นครบ (Codex)
 ฐาน: branch claude/fb13 (bccfbbf3) มีโค้ด T3 ที่ Toby เขียนไว้เกือบครบ + หน้าจัดทีม T2b แล้ว · โค้ด T3 อยู่ใน commit 880dbca1 (`git show 880dbca1 -- src`)
 อ่านก่อน: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/2026-12-27-avegee-fb13/briefs-common.md` และใบงานเดิม `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/briefs/2026-12-27-avegee-fb13-t3-bigfire-toby.md`

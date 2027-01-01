@@ -1,3 +1,5 @@
+> ยกเลิก 1 ม.ค. 2570: Codex app ทำเสร็จแล้ว (claude/perf53 e6a09b52)
+
 # EN2-TR-UI — ร่างคำแปลข้อความหน้า UI
 ฐาน: worktree ของ EN2-W3
 

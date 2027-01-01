@@ -32,3 +32,4 @@
 - อังกฤษ e6 e7 e12 e13 e20: ใส่ตอนแปลโซน 2 (คำอยู่ในใบงาน T1)
 
 - 1 ม.ค. 2570: T3 ของ Toby หยุดกลางทาง 27 ธ.ค. 11:40 (แก้ 18 ไฟล์ ไม่ได้ commit) → เก็บเป็น 880dbca1 รวม T2b แล้ว bccfbbf3 · คิว Codex 7 งาน สรุปที่ `Output/Claudy/2027-01-01-avegee-codex-queue.md`
+- 1 ม.ค. 2570 (แก้): T3 + ART2 + อังกฤษทั้งเกม Codex app ทำเสร็จแล้ว รวมใน `claude/perf53` e6a09b52 · คิว 0101 ยกเลิก · สถานะล่าสุดดู `Output/Claudy/2027-01-01-avegee-codex-queue.md`

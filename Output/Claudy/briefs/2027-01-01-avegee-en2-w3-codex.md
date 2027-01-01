@@ -1,3 +1,5 @@
+> ยกเลิก 1 ม.ค. 2570: Codex app ทำเสร็จแล้ว (claude/perf53 e6a09b52)
+
 # EN2-W3 — ต่อจุดวาดหน้า UI ให้ขึ้นอังกฤษได้ (Codex)
 ฐาน: worktree ของ FB13-T3F · อ่าน `tools/en2/HOWTO.md`, `tools/en2/draw-sites.md`, `src/story-en.js` และดูวิธีที่ EN2-W2 ทำ (`git log --grep EN2-W2`)
 

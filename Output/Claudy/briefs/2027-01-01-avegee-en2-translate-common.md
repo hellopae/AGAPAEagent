@@ -1,3 +1,5 @@
+> ยกเลิก 1 ม.ค. 2570: Codex app ทำเสร็จแล้ว (claude/perf53 e6a09b52)
+
 ## กติกาแปลร่วม (ใช้กับทุกใบแปล)
 - อ่านก่อน: glossary `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Rae/en2/z1-1-notes.md`, `z1-2-notes.md`, `z1-3-notes.md` · คำสะกดมาตรฐานและคำตัดสินท้ายไฟล์ `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Claudy/briefs/2026-12-27-avegee-en1-trailer-text.md` · ตัวอย่างสำนวนที่ผ่านแล้ว `tools/en2/translations/z1-*.json` และ `src/story-en.js`
 - คำตัดสินที่มีผลเหนือ glossary: ป้ายผู้พูดใช้ **"Yama:"** และ **"Narration:"** · คนในโซนเรียกยามาว่า "My lord" หรือ "sir" ไม่ใช้ "Lord Yama" (Lord Yama = พญายมเท่านั้น) · หมาย = warrant
