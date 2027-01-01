@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-01T17:23:10.866Z",
+  "updatedAt": "2027-01-01T20:40:19.240Z",
   "entries": [
+    {
+      "id": "wl-270101-toby-irl5",
+      "datetime": "2027-01-01T20:40:19Z",
+      "displayDate": "2 ม.ค. 2570",
+      "displayTime": "03:40",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FPS54 ตรวจเกมกระตุกทุกแผนที่",
+      "summary": "**FPS54: หยุดวัดตอน 03:33 เพราะ CPU ตกต่ำกว่า 30 ต่อเนื่องเกิน 10 นาที** (จากการวัดของผมเอง ไม่ใช่คุณเป้กลับมาใช้) โหมด High บน Intel **ยังไม่ผ่านเกณฑ์ 36 จาก 89 ฉาก** และยังไม่ได้วัด Performance\n\n**ต้นเหตุใหญ่สุดที่เจอ: การ์ดจอ**\nตอนนี้จอถูกขับด้วย AMD Radeon Pro 5500M แต่ Brave วาดด้วย Intel UHD 6"
+    },
     {
       "id": "wl-270101-toby-h8r9",
       "datetime": "2027-01-01T17:23:10Z",
