@@ -1,7 +1,7 @@
-# python3 -I check.py <batch> : checks Output/Rae/en2/<batch>.json against the cut batch
+# python3 -I check.py <batch> [samples] [translation file] : checks Output/Rae/en2/<batch>.json against the cut batch
 import json,re,sys,random,os
 R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..')); n=sys.argv[1]
-B=json.load(open(f'{R}/Output/Claudy/en2-batches/{n}.json')); E=json.load(open(f'{R}/Output/Rae/en2/{n}.json'))
+B=json.load(open(f'{R}/Output/Claudy/en2-batches/{n}.json')); E=json.load(open(sys.argv[3] if len(sys.argv)>3 else f'{R}/Output/Rae/en2/{n}.json'))
 print(n,len(B),len(E),'ids match',[r['id'] for r in B]==[r['id'] for r in E])
 V={'i','p','na','my'}; T=str.maketrans('๐๑๒๓๔๕๖๗๘๙','0123456789')
 sl=lambda t:sorted(x for x in re.findall(r'\{([\w.]+)\}',t) if x not in V)
