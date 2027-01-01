@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-01T14:05:24.023Z",
+  "updatedAt": "2027-01-01T17:23:10.866Z",
   "entries": [
+    {
+      "id": "wl-270101-toby-h8r9",
+      "datetime": "2027-01-01T17:23:10Z",
+      "displayDate": "2 ม.ค. 2570",
+      "displayTime": "00:23",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FPS54 ตรวจเกมกระตุกทุกแผนที่",
+      "summary": "**FPS54: งานยังไม่ครบ และยังไม่ผ่านเกณฑ์รับงาน**\nตัวเลข FPS หลังแก้ยังใช้ตัดสินไม่ได้ เพราะเครื่องถูกลดความเร็ว CPU เหลือ 20–56% เป็นช่วงยาว จาก Adobe Illustrator 2020 ที่วน crash (กลับมา 100 ชั่วครู่ราว 00:16 แล้ว Illustrator ถูกเปิดใหม่ราว 00:19) ผมไม่ได้ปิดโปรแกรมของคุณเป้\n\n**ต้นเหตุที่เจอและแก้แ"
+    },
     {
       "id": "wl-270101-toby-ew8n",
       "datetime": "2027-01-01T14:05:24Z",
