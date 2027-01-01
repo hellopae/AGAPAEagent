@@ -1,11 +1,19 @@
 # FPS54 — ตรวจเกมกระตุกทุกแผนที่ (Toby) · เริ่มหลัง FPS53 จบ
 คุณเป้สั่ง 1 ม.ค. 2570: "ช่วยตรวจ เกมกระตุก ของทุกแผนที่เลยนะครับ"
-ฐาน: worktree `~/agapae-work/.toby-worktrees/perf53` branch `claude/perf53` (หลัง FPS53 + TESTS77 รวมแล้ว)
+ฐาน: worktree `~/agapae-work/.toby-worktrees/perf54` branch `claude/perf54` (แตกจาก `claude/perf53` หลังรวม FPS53 + TESTS77) · **ห้ามแก้ใน worktree perf53** เพราะ 8942 เปิดจากที่นั่นให้คุณเป้เล่น
 
 ## บริบท
 - คุณเป้เล่นโหมด **ความละเอียดสูง** บน Brave เต็มจอ (1792×958 จอ 2 เท่า, Intel UHD 630) · โหมดนี้ไม่เคยถูกแก้ในรอบ 44–52
 - ตัวการที่ชายแดน = `mix-blend-mode` บนผืนเต็มจอ จุดอื่นที่ใช้แบบเดียวกัน (ต้องวัดก่อน ห้ามเดาว่าช้า): `src/scene-atmosphere.js:83-89`, `src/scene-fluid-fx.js`, `src/border-interior-fx.js:88,103`, `src/room-fx.js:387`, `src/battle-light.js:290`, `index.html:968` (ฉากตัดบอส)
 - วิธีเปิดแต่ละฉากด้วยสคริปต์: `AVEGEE/output/home-language/perf52/run.py` (map / road / gate / battle / crew / lan) และ `tools/room-time.py` (ห้อง ต้องอยู่ใน `.st-room` ไม่งั้นตัวเลขกระตุกปลอม)
+
+## สิ่งที่รู้จาก FPS53 (อ่าน `Output/Toby/2027-01-01-avegee-fps53.md`)
+- `mix-blend-mode` ชิ้นเดียวขนาดเท่าไรก็ได้ที่แสดงอยู่บนหน้า ทำให้ Brave รวมภาพทั้งจอใหม่ทุกเฟรม → ต้องเอาออกจากหน้านั้น **ให้หมด** ลดขนาดผืนไม่ช่วย
+- วิธีที่ใช้ได้: คำนวณแสงในผืน WebGL เล็กแล้ววางเป็นชั้นปกติ (`lampLayer` ใน `src/frontier-layers.js`) ใช้ซ้ำได้
+- **ศึกบนชายแดน 18 FPS (p95 67 ms)** blend 5 ชั้น: `scene-atmosphere` overlay+screen, `bl-steady`/`bl-fire`/`bl-impact` color-dodge · ปิดหมดได้แค่ 30 ยังมีต้นเหตุอีกส่วน → หาให้เจอ
+- เครื่องร้อนแล้ว CPU เหลือ 22–47% → เช็ก `pmset -g therm` ก่อนวัดทุกรอบ จด CPU_Speed_Limit ลงตารางด้วย
+- เดินชายแดนยังมีเฟรมค้าง 85–200 ms 1–4 ครั้งต่อ 8 วินาที → หาว่าเกิดจากอะไร
+- ห้ามใช้ screencapture (ขึ้นกล่องขอสิทธิ์บนจอคุณเป้) ใช้ภาพจากเบราว์เซอร์แทน
 
 ## ฉากที่ต้องวัด (ทุกข้อ × โหมด high และ performance)
 1. แผนที่เมือง 4 โซน: เดินข้ามแผนที่ + ซูมเข้า/ออก
