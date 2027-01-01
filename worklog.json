@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-27T04:32:50.991Z",
+  "updatedAt": "2027-01-01T14:05:24.023Z",
   "entries": [
+    {
+      "id": "wl-270101-toby-ew8n",
+      "datetime": "2027-01-01T14:05:24Z",
+      "displayDate": "1 ม.ค. 2570",
+      "displayTime": "21:05",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FPS53 ชายแดนลื่นโหมดละเอียดสูง",
+      "summary": "FPS53 ส่วนเดินบนชายแดนโหมดความละเอียดสูงถึงเป้าในการวัด ศึกยังกระตุก (18 FPS, วัดอย่างเดียว) ยังไม่ merge ไม่ deploy ไม่ได้แตะ 8942 หรือ output/home-language และไม่ได้ลดความละเอียด\n\n**FPS / p95 ms** (Brave จริง 1792x958 2x, UHD 630, รอเครื่องเย็นก่อนวัด, สลับก่อน/หลัง)\n\n| สูง | ก่อน รอบ1 | ก่อน รอบ2"
+    },
     {
       "id": "wl-261227-toby-rbxr",
       "datetime": "2026-12-27T04:32:50Z",
