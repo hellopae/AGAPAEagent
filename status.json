@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:23:39.598Z",
+  "updatedAt": "2027-01-02T05:20:28.813Z",
   "agents": [
     {
       "id": "claudy",
@@ -305,8 +305,8 @@
         "เขียนสเปกอาร์ตที่ต้องใช้ ส่งให้ Kittanate ก่อนลงมือวาด",
         "ทุก build ต้อง portrait-first (390×844 รองรับแคบสุด 360px)"
       ],
-      "status": "done",
-      "task": "FPS56 เมืองลื่นในโหมด High",
+      "status": "working",
+      "task": "FX2 จรวดเพลิง + ภาพค้างตอนชน",
       "report": {
         "when": "11:14",
         "title": "FPS56 เมืองลื่นในโหมด High",
