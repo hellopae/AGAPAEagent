@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-01T20:40:19.240Z",
+  "updatedAt": "2027-01-02T00:39:49.608Z",
   "entries": [
+    {
+      "id": "wl-270102-toby-2ru1",
+      "datetime": "2027-01-02T00:39:49Z",
+      "displayDate": "2 ม.ค. 2570",
+      "displayTime": "07:39",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FPS55 ลดงานการ์ดจอ สอบสวน/ศึก/เมือง",
+      "summary": "FPS55 ทำแล้วบน `claude/perf54` (push แล้ว ยังไม่ merge ไม่ deploy ไม่ได้แตะ 8942, perf53 และ clone AVEGEE) หน้าสอบสวนและศึกเร็วขึ้นทุกคู่ที่วัด เมืองยังไม่ได้แก้ และหน้าสอบสวนตอนเปิดยังสะดุด\n\n**สลับก่อน/หลัง High** (FPS · p95 ms, ก่อน = dd55157c, โซน 1)\n- สอบสวน: 20.8 → 59.2 (168 → 18) · 19.3 → 53.7"
+    },
     {
       "id": "wl-270101-toby-irl5",
       "datetime": "2027-01-01T20:40:19Z",
