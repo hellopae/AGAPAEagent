@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-02T07:36:01.072Z",
+  "updatedAt": "2027-01-02T07:41:16.015Z",
   "entries": [
+    {
+      "id": "wl-270102-toby-4qy8",
+      "datetime": "2027-01-02T07:41:16Z",
+      "displayDate": "2 ม.ค. 2570",
+      "displayTime": "14:41",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FX2 จรวดเพลิง + ภาพค้างตอนชน",
+      "summary": "ส่งรายงานผ่าน `SubagentHandback` ไม่สำเร็จ ระบบแจ้งว่าเคยส่งรายงานไปแล้วหนึ่งครั้ง (คือฉบับ \"ยังไม่เสร็จ\" ที่ผมเรียกผิดไว้ตอนต้น) และสั่งให้หยุด ผู้สั่งงานจึงอาจยังไม่ได้รับสรุปฉบับเสร็จ ให้อ่านจากไฟล์รายงานแทน\n\nFX2 เสร็จ รวม SP1 แล้ว และ push บน `claude/perf54` ที่ `f5c57ad0` ชุดเทสต์ผ่าน 4771/4771"
+    },
     {
       "id": "wl-270102-toby-xzxt",
       "datetime": "2027-01-02T07:36:01Z",
