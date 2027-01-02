@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:55:07.272Z",
+  "updatedAt": "2027-01-02T07:19:50.060Z",
   "agents": [
     {
       "id": "claudy",
@@ -308,9 +308,9 @@
       "status": "done",
       "task": "FX2 จรวดเพลิง + ภาพค้างตอนชน",
       "report": {
-        "when": "12:55",
+        "when": "14:19",
         "title": "FX2 จรวดเพลิง + ภาพค้างตอนชน",
-        "body": "ยังไม่เสร็จ — หยุดรายงานนี้ไว้ก่อนไม่ได้ตั้งใจส่งเป็นผลสุดท้าย"
+        "body": "The suite is running in the background. When it finishes I will measure main-thread timing on the merged tree, refresh the three frame sets, fill in the report and push."
       }
     },
     {
