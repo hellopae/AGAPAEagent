@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-02T07:19:50.060Z",
+  "updatedAt": "2027-01-02T07:36:01.072Z",
   "entries": [
+    {
+      "id": "wl-270102-toby-xzxt",
+      "datetime": "2027-01-02T07:36:01Z",
+      "displayDate": "2 ม.ค. 2570",
+      "displayTime": "14:36",
+      "agent": "toby",
+      "agentName": "Toby",
+      "agentImg": "avatars/Toby.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "FX2 จรวดเพลิง + ภาพค้างตอนชน",
+      "summary": "The merge is committed and pushed to `claude/perf54` at `f5c57ad0`. The \"after\" frame sets are still capturing in the background. I will check them when they finish, then send the report."
+    },
     {
       "id": "wl-270102-toby-d6p9",
       "datetime": "2027-01-02T07:19:50Z",

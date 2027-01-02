@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:19:50.060Z",
+  "updatedAt": "2027-01-02T07:36:01.072Z",
   "agents": [
     {
       "id": "claudy",
@@ -308,9 +308,9 @@
       "status": "done",
       "task": "FX2 จรวดเพลิง + ภาพค้างตอนชน",
       "report": {
-        "when": "14:19",
+        "when": "14:36",
         "title": "FX2 จรวดเพลิง + ภาพค้างตอนชน",
-        "body": "The suite is running in the background. When it finishes I will measure main-thread timing on the merged tree, refresh the three frame sets, fill in the report and push."
+        "body": "The merge is committed and pushed to `claude/perf54` at `f5c57ad0`. The \"after\" frame sets are still capturing in the background. I will check them when they finish, then send the report."
       }
     },
     {
