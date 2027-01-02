@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:16:36.985Z",
+  "updatedAt": "2027-01-02T04:23:39.598Z",
   "agents": [
     {
       "id": "claudy",
@@ -278,12 +278,12 @@
         "Deploy ขึ้น GitHub Pages แบบไม่หน้าขาว",
         "ดูแล repo, build, API integrations"
       ],
-      "status": "working",
+      "status": "done",
       "task": "รีวิวโค้ดแก้กระตุก FPS53–56",
       "report": {
-        "when": "09:49",
-        "title": "Dale reviews before merge to main",
-        "body": "## ผลรีวิว AVEGEE ZA9: FIX LIST\n\nตรวจ `main` 7eab249c ถึง `5e17886e` (99 commits, 545 ไฟล์, merge-tree ไม่มีข้อขัดแย้ง) · แก้ข้อ 1–2 ก่อนรวม (เล็กทั้งคู่) ข้อ 3–4 แก้ทีหลังได้ · ในรายการที่ทดสอบไม่พบเซฟเสีย ของหาย รางวัลซ้ำ หรือเกมค้าง\n\n**1. [ก่อนรวม] ฉากชายแดนยังโผล่หลังหน้าต่างในเมือง**\n- ที่: `src/ui.js:7162` (close listener ของ `openDungeon`), ตัวแปร `:9146-9147`, ใช้ที่ `:9190`\n- อาการ: `borderRoad` ค้าง `true` หลังกลับเมือง รางวัลในเมืองมีถนนลาวาเป็นพื้นหลัง และภาพพื้นหลังเดิมถูกซ่อน\n- ทำให้เกิด: เริ่มทางชายแดน 1→2, กด Esc กลับเมือง, ให้รางวัลเด้ง (ยืนยันในเบราว์เซอร์) · กรณีแพ้ศึกบนถนนแล้วฟื้นในเมือง น่าจะเป็นด้วย (อ่านจากโค้ด)\n- วิธีแก้: ใน listener หลังเช็ค generation เพิ่ม `if (!d.open) borderRoad = false;` (ลองกับไฟล์ที่เสิร์ฟแล้ว ทาง Esc หาย)\n\n**2. [ก่อนรวม] console มี `ERR_FIL …"
+        "when": "11:23",
+        "title": "รีวิวโค้ดแก้กระตุก FPS53–56",
+        "body": "**FIX LIST** — 1 ข้อ ความรุนแรงต่ำ เป็นเรื่องภาพอย่างเดียว เฉพาะ WebKit/Mac ไม่กระทบการลองเล่นบน Brave ที่ 8942 ควรแก้ก่อนแพ็ก Steam ฝั่ง Mac\n\nรายงาน: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/2027-01-02-avegee-perf-review.md`\nรีวิวที่ `/Users/agapae/agapae-work/.toby-worktrees/perf54` (`92b5fad8`)\n\n## ยืนยันแล้ว\n\n1. **การ์ดหน้าสอบสวนไม่เบลอฉากหลังบน WebKit**\n   - ที่: `src/card-backdrop.js:55` (`out.filter = blur(...)`) และ `:12` (ปิด `backdrop-filter` ของการ์ด)\n   - เกิดเมื่อ: เปิดหน้าสอบสวนใน WKWebView หรือ Safari\n   - ผู้เล่นเห็น: ฉากหลังการ์ดคมชัดแทนภาพเบลอ ลายทะลุจาง ๆ เพราะการ์ดทึบ 92.5%\n   - แก้: ใน `mountCardBackdrop` (บรรทัด 80) ให้ return เมื่อ `!('filter' in CanvasRenderingContext2D.prototype)` การ์ดจะใช้เบลอของ CSS ตามเดิม\n   - ยืนยันโดย: รันใน WKWebVie …"
       }
     },
     {

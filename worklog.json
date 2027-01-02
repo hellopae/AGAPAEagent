@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-02T04:14:43.315Z",
+  "updatedAt": "2027-01-02T04:23:39.598Z",
   "entries": [
+    {
+      "id": "wl-270102-dale-2mhb",
+      "datetime": "2027-01-02T04:23:39Z",
+      "displayDate": "2 ม.ค. 2570",
+      "displayTime": "11:23",
+      "agent": "dale",
+      "agentName": "Dale",
+      "agentImg": "avatars/Dale.png",
+      "pipeline": "standalone",
+      "status": "done",
+      "title": "รีวิวโค้ดแก้กระตุก FPS53–56",
+      "summary": "**FIX LIST** — 1 ข้อ ความรุนแรงต่ำ เป็นเรื่องภาพอย่างเดียว เฉพาะ WebKit/Mac ไม่กระทบการลองเล่นบน Brave ที่ 8942 ควรแก้ก่อนแพ็ก Steam ฝั่ง Mac\n\nรายงาน: `/Users/agapae/Documents/Work PAE/Claude/AGAPAE Agent/Output/Dale/2027-01-02-avegee-perf-review.md`\nรีวิวที่ `/Users/agapae/agapae-work/.toby-worktre"
+    },
     {
       "id": "wl-270102-toby-r4ok",
       "datetime": "2027-01-02T04:14:43Z",
